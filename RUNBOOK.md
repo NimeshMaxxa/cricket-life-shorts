@@ -14,6 +14,13 @@ For each ILT20 match:
 - `result`: match final and `result` not yet made.
 If nothing is due, stop quietly (no notification).
 
+### Website source order (user's choice, 8 Dec 2026)
+Check CREX (crex.com) first: it is the only site that has worked from these cloud runs. Find the match page with
+WebSearch (e.g. `crex <team> vs <team> <match number> ILT20 2026`), then WebFetch that match URL and its scorecard
+(the match URL + `/match-scorecard`). Use ESPNcricinfo, Cricbuzz and Google only as fallbacks (ESPNcricinfo refused
+fetches, Cricbuzz was blocked, Google refused automated searches). Every fact in a Short must still appear on a page
+actually read in this run.
+
 ## 2. Facts (only from the data feed or reputable cricket sites; never guess)
 - pre: match number, teams, venue, start time, toss winner + decision, playing XIs if available (else omit), current points table (top 6: team, played, points, NRR).
 - break: first-innings total and overs, top 2 batters (runs/balls), top 2 bowlers (wkts-runs), target.
