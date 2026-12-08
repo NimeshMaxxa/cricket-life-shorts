@@ -1,0 +1,7 @@
+{"id":"channel-intro","home":"_brand","away":"_brand","tag":"WELCOME","seed":"channel-intro",
+ "scenes":[
+  {"kicker":"WELCOME TO","big":["CRICKET LIFE","DAILY"],"small":"Your daily dose of world cricket","theme":"brand"},
+  {"kicker":"EVERY DAY","rows":[["Match recaps","✓"],["Player stats","✓"],["Head-to-head battles","✓"],["Predictions","✓"]],"theme":"brand"},
+  {"kicker":"LIVE THIS MONTH","big":["ILT20","AUS vs NZ","IND vs SL"],"small":"Toss, innings break and result Shorts","theme":"brand"},
+  {"kicker":"JOIN US","big":["SUBSCRIBE"],"small":"Turn on notifications so you never miss a moment","theme":"brand"}
+ ]}
