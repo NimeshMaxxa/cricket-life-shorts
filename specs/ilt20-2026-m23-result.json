@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m23-result","home":"Dubai Capitals","away":"Sharjah Warriorz","tag":"ILT20 · MATCH 23 · RESULT","seed":"ilt20-2026-m23-result",
+ "scenes":[
+  {"kicker":"RESULT · DUBAI","big":["SHARJAH","WARRIORZ WIN"],"small":"Beat Dubai Capitals by 4 wickets","theme":"away"},
+  {"kicker":"DC BATTED FIRST","big":["160/8"],"small":"Dubai Capitals in 20 overs after SW won the toss and chose to field","theme":"home"},
+  {"kicker":"THE CHASE","big":["164/6"],"small":"Sharjah Warriorz got home in 19.4 overs, with 2 balls to spare","theme":"away"},
+  {"kicker":"POINTS TABLE","rows":[["Gulf Giants (8)","12 | +0.996"],["MI Emirates (8)","12 | +0.199"],["Knight Riders (7)","8 | +0.136"],["Dubai Capitals (7)","6 | -0.551"],["Sharjah Warriorz (8)","4 | -0.207"],["Desert Vipers (8)","4 | -0.574"]],"small":"(Played) · Points | NRR","theme":"brand"},
+  {"kicker":"YOUR CALL","big":["CAN SW","CLIMB?"],"small":"Sharjah Warriorz now have 4 points. Can they climb the table from here? Tell us in the comments","theme":"away"}
+ ]}
