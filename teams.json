@@ -1,9 +1,106 @@
 {
- "Dubai Capitals":        {"short":"DC",   "bg1":"#0B1F4B","bg2":"#102A60","acc":"#FF3B4E","pill":"#D7182A","pilltx":"#FFFFFF"},
- "Sharjah Warriorz":      {"short":"SW",   "bg1":"#0A3A5C","bg2":"#0E4870","acc":"#FFB703","pill":"#FFB703","pilltx":"#0A2338"},
- "MI Emirates":           {"short":"MIE",  "bg1":"#00306E","bg2":"#003B85","acc":"#E8C15A","pill":"#D1AB3E","pilltx":"#0A1E3D"},
- "Abu Dhabi Knight Riders":{"short":"ADKR","bg1":"#2B1847","bg2":"#352057","acc":"#F2C14E","pill":"#F2C14E","pilltx":"#2B1847"},
- "Desert Vipers":         {"short":"DV",   "bg1":"#0B2E22","bg2":"#0F3A2B","acc":"#A3E635","pill":"#A3E635","pilltx":"#0B2E22"},
- "Gulf Giants":           {"short":"GG",   "bg1":"#14213D","bg2":"#1B2A4D","acc":"#FF7A1A","pill":"#F26522","pilltx":"#FFFFFF"},
- "_brand":                {"short":"",     "bg1":"#0B3D2E","bg2":"#0E4634","acc":"#FF5A4E","pill":"#C8102E","pilltx":"#FFFFFF"}
+ "Dubai Capitals": {
+  "short": "DC",
+  "bg1": "#0B1F4B",
+  "bg2": "#102A60",
+  "acc": "#FF3B4E",
+  "pill": "#D7182A",
+  "pilltx": "#FFFFFF"
+ },
+ "Sharjah Warriorz": {
+  "short": "SW",
+  "bg1": "#0A3A5C",
+  "bg2": "#0E4870",
+  "acc": "#FFB703",
+  "pill": "#FFB703",
+  "pilltx": "#0A2338"
+ },
+ "MI Emirates": {
+  "short": "MIE",
+  "bg1": "#00306E",
+  "bg2": "#003B85",
+  "acc": "#E8C15A",
+  "pill": "#D1AB3E",
+  "pilltx": "#0A1E3D"
+ },
+ "Abu Dhabi Knight Riders": {
+  "short": "ADKR",
+  "bg1": "#2B1847",
+  "bg2": "#352057",
+  "acc": "#F2C14E",
+  "pill": "#F2C14E",
+  "pilltx": "#2B1847"
+ },
+ "Desert Vipers": {
+  "short": "DV",
+  "bg1": "#0B2E22",
+  "bg2": "#0F3A2B",
+  "acc": "#A3E635",
+  "pill": "#A3E635",
+  "pilltx": "#0B2E22"
+ },
+ "Gulf Giants": {
+  "short": "GG",
+  "bg1": "#14213D",
+  "bg2": "#1B2A4D",
+  "acc": "#FF7A1A",
+  "pill": "#F26522",
+  "pilltx": "#FFFFFF"
+ },
+ "_brand": {
+  "short": "",
+  "bg1": "#0B3D2E",
+  "bg2": "#0E4634",
+  "acc": "#FF5A4E",
+  "pill": "#C8102E",
+  "pilltx": "#FFFFFF"
+ },
+ "Australia": {
+  "short": "AUS",
+  "bg1": "#013D26",
+  "bg2": "#014A2E",
+  "acc": "#FFCD00",
+  "pill": "#FFCD00",
+  "pilltx": "#013D26"
+ },
+ "New Zealand": {
+  "short": "NZ",
+  "bg1": "#0A0A0A",
+  "bg2": "#161616",
+  "acc": "#E6E8EB",
+  "pill": "#FFFFFF",
+  "pilltx": "#000000"
+ },
+ "India": {
+  "short": "IND",
+  "bg1": "#0A2A66",
+  "bg2": "#0D3278",
+  "acc": "#FF9933",
+  "pill": "#5BC2F5",
+  "pilltx": "#06204D"
+ },
+ "Sri Lanka": {
+  "short": "SL",
+  "bg1": "#0A2E6E",
+  "bg2": "#0D3780",
+  "acc": "#FFD100",
+  "pill": "#FFD100",
+  "pilltx": "#0A2E6E"
+ },
+ "South Africa": {
+  "short": "SA",
+  "bg1": "#00573A",
+  "bg2": "#006241",
+  "acc": "#FFB81C",
+  "pill": "#FFB81C",
+  "pilltx": "#00331F"
+ },
+ "England": {
+  "short": "ENG",
+  "bg1": "#012169",
+  "bg2": "#0A2C7A",
+  "acc": "#FF4D5E",
+  "pill": "#C8102E",
+  "pilltx": "#FFFFFF"
+ }
 }
