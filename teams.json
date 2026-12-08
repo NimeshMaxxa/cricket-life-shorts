@@ -1,0 +1,9 @@
+{
+ "Dubai Capitals":        {"short":"DC",   "bg1":"#0B1F4B","bg2":"#102A60","acc":"#FF3B4E","pill":"#D7182A","pilltx":"#FFFFFF"},
+ "Sharjah Warriorz":      {"short":"SW",   "bg1":"#0A3A5C","bg2":"#0E4870","acc":"#FFB703","pill":"#FFB703","pilltx":"#0A2338"},
+ "MI Emirates":           {"short":"MIE",  "bg1":"#00306E","bg2":"#003B85","acc":"#E8C15A","pill":"#D1AB3E","pilltx":"#0A1E3D"},
+ "Abu Dhabi Knight Riders":{"short":"ADKR","bg1":"#2B1847","bg2":"#352057","acc":"#F2C14E","pill":"#F2C14E","pilltx":"#2B1847"},
+ "Desert Vipers":         {"short":"DV",   "bg1":"#0B2E22","bg2":"#0F3A2B","acc":"#A3E635","pill":"#A3E635","pilltx":"#0B2E22"},
+ "Gulf Giants":           {"short":"GG",   "bg1":"#14213D","bg2":"#1B2A4D","acc":"#FF7A1A","pill":"#F26522","pilltx":"#FFFFFF"},
+ "_brand":                {"short":"",     "bg1":"#0B3D2E","bg2":"#0E4634","acc":"#FF5A4E","pill":"#C8102E","pilltx":"#FFFFFF"}
+}
