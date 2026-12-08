@@ -34,5 +34,10 @@ Windsor.ai connector `youtube`, action `upload_video`: video_url above, title (<
 description with facts + question + `#shorts #ILT20 #cricket` + team hashtags, made_for_kids=false,
 privacy_status=**private**, category_id "17" (Sports). Never upload public. Record video id in state.json and push.
 
-## 6. Notify
-Send a push notification: "Cricket Life Daily: N new ILT20 Shorts uploaded as private: <titles>. Reply 'publish' in the chat to make them public."
+## 6. Ask to publish (approval button)
+For each Short just uploaded, call Windsor youtube `update_video_details` with video_id and privacy_status "public".
+This tool is set to need the user's approval, so the user gets an Allow/Deny button for each Short.
+Allowed -> public; record "public" in state.json. Denied or no answer -> leave it private and move on. Never try another way to publish.
+
+## 7. Notify
+Push notification: "Cricket Life Daily: N new ILT20 Shorts ready: <titles>. Tap to approve publishing." (plus any failed step).
