@@ -29,15 +29,12 @@ then `python3 render.py specs/<file>.json videos/<match_id>-<kind>.mp4`. Look at
 Commit the mp4 + spec + updated state.json and push to `main`.
 Public URL: `https://raw.githubusercontent.com/NimeshMaxxa/cricket-life-shorts/main/videos/<file>.mp4`
 
-## 5. Upload (private)
-Windsor.ai connector `youtube`, action `upload_video`: video_url above, title (<=100 chars, ends with "| ILT20"),
-description with facts + question + `#shorts #ILT20 #cricket` + team hashtags, made_for_kids=false,
-privacy_status=**private**, category_id "17" (Sports). Never upload public. Record video id in state.json and push.
+## 5. Upload = publish (one approval button per Short)
+Windsor.ai connector `youtube`, action `upload_video` (via execute_action): video_url above (the user can open it from the approval card to preview),
+title (<=100 chars, ends with "| ILT20"), description with facts + question + `#shorts #ILT20 #cricket` + team hashtags,
+made_for_kids=false, privacy_status="public", category_id "17" (Sports).
+The user has set this tool to need his approval, so he gets an Allow button for each Short. Allowed -> uploaded public; record the video id in state.json and push.
+Denied or no answer -> nothing is uploaded; mark it "skipped" in state.json. Never retry a denied Short and never upload any other way.
 
-## 6. Ask to publish (approval button)
-For each Short just uploaded, call Windsor youtube `update_video_details` with video_id and privacy_status "public".
-This tool is set to need the user's approval, so the user gets an Allow/Deny button for each Short.
-Allowed -> public; record "public" in state.json. Denied or no answer -> leave it private and move on. Never try another way to publish.
-
-## 7. Notify
+## 6. Notify
 Push notification: "Cricket Life Daily: N new ILT20 Shorts ready: <titles>. Tap to approve publishing." (plus any failed step).
