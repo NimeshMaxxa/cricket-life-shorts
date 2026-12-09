@@ -40,7 +40,8 @@
   "match": "Sharjah Warriorz vs Abu Dhabi Knight Riders, Match 24, Sharjah, 9 Dec 2026",
   "made": [
    "pre",
-   "break"
+   "break",
+   "result"
   ],
   "pre": {
    "status": "upload_failed",
@@ -53,6 +54,12 @@
    "video": "videos/ilt20-2026-m24-break.mp4",
    "title": "Sharjah Warriorz Post 183/5, Knight Riders Need 184 | Match 24 | ILT20",
    "note": "Rendered and pushed as 'upload: ilt20-2026-m24-break' (de1669d) 9 Dec 16:23 UTC. Zapier workflow run 01a25b9e-347b-7c67-b5bf-9f624a6aacb5 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Facts from cricketsky.com, cricred.com and crex.com (CREX scorecard tab not fetchable; ESPNcricinfo refused). Not retried automatically; needs user decision."
+  },
+  "result": {
+   "status": "upload_pending",
+   "video": "videos/ilt20-2026-m24-result.mp4",
+   "title": "Sharjah Warriorz Beat Abu Dhabi Knight Riders by 25 Runs | Match 24 | ILT20",
+   "note": "9 Dec 18:3x UTC run. Facts: result/totals from cricred.com (match completed, 183/5 v 158/5) and khelnow/crex result titles ('Sharjah Warriorz won by 25 runs'); Vince/McMullen from cricketsky.com. Player of the Match, ADKR top performers, turning point and updated points table/NRR could not be verified (sites served stale copies) - those scenes dropped. 6 points = 4 (after m23) + win."
   }
  }
 }
