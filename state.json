@@ -45,7 +45,7 @@
    "status": "upload_failed",
    "video": "videos/ilt20-2026-m24-pre.mp4",
    "title": "Knight Riders Win the Toss, Sharjah Warriorz Bat First | Match 24 | ILT20",
-   "note": "Rendered and pushed as 'upload: ilt20-2026-m24-pre' (2d06186) 9 Dec 14:22 UTC. Zapier workflow run 01a25b30-ba0c-7938-8a24-bbf7e9143335 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Not retried automatically; needs user decision."
+   "note": "Rendered and pushed as 'upload: ilt20-2026-m24-pre' (2d06186) 9 Dec 14:22 UTC. Zapier workflow run 01a25b30-ba0c-7938-8a24-bbf7e9143335 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Not retried automatically; needs user decision. User replied 'retry' in session; re-ran workflow on commit 2d06186 (run 01a25b46-2916-7b0a-8944-8ddfce86d068, 14:47 UTC) - failed again, same YouTube 'throttled without retry'."
   }
  }
 }
