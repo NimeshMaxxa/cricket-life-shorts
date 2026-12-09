@@ -5,9 +5,9 @@
    "result"
   ],
   "result": {
-   "status": "uploaded_private",
+   "status": "public",
    "video": "videos/ilt20-2026-m23-result.mp4",
-   "note": "Uploaded private by Zapier workflow test run 9 Dec 2026 03:35 UTC. Publish request not yet approved; ask on next run or when the user approves. 9 Dec 04:05 UTC run: publish request not sent - Windsor has no YouTube account connected. 9 Dec 05:05 UTC run: still blocked - Windsor has no YouTube account connected (only facebook_organic). 9 Dec 06:00 UTC run: still blocked - Windsor still has no YouTube account connected. 9 Dec 07:05 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic). 9 Dec 08:00 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic). 9 Dec 08:06 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic).",
+   "note": "Uploaded private by Zapier workflow test run 9 Dec 2026 03:35 UTC. Publish request not yet approved; ask on next run or when the user approves. 9 Dec 04:05 UTC run: publish request not sent - Windsor has no YouTube account connected. 9 Dec 05:05 UTC run: still blocked - Windsor has no YouTube account connected (only facebook_organic). 9 Dec 06:00 UTC run: still blocked - Windsor still has no YouTube account connected. 9 Dec 07:05 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic). 9 Dec 08:00 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic). 9 Dec 08:06 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic). 9 Dec 08:20 UTC: YouTube status checked via Zapier - already public.",
    "video_id": "Yzf3pkvokAg",
    "uploaded_via": "zapier-workflow",
    "title": "Sharjah Warriorz Beat Dubai Capitals by 4 Wickets | ILT20"

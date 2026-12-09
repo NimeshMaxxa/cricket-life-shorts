@@ -51,10 +51,14 @@ It watches new commits on `main` and uploads ONLY when a commit's first line is 
    failed step; a later run picks it up (any done file whose state isn't public/denied still needs step 6).
 Never upload public. Do not upload directly with Windsor or Zapier unless the user asks; that would duplicate the workflow's upload.
 
-## 6. Ask to publish (approval button)
-For each Short just uploaded (and any earlier `uploads/done/` Short still not public and not denied), call Windsor youtube `update_video_details` with video_id and privacy_status "public".
-This tool is set to need the user's approval, so the user gets an Allow/Deny button for each Short.
-Allowed -> public; record "public" in state.json. Denied or no answer -> leave it private and move on. Never try another way to publish.
+## 6. Ask to publish (user's choice, 9 Dec 2026: via Zapier, approve first)
+Windsor has no YouTube account, so publishing goes through Zapier YouTube.
+- Each run: for every `uploads/done/` Short whose state is not public/denied, GET
+  `https://www.googleapis.com/youtube/v3/videos?part=status&id=<video_id>` (Zapier make_api_get_request); if already public, record "public".
+- New uploads: record "publish_requested" and ask once in the push notification for the user to reply "publish" in the session.
+- Only after his explicit yes in the session: Zapier make_api_mutating_request PUT `https://www.googleapis.com/youtube/v3/videos?part=status`
+  body `{"id":<video_id>,"status":{"privacyStatus":"public","embeddable":true,"license":"youtube","publicStatsViewable":true,"selfDeclaredMadeForKids":false}}`,
+  then GET to confirm and record "public". No -> record "denied", leave private. Never publish another way; never retry a denied publish.
 
 ## 7. Notify
-Push notification: "Cricket Life Daily: N new ILT20 Shorts ready: <titles>. Tap to approve publishing." (plus any failed step).
+Push notification: "Cricket Life Daily: N new ILT20 Shorts ready: <titles>. Reply "publish" in the session to make it public." (plus any failed step).
