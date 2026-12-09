@@ -39,13 +39,20 @@
  "ilt20-2026-m24": {
   "match": "Sharjah Warriorz vs Abu Dhabi Knight Riders, Match 24, Sharjah, 9 Dec 2026",
   "made": [
-   "pre"
+   "pre",
+   "break"
   ],
   "pre": {
    "status": "upload_failed",
    "video": "videos/ilt20-2026-m24-pre.mp4",
    "title": "Knight Riders Win the Toss, Sharjah Warriorz Bat First | Match 24 | ILT20",
    "note": "Rendered and pushed as 'upload: ilt20-2026-m24-pre' (2d06186) 9 Dec 14:22 UTC. Zapier workflow run 01a25b30-ba0c-7938-8a24-bbf7e9143335 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Not retried automatically; needs user decision. User replied 'retry' in session; re-ran workflow on commit 2d06186 (run 01a25b46-2916-7b0a-8944-8ddfce86d068, 14:47 UTC) - failed again, same YouTube 'throttled without retry'. Scheduled 1-hour retry (run 01a25b84-a8e6-7b1a-a69a-00f03bb749b3, 15:55 UTC) failed again, same Zapier YouTube 'throttled without retry'. No further automatic retries."
+  },
+  "break": {
+   "status": "upload_failed",
+   "video": "videos/ilt20-2026-m24-break.mp4",
+   "title": "Sharjah Warriorz Post 183/5, Knight Riders Need 184 | Match 24 | ILT20",
+   "note": "Rendered and pushed as 'upload: ilt20-2026-m24-break' (de1669d) 9 Dec 16:23 UTC. Zapier workflow run 01a25b9e-347b-7c67-b5bf-9f624a6aacb5 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Facts from cricketsky.com, cricred.com and crex.com (CREX scorecard tab not fetchable; ESPNcricinfo refused). Not retried automatically; needs user decision."
   }
  }
 }
