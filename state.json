@@ -35,5 +35,17 @@
    "uploaded_via": "zapier-workflow",
    "note": "Uploaded private by Zapier workflow 9 Dec 2026 10:08 UTC; YouTube confirmed private. Publish approval requested in 9 Dec 10:00 UTC run notification. User approved in session; made public via Zapier make_api_mutating_request; GET confirmed public."
   }
+ },
+ "ilt20-2026-m24": {
+  "match": "Sharjah Warriorz vs Abu Dhabi Knight Riders, Match 24, Sharjah, 9 Dec 2026",
+  "made": [
+   "pre"
+  ],
+  "pre": {
+   "status": "upload_failed",
+   "video": "videos/ilt20-2026-m24-pre.mp4",
+   "title": "Knight Riders Win the Toss, Sharjah Warriorz Bat First | Match 24 | ILT20",
+   "note": "Rendered and pushed as 'upload: ilt20-2026-m24-pre' (2d06186) 9 Dec 14:22 UTC. Zapier workflow run 01a25b30-ba0c-7938-8a24-bbf7e9143335 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Not retried automatically; needs user decision."
+  }
  }
 }
