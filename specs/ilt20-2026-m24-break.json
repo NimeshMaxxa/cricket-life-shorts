@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m24-break","home":"Sharjah Warriorz","away":"Abu Dhabi Knight Riders","tag":"ILT20 · MATCH 24 · INNINGS BREAK","seed":"ilt20-2026-m24-break",
+ "scenes":[
+  {"kicker":"INNINGS BREAK","big":["SW 183/5"],"small":"Sharjah Warriorz post 183 for 5 in 20 overs against Abu Dhabi Knight Riders in Sharjah","theme":"home"},
+  {"kicker":"VINCE UNBEATEN","big":["68*","OFF 51"],"small":"James Vince finished unbeaten on 68 from 51 balls","theme":"home"},
+  {"kicker":"TOP BATTERS","rows":[["James Vince","68* (51)"],["Brandon McMullen","64 (39)"],["Sikandar Raza","19 (12)"]],"small":"Sharjah Warriorz' top scorers, runs (balls)","theme":"home"},
+  {"kicker":"ADKR BOWLING","big":["RUSSELL","1/34"],"small":"Andre Russell took 1 for 34 in 4 overs, bowling Mohammad Nabi. Tahir Zaman removed McMullen and Amshi de Silva got Raza","theme":"away"},
+  {"kicker":"YOUR CALL","big":["184","TO WIN"],"small":"Can Abu Dhabi Knight Riders chase 184 in Sharjah? Tell us in the comments","theme":"away"}
+ ]}
