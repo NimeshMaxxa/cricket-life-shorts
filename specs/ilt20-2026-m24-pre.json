@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m24-pre","home":"Sharjah Warriorz","away":"Abu Dhabi Knight Riders","tag":"ILT20 · MATCH 24 · TOSS","seed":"ilt20-2026-m24-pre",
+ "scenes":[
+  {"kicker":"MATCH 24 · SHARJAH","big":["SW vs ADKR"],"small":"Sharjah Warriorz host Abu Dhabi Knight Riders at Sharjah Cricket Stadium, 6:30 PM local","theme":"brand"},
+  {"kicker":"TOSS","big":["ADKR","BOWL FIRST"],"small":"Jason Holder's Abu Dhabi Knight Riders won the toss and chose to bowl","theme":"away"},
+  {"kicker":"SW BAT FIRST","big":["RAZA'S","WARRIORZ"],"small":"Sikandar Raza (c), Tim Seifert (wk), James Vince, Mohammad Nabi, Adil Rashid and Adam Milne all play","theme":"home"},
+  {"kicker":"POINTS TABLE","rows":[["Gulf Giants (8)","12 | +0.996"],["MI Emirates (8)","12 | +0.199"],["Knight Riders (7)","8 | +0.136"],["Dubai Capitals (7)","6 | -0.551"],["Sharjah Warriorz (8)","4 | -0.207"],["Desert Vipers (8)","4 | -0.574"]],"small":"(Played) · Points | NRR, before Match 24","theme":"brand"},
+  {"kicker":"YOUR CALL","big":["WHAT'S PAR","IN SHARJAH?"],"small":"Sharjah Warriorz bat first. What total do they need to win? Tell us in the comments","theme":"home"}
+ ]}
