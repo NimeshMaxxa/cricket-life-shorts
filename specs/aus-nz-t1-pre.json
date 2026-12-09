@@ -1,0 +1,8 @@
+{"id":"aus-nz-t1-pre","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 1ST TEST · PERTH","seed":"aus-nz-t1-pre",
+ "scenes":[
+  {"kicker":"TOSS · DAY 1","big":["AUSTRALIA","WIN THE TOSS"],"small":"Pat Cummins' side will bat first at Perth Stadium","theme":"home"},
+  {"kicker":"SERIES OPENER","big":["TEST 1","OF 4"],"small":"Perth, then Adelaide, the MCG on Boxing Day and the SCG in January","theme":"brand"},
+  {"kicker":"AUSTRALIA XI","rows":[["Head · Renshaw","Clayton"],["Smith · Green","Inglis"],["Carey (wk) · Cummins (c)","Starc"],["Rocchiccioli","Boland"]],"small":"Debuts for Jack Clayton and Corey Rocchiccioli","theme":"home"},
+  {"kicker":"WTC STAKES","big":["NZ CAN","GO 2ND"],"small":"A New Zealand win in Perth would lift them above Australia into second in the World Test Championship","theme":"away"},
+  {"kicker":"YOUR CALL","big":["WHO WINS","IN PERTH?"],"small":"Australia or New Zealand? Drop your prediction in the comments","theme":"brand"}
+ ]}
