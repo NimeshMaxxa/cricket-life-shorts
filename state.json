@@ -16,8 +16,10 @@
    "pre"
   ],
   "pre": {
-   "status": "rendered",
-   "video": "videos/aus-nz-t1-pre.mp4"
+   "status": "rendered_not_uploaded",
+   "video": "videos/aus-nz-t1-pre.mp4",
+   "title": "Australia Win the Toss and Bat in Perth | 1st Test | AUS vs NZ",
+   "note": "Windsor upload_video refused 9 Dec 2026 ~02:05 UTC: daily YouTube upload limit (1/day) reached; resets midnight Pacific (08:00 UTC). Upload privately on a later run."
   }
  }
 }
