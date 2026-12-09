@@ -16,7 +16,8 @@
  "aus-nz-t1": {
   "match": "Australia vs New Zealand, 1st Test, Perth, 9-13 Dec 2026",
   "made": [
-   "pre"
+   "pre",
+   "day1"
   ],
   "pre": {
    "status": "public",
@@ -25,6 +26,11 @@
    "note": "Uploaded privately via Zapier YouTube upload_video 9 Dec 2026 03:31 UTC (Windsor 1/day limit bypassed).",
    "video_id": "mDZpOHJU_UU",
    "uploaded_via": "zapier"
+  },
+  "day1": {
+   "status": "queued",
+   "video": "videos/aus-nz-t1-day1.mp4",
+   "title": "Debutant Jack Clayton Hits 109* as Australia Reach 294/6 | Day 1 | AUS vs NZ"
   }
  }
 }

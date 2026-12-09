@@ -1,0 +1,8 @@
+{"id":"aus-nz-t1-day1","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 1ST TEST · PERTH","seed":"aus-nz-t1-day1-b",
+ "scenes":[
+  {"kicker":"DAY 1 STUMPS","big":["AUS","294/6"],"small":"Australia chose to bat and finished day one on 294/6 after 90 overs at Perth Stadium","theme":"home"},
+  {"kicker":"DEBUT CENTURY","big":["CLAYTON","109*"],"small":"Jack Clayton made a maiden Test hundred on debut: 109 not out off 267 balls","theme":"home"},
+  {"kicker":"AUSTRALIA BATTING","rows":[["Jack Clayton","109*"],["Cameron Green","59"],["Pat Cummins","34*"],["Steve Smith","28"]],"small":"Cummins is unbeaten alongside Clayton at stumps","theme":"home"},
+  {"kicker":"NZ BOWLING","rows":[["Rachin Ravindra","2-14"],["Nathan Smith","1-60"],["Matt Henry","1 WKT"],["Will O'Rourke","1 WKT"]],"small":"Ravindra removed Green and Inglis in the final session","theme":"away"},
+  {"kicker":"YOUR CALL","big":["WHO WINS","DAY 2?"],"small":"Can New Zealand wrap up the tail, or will Australia pass 350? Tell us in the comments","theme":"brand"}
+ ]}
