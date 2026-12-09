@@ -16,5 +16,5 @@ State: state.json keys `aus-nz-t<N>` -> list of Shorts made.
 Only from the sports data tool (league "cricket") or reputable cricket sites (ESPNcricinfo, cricket.com.au, ICC, Wisden, BBC). Never guess. Drop unverifiable scenes.
 
 ## Upload and publish
-Same as RUNBOOK.md steps 5-7: upload_video as **private**, then update_video_details privacy_status "public" which needs the user's approval button.
+Same as RUNBOOK.md steps 5-7: queue the Short for the Zapier workflow (`uploads/pending/<id>.json` + an `upload: <id>` commit), which uploads it as **private**; then update_video_details privacy_status "public" which needs the user's approval button.
 Titles end with "| AUS vs NZ"; hashtags `#shorts #AUSvNZ #TestCricket #cricket #BlackCaps`.

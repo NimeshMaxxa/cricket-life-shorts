@@ -5,9 +5,12 @@
    "result"
   ],
   "result": {
-   "status": "rendered_not_uploaded",
+   "status": "uploaded_private",
    "video": "videos/ilt20-2026-m23-result.mp4",
-   "note": "Windsor upload_video refused 8 Dec 2026 ~18:40 UTC: daily YouTube upload limit (1/day) reached; resets midnight Pacific. Upload privately on a later run."
+   "note": "Uploaded private by Zapier workflow test run 9 Dec 2026 03:35 UTC. Publish request not yet approved; ask on next run or when the user approves.",
+   "video_id": "Yzf3pkvokAg",
+   "uploaded_via": "zapier-workflow",
+   "title": "Sharjah Warriorz Beat Dubai Capitals by 4 Wickets | ILT20"
   }
  },
  "aus-nz-t1": {

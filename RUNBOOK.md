@@ -36,13 +36,23 @@ then `python3 render.py specs/<file>.json videos/<match_id>-<kind>.mp4`. Look at
 Commit the mp4 + spec + updated state.json and push to `main`.
 Public URL: `https://raw.githubusercontent.com/NimeshMaxxa/cricket-life-shorts/main/videos/<file>.mp4`
 
-## 5. Upload (private)
-Windsor.ai connector `youtube`, action `upload_video`: video_url above, title (<=100 chars, ends with "| ILT20"),
-description with facts + question + `#shorts #ILT20 #cricket` + team hashtags, made_for_kids=false,
-privacy_status=**private**, category_id "17" (Sports). Never upload public. Record video id in state.json and push.
+## 5. Upload (private) - via the Zapier workflow, NOT Windsor
+Windsor upload_video is capped at 1 upload/day, so uploads go through the Zapier workflow
+"Upload Cricket Life Shorts to YouTube (private)" (https://zapier.com/workflow/01a258de-7a6b-7708-9b9c-01772cb88f31).
+It watches new commits on `main` and uploads ONLY when a commit's first line is exactly `upload: <short-id>`.
+1. Write `uploads/pending/<short-id>.json`:
+   `{"id","video_path":"videos/<short-id>.mp4","title"(<=100 chars),"description","tags":[...],"category_id":"17"}`
+   Title ends with "| ILT20" (or "| AUS vs NZ" for the Test series); description = facts + question + hashtags.
+2. Commit the mp4, spec and pending json TOGETHER in one commit whose message first line is `upload: <short-id>`, then push.
+   (One `upload:` commit per Short. Other commits must never start with `upload:`.)
+3. The workflow uploads as **private** and commits `uploads/done/<short-id>.json` (`video_id`, `url`) with message
+   `zapier: uploaded <short-id> ...`. Poll with `git pull` every 60 s for up to 20 min for that file.
+   Got it -> record video_id + status "uploaded_private" in state.json and push. Not there after 20 min -> report it as a
+   failed step; a later run picks it up (any done file whose state isn't public/denied still needs step 6).
+Never upload public. Do not upload directly with Windsor or Zapier unless the user asks; that would duplicate the workflow's upload.
 
 ## 6. Ask to publish (approval button)
-For each Short just uploaded, call Windsor youtube `update_video_details` with video_id and privacy_status "public".
+For each Short just uploaded (and any earlier `uploads/done/` Short still not public and not denied), call Windsor youtube `update_video_details` with video_id and privacy_status "public".
 This tool is set to need the user's approval, so the user gets an Allow/Deny button for each Short.
 Allowed -> public; record "public" in state.json. Denied or no answer -> leave it private and move on. Never try another way to publish.
 
