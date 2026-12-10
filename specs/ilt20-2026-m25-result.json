@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m25-result","home":"Dubai Capitals","away":"Gulf Giants","tag":"ILT20 · MATCH 25 · RESULT","seed":"ilt20-2026-m25-result",
+ "scenes":[
+  {"kicker":"RESULT · DUBAI","big":["CAPITALS WIN","BY 4 WICKETS"],"small":"Dubai Capitals beat table-toppers Gulf Giants in Match 25","theme":"home"},
+  {"kicker":"GG BATTED FIRST","big":["168/8"],"small":"Gulf Giants in 20 overs after Dubai Capitals won the toss and chose to bowl","theme":"away"},
+  {"kicker":"THE CHASE","big":["174/6"],"small":"Dubai Capitals chased down 169, finishing on 174 for 6 in their 20 overs","theme":"home"},
+  {"kicker":"POINTS TABLE","rows":[["Gulf Giants (9)","12 | +0.850"],["MI Emirates (8)","12 | +0.199"],["Knight Riders (8)","8 | -0.039"],["Dubai Capitals (8)","8 | -0.446"],["Sharjah Warriorz (9)","6 | -0.041"],["Desert Vipers (8)","4 | -0.574"]],"small":"(Played) · Points | NRR, after Match 25","theme":"brand"},
+  {"kicker":"YOUR CALL","big":["8 POINTS"],"small":"Dubai Capitals move level with the Knight Riders. Can they reach the playoffs? Tell us in the comments","theme":"home"}
+ ]}
