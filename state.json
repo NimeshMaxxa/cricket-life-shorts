@@ -99,10 +99,10 @@
    "note": "10 Dec 2026 16:0x-16:35 UTC run: innings break due (GG batted first; CREX series page showed GG '168/820.0', i.e. 168/8 in 20 overs, DC yet to bat). Final top batters/bowlers could not be verified - CREX match page/scorecard, crictracker and khelnow served stale mid-innings copies (last 149/3 after 17 ov), ESPNcricinfo and cricketworld refused. Short skipped rather than built on unverified figures; marked made so it is not produced late."
   },
   "result": {
-   "status": "publish_requested",
+   "status": "public",
    "video": "videos/ilt20-2026-m25-result.mp4",
    "title": "Dubai Capitals Beat Gulf Giants by 4 Wickets | Match 25 | ILT20",
-   "note": "10 Dec 2026 18:0x-18:20 UTC run. Facts: result 'Dubai Capitals won by 4 wickets', GG 168/8 (20 ov), DC 174/6 (20 ov), toss from CREX match-details and CREX series matches page; points table after Match 25 from CREX points-table page (GG/DC played and NRR changed vs pre-match table). Player of the Match, top performers and turning point could not be verified (CREX scorecard not fetchable, crictracker/khelnow stale, ESPNcricinfo refused, ilt20.ae not loaded, no match reports yet) - scenes dropped. Uploaded private by Zapier workflow 10 Dec 18:19 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification.",
+   "note": "10 Dec 2026 18:0x-18:20 UTC run. Facts: result 'Dubai Capitals won by 4 wickets', GG 168/8 (20 ov), DC 174/6 (20 ov), toss from CREX match-details and CREX series matches page; points table after Match 25 from CREX points-table page (GG/DC played and NRR changed vs pre-match table). Player of the Match, top performers and turning point could not be verified (CREX scorecard not fetchable, crictracker/khelnow stale, ESPNcricinfo refused, ilt20.ae not loaded, no match reports yet) - scenes dropped. Uploaded private by Zapier workflow 10 Dec 18:19 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. User replied 'public' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
    "video_id": "ZAKiI-HG5XU",
    "uploaded_via": "zapier-workflow"
   }
