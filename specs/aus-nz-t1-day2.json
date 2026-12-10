@@ -1,0 +1,8 @@
+{"id":"aus-nz-t1-day2","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 1ST TEST · PERTH","seed":"aus-nz-t1-day2",
+ "scenes":[
+  {"kicker":"DAY 2 STUMPS","big":["NZ","148/2"],"small":"New Zealand trail Australia's 379 by 231 runs after 58 overs in Perth","theme":"away"},
+  {"kicker":"DEBUT CENTURY","big":["CLAYTON","144"],"small":"Debutant Jack Clayton added 35 to his overnight 109* and made 144 off 339 balls as Australia were all out for 379","theme":"home"},
+  {"kicker":"DAY 2 STARS","rows":[["Jack Clayton (AUS)","144"],["Henry Nicholls (NZ)","74*"],["Pat Cummins (AUS)","51"],["Rachin Ravindra (NZ)","3-44"]],"small":"Ravindra finished with three wickets in Australia's innings","theme":"brand"},
+  {"kicker":"KEY MOMENT","big":["139-RUN","STAND"],"small":"After Starc removed Tom Latham for 2, Devon Conway and Henry Nicholls added 139 for the second wicket","theme":"away"},
+  {"kicker":"YOUR CALL","big":["WHO LEADS","AFTER DAY 3?"],"small":"Can New Zealand bat past 379, or will Australia take a first-innings lead? Tell us in the comments","theme":"brand"}
+ ]}
