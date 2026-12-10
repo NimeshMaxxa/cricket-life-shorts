@@ -85,10 +85,12 @@
    "pre"
   ],
   "pre": {
-   "status": "upload_pending",
+   "status": "publish_requested",
    "video": "videos/ilt20-2026-m25-pre.mp4",
    "title": "Dubai Capitals Win the Toss, Gulf Giants Bat First | Match 25 | ILT20",
-   "note": "10 Dec 2026 14:1x UTC run. Toss ('Dubai Capitals won the toss and elected to BOWL first'), venue and 2:30 PM UTC start from CREX match page; points table (after Match 24) from CREX series page. Playing XIs only shown as 'Probable XI' - left out."
+   "note": "10 Dec 2026 14:1x UTC run. Toss ('Dubai Capitals won the toss and elected to BOWL first'), venue and 2:30 PM UTC start from CREX match page; points table (after Match 24) from CREX series page. Playing XIs only shown as 'Probable XI' - left out. Uploaded private by Zapier workflow 10 Dec 14:14 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification.",
+   "video_id": "8Qtms1Qw4sw",
+   "uploaded_via": "zapier-workflow"
   }
  }
 }
