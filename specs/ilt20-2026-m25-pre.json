@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m25-pre","home":"Dubai Capitals","away":"Gulf Giants","tag":"ILT20 · MATCH 25 · TOSS","seed":"ilt20-2026-m25-pre",
+ "scenes":[
+  {"kicker":"MATCH 25 · DUBAI","big":["DC vs GG"],"small":"Dubai Capitals host Gulf Giants at Dubai International Cricket Stadium, 6:30 PM local","theme":"brand"},
+  {"kicker":"TOSS","big":["DC","BOWL FIRST"],"small":"Dubai Capitals won the toss and chose to bowl","theme":"home"},
+  {"kicker":"GG BAT FIRST","big":["GIANTS","SET THE TARGET"],"small":"Table-topping Gulf Giants bat first in Dubai","theme":"away"},
+  {"kicker":"POINTS TABLE","rows":[["Gulf Giants (8)","12 | +0.996"],["MI Emirates (8)","12 | +0.199"],["Knight Riders (8)","8 | -0.039"],["Sharjah Warriorz (9)","6 | -0.041"],["Dubai Capitals (7)","6 | -0.551"],["Desert Vipers (8)","4 | -0.574"]],"small":"(Played) · Points | NRR, before Match 25","theme":"brand"},
+  {"kicker":"YOUR CALL","big":["WHAT'S PAR","IN DUBAI?"],"small":"Gulf Giants bat first. What total do they need to win? Tell us in the comments","theme":"away"}
+ ]}
