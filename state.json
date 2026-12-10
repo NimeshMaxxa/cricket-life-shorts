@@ -82,7 +82,8 @@
  "ilt20-2026-m25": {
   "match": "Dubai Capitals vs Gulf Giants, Match 25, Dubai, 10 Dec 2026",
   "made": [
-   "pre"
+   "pre",
+   "break"
   ],
   "pre": {
    "status": "public",
@@ -91,6 +92,10 @@
    "note": "10 Dec 2026 14:1x UTC run. Toss ('Dubai Capitals won the toss and elected to BOWL first'), venue and 2:30 PM UTC start from CREX match page; points table (after Match 24) from CREX series page. Playing XIs only shown as 'Probable XI' - left out. Uploaded private by Zapier workflow 10 Dec 14:14 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
    "video_id": "8Qtms1Qw4sw",
    "uploaded_via": "zapier-workflow"
+  },
+  "break": {
+   "status": "skipped",
+   "note": "10 Dec 2026 16:0x-16:35 UTC run: innings break due (GG batted first; CREX series page showed GG '168/820.0', i.e. 168/8 in 20 overs, DC yet to bat). Final top batters/bowlers could not be verified - CREX match page/scorecard, crictracker and khelnow served stale mid-innings copies (last 149/3 after 17 ov), ESPNcricinfo and cricketworld refused. Short skipped rather than built on unverified figures; marked made so it is not produced late."
   }
  }
 }
