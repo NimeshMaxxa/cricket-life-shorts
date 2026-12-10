@@ -40,9 +40,15 @@
    "status": "public",
    "video": "videos/aus-nz-t1-day2.mp4",
    "title": "Clayton 144 on Debut, New Zealand Reply 148/2 | Day 2 | AUS vs NZ",
-   "note": "10 Dec 2026 10:0x UTC run. Facts: AUS 379 all out (112.5 ov), Clayton 144 (339), Cummins 51, Ravindra 3-44, Latham c keeper b Starc 2 from ESPN (espn.com.au day-2 page); 139 2nd-wkt stand from Stuff; stumps NZ 148/2 (58 ov) and Nicholls 74* from VAVEL + CREX. Conway's dismissal (score/bowler) and Australian day-2 bowling figures could not be verified - left out. Uploaded private by Zapier workflow 10 Dec 10:03 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
+   "note": "10 Dec 2026 10:0x UTC run. Facts: AUS 379 all out (112.5 ov), Clayton 144 (339), Cummins 51, Ravindra 3-44, Latham c keeper b Starc 2 from ESPN (espn.com.au day-2 page); 139 2nd-wkt stand from Stuff; stumps NZ 148/2 (58 ov) and Nicholls 74* from VAVEL + CREX. Conway's dismissal (score/bowler) and Australian day-2 bowling figures could not be verified - left out. Uploaded private by Zapier workflow 10 Dec 10:03 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public. User asked in session to also publish as a Facebook Reel; published to Cricket Life Page via Windsor create_reel 10 Dec 2026.",
    "video_id": "qHn0IWkbTD8",
-   "uploaded_via": "zapier-workflow"
+   "uploaded_via": "zapier-workflow",
+   "facebook_reel": {
+    "status": "published",
+    "video_id": "1439255878289225",
+    "post_id": "302830786742786_1193220363365925",
+    "via": "windsor create_reel"
+   }
   }
  },
  "ilt20-2026-m24": {
