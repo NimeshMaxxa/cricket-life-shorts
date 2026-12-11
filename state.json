@@ -119,7 +119,8 @@
  "ilt20-2026-m26": {
   "match": "MI Emirates vs Sharjah Warriorz, Match 26, Sharjah, 11 Dec 2026",
   "made": [
-   "pre"
+   "pre",
+   "break"
   ],
   "pre": {
    "status": "public",
@@ -127,6 +128,14 @@
    "title": "Sharjah Warriorz Win the Toss, MI Emirates Bat First | Match 26 | ILT20",
    "note": "11 Dec 2026 15:0x UTC run. Toss ('SW opt to Bowl') and venue Sharjah Cricket Stadium from CREX match page; points table (after Match 25) from CREX series page. Start time and playing XIs not shown - left out. Uploaded private by Zapier workflow 15:08 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
    "video_id": "8FrdaK9R0xU",
+   "uploaded_via": "zapier-workflow"
+  },
+  "break": {
+   "status": "publish_requested",
+   "video": "videos/ilt20-2026-m26-break.mp4",
+   "title": "MI Emirates Post 166/8, Sharjah Warriorz Need 167 | Match 26 | ILT20",
+   "note": "11 Dec 2026 16:0x-16:25 UTC run. Facts: MIE 166/8 (20 ov), full batting card (Waseem 49 (37), Perera 38 (26)) and bowling card (Salamkheil 4-0-25-3, A Rashid 4-0-23-2) from cricketsky.com scorecard (card totals reconcile: runs+extras 166, bowling 20 overs/8 wkts); innings break and target 167 from cricketsky live page; Milne/Raza figures and fall of wickets (80-1 at 8.1) cross-checked on crictracker. CREX served stale mid-innings copies. Uploaded private by Zapier workflow 16:23 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification.",
+   "video_id": "S874kdZC_6Q",
    "uploaded_via": "zapier-workflow"
   }
  }
