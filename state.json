@@ -115,5 +115,19 @@
    "video_id": "ZAKiI-HG5XU",
    "uploaded_via": "zapier-workflow"
   }
+ },
+ "ilt20-2026-m26": {
+  "match": "MI Emirates vs Sharjah Warriorz, Match 26, Sharjah, 11 Dec 2026",
+  "made": [
+   "pre"
+  ],
+  "pre": {
+   "status": "publish_requested",
+   "video": "videos/ilt20-2026-m26-pre.mp4",
+   "title": "Sharjah Warriorz Win the Toss, MI Emirates Bat First | Match 26 | ILT20",
+   "note": "11 Dec 2026 15:0x UTC run. Toss ('SW opt to Bowl') and venue Sharjah Cricket Stadium from CREX match page; points table (after Match 25) from CREX series page. Start time and playing XIs not shown - left out. Uploaded private by Zapier workflow 15:08 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification.",
+   "video_id": "8FrdaK9R0xU",
+   "uploaded_via": "zapier-workflow"
+  }
  }
 }
