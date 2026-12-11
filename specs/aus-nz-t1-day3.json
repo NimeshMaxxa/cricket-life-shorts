@@ -1,0 +1,8 @@
+{"id":"aus-nz-t1-day3","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 1ST TEST · PERTH","seed":"aus-nz-t1-day3",
+ "scenes":[
+  {"kicker":"DAY 3 STUMPS","big":["NZ","383/7"],"small":"New Zealand lead Australia's 379 by 4 runs after 144 overs in Perth","theme":"away"},
+  {"kicker":"NICHOLLS TON","big":["NICHOLLS","125"],"small":"Henry Nicholls made 125 off 277 balls before Pat Cummins took the catch off Corey Rocchiccioli","theme":"away"},
+  {"kicker":"DAY 3 STARS","rows":[["Henry Nicholls (NZ)","125"],["Glenn Phillips (NZ)","79"],["Tom Blundell (NZ)","58*"],["Corey Rocchiccioli (AUS)","4-108"]],"small":"Rocchiccioli has four wickets in New Zealand's innings","theme":"home"},
+  {"kicker":"KEY MOMENT","big":["100+","STAND"],"small":"Glenn Phillips and Tom Blundell put on over 100 for the seventh wicket to take New Zealand past 379 before Rocchiccioli bowled Phillips for 79","theme":"away"},
+  {"kicker":"YOUR CALL","big":["WHO WINS","IN PERTH?"],"small":"New Zealand lead by 4 with three wickets left. Who takes the 1st Test? Tell us in the comments","theme":"brand"}
+ ]}
