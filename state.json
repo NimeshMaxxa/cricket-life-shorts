@@ -18,7 +18,8 @@
   "made": [
    "pre",
    "day1",
-   "day2"
+   "day2",
+   "day3"
   ],
   "pre": {
    "status": "public",
@@ -49,6 +50,14 @@
     "post_id": "302830786742786_1193220363365925",
     "via": "windsor create_reel"
    }
+  },
+  "day3": {
+   "status": "publish_requested",
+   "video": "videos/aus-nz-t1-day3.mp4",
+   "title": "Nicholls 125 as New Zealand Lead by 4 at Stumps | Day 3 | AUS vs NZ",
+   "video_id": "NV1FW4-7SZg",
+   "uploaded_via": "zapier-workflow",
+   "note": "11 Dec 2026 10:0x UTC run. Facts: stumps NZ 383/7 (144 ov), lead by 4, Phillips 79 (154) b Rocchiccioli, Blundell 58* (116), Rocchiccioli 4 wkts / 38-4-108-4 from crictracker live page; stumps score also in VAVEL day-3 headline; Nicholls 125 (277) c Cummins b Rocchiccioli from VAVEL + SEN; Phillips-Blundell 100+ stand from SEN. ABC, cricketnews and VAVEL body served stale mid-day copies; RNZ, cricketworld, mykhel refused. Mitchell's dismissal mode conflicted (caught vs stumped) - left out. Uploaded private by Zapier workflow 10:03 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification."
   }
  },
  "ilt20-2026-m24": {
