@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m26-break","home":"MI Emirates","away":"Sharjah Warriorz","tag":"ILT20 · MATCH 26 · INNINGS BREAK","seed":"ilt20-2026-m26-break",
+ "scenes":[
+  {"kicker":"INNINGS BREAK","big":["MIE 166/8"],"small":"MI Emirates post 166 for 8 in 20 overs against Sharjah Warriorz in Sharjah","theme":"home"},
+  {"kicker":"TOP BATTERS","rows":[["Muhammad Waseem","49 (37)"],["Kusal Perera","38 (26)"]],"small":"MI Emirates' top scorers, runs (balls). The openers had 80 on the board when Perera fell in the 9th over","theme":"home"},
+  {"kicker":"SALAMKHEIL STRIKES","big":["3/25"],"small":"Waqar Salamkheil took 3 for 25 in 4 overs, including both openers","theme":"away"},
+  {"kicker":"TOP BOWLERS","rows":[["Waqar Salamkheil","3/25"],["Adil Rashid","2/23"]],"small":"Sharjah Warriorz' best figures, 4 overs each","theme":"away"},
+  {"kicker":"YOUR CALL","big":["167","TO WIN"],"small":"Can Sharjah Warriorz chase 167 at home? Tell us in the comments","theme":"away"}
+ ]}
