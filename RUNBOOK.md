@@ -55,10 +55,11 @@ Never upload public. Do not upload directly with Windsor or Zapier unless the us
 Windsor has no YouTube account, so publishing goes through Zapier YouTube.
 - Each run: for every `uploads/done/` Short whose state is not public/denied, GET
   `https://www.googleapis.com/youtube/v3/videos?part=status&id=<video_id>` (Zapier make_api_get_request); if already public, record "public".
-- New uploads: record "publish_requested" and ask once in the push notification for the user to reply "publish" in the session.
+- New uploads: record "publish_requested" and ask once in the push notification for the user to reply "publish" (or "public") in the session.
+  Either word counts as explicit approval for the Short(s) awaiting approval (user's choice, 11 Dec 2026).
 - Only after his explicit yes in the session: Zapier make_api_mutating_request PUT `https://www.googleapis.com/youtube/v3/videos?part=status`
   body `{"id":<video_id>,"status":{"privacyStatus":"public","embeddable":true,"license":"youtube","publicStatsViewable":true,"selfDeclaredMadeForKids":false}}`,
   then GET to confirm and record "public". No -> record "denied", leave private. Never publish another way; never retry a denied publish.
 
 ## 7. Notify
-Push notification: "Cricket Life Daily: N new ILT20 Shorts ready: <titles>. Reply "publish" in the session to make it public." (plus any failed step).
+Push notification: "Cricket Life Daily: N new ILT20 Shorts ready: <titles>. Reply "publish" (or "public") in the session to make it public." (plus any failed step).
