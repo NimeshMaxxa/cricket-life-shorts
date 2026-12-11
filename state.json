@@ -120,7 +120,8 @@
   "match": "MI Emirates vs Sharjah Warriorz, Match 26, Sharjah, 11 Dec 2026",
   "made": [
    "pre",
-   "break"
+   "break",
+   "result"
   ],
   "pre": {
    "status": "public",
@@ -136,6 +137,14 @@
    "title": "MI Emirates Post 166/8, Sharjah Warriorz Need 167 | Match 26 | ILT20",
    "note": "11 Dec 2026 16:0x-16:25 UTC run. Facts: MIE 166/8 (20 ov), full batting card (Waseem 49 (37), Perera 38 (26)) and bowling card (Salamkheil 4-0-25-3, A Rashid 4-0-23-2) from cricketsky.com scorecard (card totals reconcile: runs+extras 166, bowling 20 overs/8 wkts); innings break and target 167 from cricketsky live page; Milne/Raza figures and fall of wickets (80-1 at 8.1) cross-checked on crictracker. CREX served stale mid-innings copies. Uploaded private by Zapier workflow 16:23 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification.",
    "video_id": "S874kdZC_6Q",
+   "uploaded_via": "zapier-workflow"
+  },
+  "result": {
+   "status": "publish_requested",
+   "video": "videos/ilt20-2026-m26-result.mp4",
+   "title": "Sharjah Warriorz Beat MI Emirates by 6 Wickets | Match 26 | ILT20",
+   "note": "11 Dec 2026 18:0x-18:16 UTC run. Facts: result 'Sharjah Warriorz won by 6 wickets', MIE 166/8 (20 ov), SW 167/4 (19.2 ov), toss from CREX match-details page and crictracker live page; points table after Match 26 from CREX points-table page (SW/MIE played and NRR changed vs pre-match table). Player of the Match, final chase top performers and turning point could not be verified (ESPNcricinfo refused, cricketsky/CREX match page stale, crictracker only partial cards) - scenes dropped. Uploaded private by Zapier workflow 18:15 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. m26-break still private (GET 18:0x), approval already requested - not re-notified.",
+   "video_id": "xWr9wzb_TlU",
    "uploaded_via": "zapier-workflow"
   }
  }
