@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m27-pre","home":"Abu Dhabi Knight Riders","away":"Desert Vipers","tag":"ILT20 · MATCH 27 · TOSS","seed":"ilt20-2026-m27-pre",
+ "scenes":[
+  {"kicker":"MATCH 27 · DUBAI","big":["ADKR vs DV"],"small":"Abu Dhabi Knight Riders take on Desert Vipers at Dubai International Stadium","theme":"brand"},
+  {"kicker":"TOSS","big":["ADKR","BOWL FIRST"],"small":"Abu Dhabi Knight Riders won the toss and chose to bowl","theme":"home"},
+  {"kicker":"DV BAT FIRST","big":["DESERT VIPERS","SET THE TARGET"],"small":"Bottom-placed Desert Vipers bat first in Dubai","theme":"away"},
+  {"kicker":"POINTS TABLE","rows":[["Gulf Giants (9)","12 | +0.850"],["MI Emirates (9)","12 | +0.138"],["Sharjah Warriorz (10)","8 | -0.002"],["Knight Riders (8)","8 | -0.039"],["Dubai Capitals (8)","8 | -0.446"],["Desert Vipers (8)","4 | -0.574"]],"small":"(Played) · Points | NRR, before Match 27","theme":"brand"},
+  {"kicker":"YOUR CALL","big":["WHAT'S PAR","IN DUBAI?"],"small":"Desert Vipers bat first. What total do they need to win? Tell us in the comments","theme":"away"}
+ ]}
