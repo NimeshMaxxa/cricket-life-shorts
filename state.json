@@ -61,12 +61,12 @@
    "note": "11 Dec 2026 10:0x UTC run. Facts: stumps NZ 383/7 (144 ov), lead by 4, Phillips 79 (154) b Rocchiccioli, Blundell 58* (116), Rocchiccioli 4 wkts / 38-4-108-4 from crictracker live page; stumps score also in VAVEL day-3 headline; Nicholls 125 (277) c Cummins b Rocchiccioli from VAVEL + SEN; Phillips-Blundell 100+ stand from SEN. ABC, cricketnews and VAVEL body served stale mid-day copies; RNZ, cricketworld, mykhel refused. Mitchell's dismissal mode conflicted (caught vs stumped) - left out. Uploaded private by Zapier workflow 10:03 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
   },
   "day4": {
-   "status": "publish_requested",
+   "status": "public",
    "video": "videos/aus-nz-t1-day4.mp4",
    "title": "Blundell 100, Australia 185/4 and Lead by 84 | Day 4 | AUS vs NZ",
    "video_id": "ea_oYSxSui4",
    "uploaded_via": "zapier-workflow",
-   "note": "12 Dec 2026 10:0x UTC run. Facts: stumps AUS 185/4 (63 ov), lead 84, Green 19*/Inglis 6* from VAVEL day-4 stumps headline + CREX title + SEN live (stumps entry); NZ 480 all out, Blundell 100 (7th Test ton) from SEN + VAVEL + headtopics; Smith b O'Rourke 44 and Clayton c sub b O'Rourke 65 from SEN; Head 24 from CREX + headtopics. Day-4 bowling figures conflicted/unavailable (Cummins wicket count differs SEN vs VAVEL; ESPNcricinfo refused) - left out. Uploaded private by Zapier workflow 10:09 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification."
+   "note": "12 Dec 2026 10:0x UTC run. Facts: stumps AUS 185/4 (63 ov), lead 84, Green 19*/Inglis 6* from VAVEL day-4 stumps headline + CREX title + SEN live (stumps entry); NZ 480 all out, Blundell 100 (7th Test ton) from SEN + VAVEL + headtopics; Smith b O'Rourke 44 and Clayton c sub b O'Rourke 65 from SEN; Head 24 from CREX + headtopics. Day-4 bowling figures conflicted/unavailable (Cummins wicket count differs SEN vs VAVEL; ESPNcricinfo refused) - left out. Uploaded private by Zapier workflow 10:09 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
   }
  },
  "ilt20-2026-m24": {
