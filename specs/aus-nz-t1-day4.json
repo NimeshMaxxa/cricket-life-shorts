@@ -1,0 +1,8 @@
+{"id":"aus-nz-t1-day4","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 1ST TEST · PERTH","seed":"aus-nz-t1-day4",
+ "scenes":[
+  {"kicker":"DAY 4 STUMPS","big":["AUS","185/4"],"small":"Australia lead by 84 with six wickets left after 63 overs of their second innings","theme":"home"},
+  {"kicker":"BLUNDELL TON","big":["BLUNDELL","100"],"small":"Tom Blundell made 100, his seventh Test century, as New Zealand were all out for 480 and a 101-run lead","theme":"away"},
+  {"kicker":"DAY 4 BATTERS","rows":[["Tom Blundell (NZ)","100"],["Jack Clayton (AUS)","65"],["Steve Smith (AUS)","44"],["Travis Head (AUS)","24"]],"small":"Debutant Clayton added a fifty to his first-innings 144","theme":"home"},
+  {"kicker":"KEY MOMENT","big":["O'ROURKE","STRIKES"],"small":"Will O'Rourke bowled Steve Smith for 44 off an inside edge, then had Jack Clayton caught in the deep for 65","theme":"away"},
+  {"kicker":"YOUR CALL","big":["FINAL","DAY"],"small":"Australia lead by 84 going into day 5. Draw, Australia or New Zealand? Tell us in the comments","theme":"brand"}
+ ]}
