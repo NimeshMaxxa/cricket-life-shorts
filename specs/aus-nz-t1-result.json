@@ -1,0 +1,8 @@
+{"id":"aus-nz-t1-result","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 1ST TEST · PERTH","seed":"aus-nz-t1-result-b",
+ "scenes":[
+  {"kicker":"RESULT","big":["MATCH","DRAWN"],"small":"Australia 379 & 307/6, New Zealand 480. The 1st Test in Perth ends in a draw","theme":"brand"},
+  {"kicker":"PLAYER OF THE MATCH","big":["CLAYTON","209"],"small":"Debutant Jack Clayton made 144 and 65, the most runs by an Australian on Test debut","theme":"home"},
+  {"kicker":"TOP PERFORMERS","rows":[["Jack Clayton (AUS)","144 & 65"],["Henry Nicholls (NZ)","125"],["Tom Blundell (NZ)","100"],["Will O'Rourke (NZ)","5/44"]],"small":"O'Rourke took his third Test five-wicket haul in Australia's second innings","theme":"away"},
+  {"kicker":"TURNING POINT","big":["CAREY &","CUMMINS"],"small":"With Australia 255/6 on day 5, Alex Carey (60* off 202) and Pat Cummins (16 off 151) batted New Zealand out of the game","theme":"home"},
+  {"kicker":"SERIES 0-0","big":["NEXT:","ADELAIDE"],"small":"The 2nd Test starts on 17 December. Who takes the lead? Tell us in the comments","theme":"brand"}
+ ]}
