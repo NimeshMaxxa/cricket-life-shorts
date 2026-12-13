@@ -26,6 +26,14 @@ Always `git pull --rebase` before pushing (the ILT20 and Test tasks push to the 
    body `{"id":<video_id>,"status":{"privacyStatus":"public","embeddable":true,"license":"youtube","publicStatsViewable":true,"selfDeclaredMadeForKids":false}}`,
    then GET to confirm and record "public" in state.json.
 
+5. Result Facebook Reel (user's choice, 13 Dec 2026: auto-publish, no approval): once the match result is verified, render
+   the `result` Short (RUNBOOK.md steps 2-3), push the mp4 to `main` with a normal commit (NOT `upload:`), then Windsor
+   `facebook_organic` account `302830786742786` execute_action `create_reel` with
+   `{"video_url":"https://raw.githubusercontent.com/NimeshMaxxa/cricket-life-shorts/main/videos/<match_id>-result.mp4","description":<winning post>}`.
+   The description IS that run's result Facebook post (same content rules as step 2: English + Sinhala, question, hashtags),
+   so don't also send a separate text result post. Log it in `<match_id>.fb_posts` and `<match_id>.result.facebook_reel`.
+   The same mp4 then goes to YouTube via the Zapier queue as usual. One result Reel per match.
+
 ## Facts
 Every score, name and figure must appear on a page read in this run. Never guess. If a detail can't be verified, leave it
 out of the post or drop the scene; if nothing can be verified, skip the post / Short and say so in the notification.
