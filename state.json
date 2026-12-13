@@ -207,10 +207,12 @@
    }
   ],
   "pre": {
-   "status": "upload_queued",
+   "status": "public",
    "video": "videos/slind-odi1-pre.mp4",
    "title": "Sri Lanka Bowl First, Kohli and Rohit Hit Back | 1st ODI | IND vs SL",
-   "note": "13 Dec 2026 09:2x UTC run. Facts: toss (SL field) + 69/1 from cricketaddictor live and wisden match page; Gill c K Mendis b D Madushanka 2(7), FOW 4-1, Kohli 37(28), Rohit 26(25), 65 stand from cricketaddictor; series venues/dates from cricket.com.au. Playing XIs/captains not shown on pages read - left out."
+   "note": "13 Dec 2026 09:2x UTC run. Facts: toss (SL field) + 69/1 from cricketaddictor live and wisden match page; Gill c K Mendis b D Madushanka 2(7), FOW 4-1, Kohli 37(28), Rohit 26(25), 65 stand from cricketaddictor; series venues/dates from cricket.com.au. Playing XIs/captains not shown on pages read - left out. Uploaded private by Zapier workflow 09:22 UTC; made public automatically (user's choice 13 Dec) via Zapier make_api_mutating_request; GET confirmed public/processed.",
+   "video_id": "DmBouZRgmkk",
+   "uploaded_via": "zapier-workflow"
   }
  }
 }
