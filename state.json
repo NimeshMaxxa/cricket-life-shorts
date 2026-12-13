@@ -283,10 +283,10 @@
    "pre"
   ],
   "pre": {
-   "status": "upload_queued",
+   "status": "upload_failed",
    "video": "videos/ilt20-2026-m29-pre.mp4",
    "title": "Gulf Giants Win the Toss, Desert Vipers Bat First | Match 29 | ILT20",
-   "note": "13 Dec 2026 15:0x UTC run. Facts: Match 29, Dubai International Cricket Stadium, 8:00 PM IST start, toss GG won and elected to bowl, from crictracker live page (DV 51/2 in 8.5 ov at fetch); points table before Match 29 (with Q marks) from crictracker ILT20 points table, updated 20:35 IST after Match 28. Playing XIs not listed - left out. Seed default."
+   "note": "13 Dec 2026 15:0x UTC run. Facts: Match 29, Dubai International Cricket Stadium, 8:00 PM IST start, toss GG won and elected to bowl, from crictracker live page (DV 51/2 in 8.5 ov at fetch); points table before Match 29 (with Q marks) from crictracker ILT20 points table, updated 20:35 IST after Match 28. Playing XIs not listed - left out. Seed default. Pushed as 'upload: ilt20-2026-m29-pre' (04d2696) 15:12 UTC. Zapier workflow run 01a26ff7-8545-73a3-94fb-528a40dbf33d failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry' (same as m28-result). Not on YouTube. Not retried automatically; needs user decision."
   }
  }
 }
