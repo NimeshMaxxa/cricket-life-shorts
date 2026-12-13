@@ -1,0 +1,8 @@
+{"id":"slind-odi1-result","home":"India","away":"Sri Lanka","tag":"IND vs SL · 1ST ODI · VIZAG","seed":"slind-odi1-result",
+ "scenes":[
+  {"kicker":"SRI LANKA WIN","big":["SRI LANKA","WIN BY 6 WKTS"],"small":"341 chased down with 47 balls to spare: 345/4 in 42.1 overs","theme":"away"},
+  {"kicker":"TWIN CENTURIES","rows":[["Kusal Mendis","123 (95)"],["Pavan Rathnayake","119 (87)"]],"small":"A 243-run third-wicket stand took the game away from India","theme":"away"},
+  {"kicker":"FINISHING THE JOB","rows":[["Dasun Shanaka","26 (13)"],["Janith Liyanage","23 (18)"]],"small":"No more wickets lost after 298/4. Sri Lanka lead the series 1-0","theme":"away"},
+  {"kicker":"TONS IN VAIN","rows":[["Virat Kohli","136 (96)"],["Rohit Sharma","116 (108)"]],"small":"India were bowled out for 340 in 49.5 overs","theme":"home"},
+  {"kicker":"YOUR CALL","big":["CAN INDIA","HIT BACK?"],"small":"2nd ODI in Bengaluru on 16 December. Who wins it? Tell us in the comments","theme":"brand"}
+ ]}
