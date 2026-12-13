@@ -198,7 +198,8 @@
   "match": "India vs Sri Lanka, 1st ODI, Visakhapatnam, 13 Dec 2026",
   "made": [
    "pre",
-   "break"
+   "break",
+   "result"
   ],
   "fb_posts": [
    {
@@ -271,7 +272,10 @@
     "post_id": "302830786742786_1196899339664694",
     "via": "windsor create_reel"
    },
-   "note": "Rendered 13 Dec 16:4x UTC at user's in-session request and published as a Facebook Reel. YouTube upload NOT done yet (status not set) - routine may upload this same mp4 via the Zapier queue."
+   "note": "Rendered 13 Dec 16:4x UTC at user's in-session request and published as a Facebook Reel. YouTube upload NOT done yet (status not set) - routine may upload this same mp4 via the Zapier queue. 13 Dec 17:2x UTC routine run: scene 3 changed to Shanaka 26*, Liyanage 23*, winning six off Nitish Kumar Reddy (balls faced and 298/4 not verifiable this run); facts verified from thehawk.in, thedailystar.net, gulfnews. Re-rendered same path (Reel already published from earlier render), uploaded via Zapier queue 17:23 UTC, made public automatically; GET confirmed public/processed.",
+   "status": "public",
+   "video_id": "qFDhbhq7k98",
+   "uploaded_via": "zapier-workflow"
   }
  },
  "ilt20-2026-m28": {
