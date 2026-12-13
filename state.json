@@ -271,10 +271,10 @@
    "uploaded_via": "zapier-workflow"
   },
   "result": {
-   "status": "upload_pending",
+   "status": "upload_failed",
    "video": "videos/ilt20-2026-m28-result.mp4",
    "title": "Dubai Capitals Beat MI Emirates by 6 Wickets | Match 28 | ILT20",
-   "note": "13 Dec 2026 14:0x UTC run. Facts: 'Dubai Capitals won by 6 wickets', MIE 140/9 (20 ov), DC 142/4 (17.1 ov) from crictracker live page + CREX match-details + thesportsencounter (17 balls remaining); Player of the Match Hassan Khan from crictracker live page; Hassan Khan 4-0-15-3 from crictracker scorecard (break run) + thesportsencounter; Salt half-century (crictracker 76(53) vs thesportsencounter 80*(54) conflict - exact figure left out); points after Match 28 = pre-match CREX table + result, matches thesportsencounter standings; NRR not verified - left out. Seed '-b'. Pre/break YouTube GET 14:0x still private/processed; approval already requested - not re-notified."
+   "note": "13 Dec 2026 14:0x UTC run. Facts: 'Dubai Capitals won by 6 wickets', MIE 140/9 (20 ov), DC 142/4 (17.1 ov) from crictracker live page + CREX match-details + thesportsencounter (17 balls remaining); Player of the Match Hassan Khan from crictracker live page; Hassan Khan 4-0-15-3 from crictracker scorecard (break run) + thesportsencounter; Salt half-century (crictracker 76(53) vs thesportsencounter 80*(54) conflict - exact figure left out); points after Match 28 = pre-match CREX table + result, matches thesportsencounter standings; NRR not verified - left out. Seed '-b'. Pre/break YouTube GET 14:0x still private/processed; approval already requested - not re-notified. Pushed as 'upload: ilt20-2026-m28-result' (9fce316) 14:12 UTC. Zapier workflow run 01a26fc0-7cf4-7451-a47c-c1af9618ae33 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Not retried automatically; needs user decision."
   }
  }
 }
