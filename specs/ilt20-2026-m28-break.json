@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m28-break","home":"Dubai Capitals","away":"MI Emirates","tag":"ILT20 · MATCH 28 · INNINGS BREAK","seed":"ilt20-2026-m28-break-b",
+ "scenes":[
+  {"kicker":"INNINGS BREAK","big":["MIE 140/9"],"small":"MI Emirates post 140 for 9 in 20 overs against Dubai Capitals in Abu Dhabi","theme":"away"},
+  {"kicker":"TOP BATTERS","rows":[["Muhammad Waseem","40 (30)"],["Sanjay Krishnamurthi","28 (26)"]],"small":"MI Emirates' top scorers, runs (balls). MI Emirates were 91/2 before losing 3 wickets for 4 runs","theme":"away"},
+  {"kicker":"HASSAN KHAN STRIKES","big":["3/15"],"small":"Hassan Khan took 3 for 15 in 4 overs, the most economical spell of the innings","theme":"home"},
+  {"kicker":"TOP BOWLERS","rows":[["Hassan Khan","3/15"],["Luke Wood","2/26"]],"small":"Dubai Capitals' best figures. Noor Ahmad also took 2 for 30","theme":"home"},
+  {"kicker":"YOUR CALL","big":["141","TO WIN"],"small":"Can Dubai Capitals chase 141 in Abu Dhabi? Tell us in the comments","theme":"home"}
+ ]}
