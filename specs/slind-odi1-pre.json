@@ -1,0 +1,8 @@
+{"id":"slind-odi1-pre","home":"India","away":"Sri Lanka","tag":"IND vs SL · 1ST ODI · VIZAG","seed":"slind-odi1-pre",
+ "scenes":[
+  {"kicker":"TOSS · 1ST ODI","big":["SRI LANKA","BOWL FIRST"],"small":"Sri Lanka won the toss and chose to field in Visakhapatnam","theme":"away"},
+  {"kicker":"SERIES OPENER","big":["ODI 1","OF 3"],"small":"Visakhapatnam today, then Bengaluru on 16 Dec and Ahmedabad on 19 Dec","theme":"brand"},
+  {"kicker":"EARLY STRIKE","big":["GILL","GONE FOR 2"],"small":"Caught by Kusal Mendis off Dilshan Madushanka with India on 4","theme":"away"},
+  {"kicker":"AFTER 10 OVERS","rows":[["India","69/1"],["Virat Kohli","37 (28)"],["Rohit Sharma","26 (25)"]],"small":"Kohli and Rohit add 65 for the second wicket","theme":"home"},
+  {"kicker":"YOUR CALL","big":["WHAT WILL","INDIA POST?"],"small":"How many will India make batting first? Tell us in the comments","theme":"brand"}
+ ]}
