@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m29-pre","home":"Desert Vipers","away":"Gulf Giants","tag":"ILT20 · MATCH 29 · TOSS","seed":"ilt20-2026-m29-pre",
+ "scenes":[
+  {"kicker":"MATCH 29 · DUBAI","big":["DV vs GG"],"small":"Desert Vipers take on Gulf Giants at Dubai International Cricket Stadium","theme":"brand"},
+  {"kicker":"TOSS","big":["GG","BOWL FIRST"],"small":"Gulf Giants won the toss and chose to bowl","theme":"away"},
+  {"kicker":"DV BAT FIRST","big":["DESERT VIPERS","SET THE TARGET"],"small":"Desert Vipers bat first in Dubai against the table-toppers","theme":"home"},
+  {"kicker":"POINTS TABLE","rows":[["Gulf Giants (9)","12 | +0.850"],["MI Emirates (10)","12 | -0.004"],["Knight Riders (9)","10 | -0.006"],["Dubai Capitals (9)","10 | -0.258"],["Sharjah Warriorz (10)","8 | -0.002"],["Desert Vipers (9)","4 | -0.536"]],"small":"(Played) · Points | NRR, before Match 29. Top four have qualified","theme":"brand"},
+  {"kicker":"YOUR CALL","big":["CAN GG","CHASE IT?"],"small":"Desert Vipers bat first. Can Gulf Giants chase it down? Tell us in the comments","theme":"away"}
+ ]}
