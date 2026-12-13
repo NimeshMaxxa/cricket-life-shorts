@@ -240,6 +240,11 @@
     "utc": "2026-12-13T16:2xZ",
     "post_id": "302830786742786_1196882086333086",
     "summary": "SL 331/4 (40.4 ov), need 10 off 56, 6 wkts; Mendis 123(95) run out (Rahul/Reddy) 38th ov, 100 off 81, maiden ODI ton vs India; Rathnayake 119(87, 17x4 1x6) c Arshdeep b Bumrah, 100 off 77, 4th ODI ton; 243 3rd-wkt stand (2nd-highest ODI stand vs India); FOW 294/3, 298/4; Liyanage + Shanaka at crease; Brar 7.4-0-76-2, Bumrah 1 wkt, Kuldeep 10-1-79-0. Result not yet available. Question: best SL batting vs India in ODI chase. Sources: cricketaddictor live, newsbytesapp x2, crex records."
+   },
+   {
+    "utc": "2026-12-13T16:4xZ",
+    "post_id": "302830786742786_1196899339664694",
+    "summary": "RESULT (user request in session, as Facebook Reel): SL won by 6 wkts, 345/4 (42.1 ov) chasing 341, 47 balls left, lead series 1-0; Mendis 123(95), Rathnayake 119(87) 100 off 77, 243 3rd-wkt stand from 51/2; Shanaka 26(13), Liyanage 23(18); Asitha 4-72, Madushanka/Chameera 2 each; Kohli 136(96), Rohit 116(108), IND 340 (49.5), 7 for 64 from 276/3. Player of the Match not verified - left out. Question: can SL seal series in Bengaluru 16 Dec. Sources: kashmirlife.net report, cricketaddictor live (completed)."
    }
   ],
   "pre": {
@@ -255,6 +260,18 @@
    "video": "videos/slind-odi1-break.mp4",
    "title": "Kohli 136, Rohit 116 as India Post 340 | 1st ODI | IND vs SL",
    "note": "13 Dec 13:2x UTC run. Facts: 340 all out 49.5 ov, Kohli 136(96) c Asitha Fernando b Wellalage, Rohit 116(108) b Madushanka, 230 stand, 7 for 61 in last 9.5 ov, Asitha 4-72, Madushanka 2-74 (ianslive); Chameera 2 wkts, target 341 (adaderana); SL 27/0 after 3.4 ov (cricketaddictor live). No uploads/done file within 20 min of the upload commit (13:2x-13:4x UTC); next run should check for it and publish. 14:2x UTC run: Zapier workflow run for commit 40d4cea FAILED - YouTube upload_video 'throttled without retry' (same error on ilt20-2026-m28-result at 14:13 UTC). Not retried this run."
+  },
+  "result": {
+   "video": "videos/slind-odi1-result.mp4",
+   "spec": "specs/slind-odi1-result.json",
+   "title": "Sri Lanka Chase 341, Mendis and Rathnayake Tons | 1st ODI | IND vs SL",
+   "facebook_reel": {
+    "status": "published",
+    "video_id": "1745964020286441",
+    "post_id": "302830786742786_1196899339664694",
+    "via": "windsor create_reel"
+   },
+   "note": "Rendered 13 Dec 16:4x UTC at user's in-session request and published as a Facebook Reel. YouTube upload NOT done yet (status not set) - routine may upload this same mp4 via the Zapier queue."
   }
  },
  "ilt20-2026-m28": {
