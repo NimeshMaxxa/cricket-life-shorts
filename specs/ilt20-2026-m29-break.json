@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m29-break","home":"Desert Vipers","away":"Gulf Giants","tag":"ILT20 · MATCH 29 · INNINGS BREAK","seed":"ilt20-2026-m29-break",
+ "scenes":[
+  {"kicker":"INNINGS BREAK","big":["DV 173/5"],"small":"Desert Vipers post 173 for 5 in 20 overs against Gulf Giants in Dubai","theme":"home"},
+  {"kicker":"BIG HITTERS","rows":[["Shimron Hetmyer","55 (33)"],["Shadab Khan","45 (19)"]],"small":"Runs (balls) for Desert Vipers","theme":"home"},
+  {"kicker":"HETMYER FIFTY","big":["55","OFF 33"],"small":"Shimron Hetmyer made 55 off 33 balls for Desert Vipers","theme":"home"},
+  {"kicker":"TWO WICKETS EACH","rows":[["Alzarri Joseph","2/39"],["Haider Razzaq","2/36"]],"small":"Gulf Giants' wicket-takers, 4 overs each","theme":"away"},
+  {"kicker":"YOUR CALL","big":["174","TO WIN"],"small":"Can Gulf Giants chase 174 in Dubai? Tell us in the comments","theme":"away"}
+ ]}
