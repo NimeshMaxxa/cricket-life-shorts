@@ -225,6 +225,11 @@
     "utc": "2026-12-13T13:2xZ",
     "post_id": "302830786742786_1196697656351529",
     "summary": "Innings break/chase start: IND 340 all out (49.5); Kohli 136(96) c Asitha b Wellalage, Rohit 116(108) b Madushanka, 230 stand; SL 7 for 61 in last 9.5 ov; Asitha 4-72 (last 3 wkts), Madushanka 2-74, Chameera 2 wkts; SL 27/0 (3.4) Avishka 21(13), Nissanka 5(9). Question: key wicket / can SL chase. Sources: ianslive, adaderana, cricketaddictor live."
+   },
+   {
+    "utc": "2026-12-13T14:2xZ",
+    "post_id": "302830786742786_1196752866346008",
+    "summary": "Chase drinks: SL 97/2 (15 ov), need 244 off 210; Nissanka out at 44/1, Avishka Fernando b Gurnoor Brar 39(26) at 51/2; K Mendis 34*(35), Pavan Rathnayake 10*(15); Brar 4-0-30-2, Arshdeep 5-0-48-0, Kuldeep 1-1-0-0. Question: can Mendis bat deep vs India spin in middle overs. Source: cricketaddictor live (vavel/india.com/fancode stale or blocked)."
    }
   ],
   "pre": {
@@ -236,10 +241,10 @@
    "uploaded_via": "zapier-workflow"
   },
   "break": {
-   "status": "upload_pending",
+   "status": "upload_failed_throttled",
    "video": "videos/slind-odi1-break.mp4",
    "title": "Kohli 136, Rohit 116 as India Post 340 | 1st ODI | IND vs SL",
-   "note": "13 Dec 13:2x UTC run. Facts: 340 all out 49.5 ov, Kohli 136(96) c Asitha Fernando b Wellalage, Rohit 116(108) b Madushanka, 230 stand, 7 for 61 in last 9.5 ov, Asitha 4-72, Madushanka 2-74 (ianslive); Chameera 2 wkts, target 341 (adaderana); SL 27/0 after 3.4 ov (cricketaddictor live). No uploads/done file within 20 min of the upload commit (13:2x-13:4x UTC); next run should check for it and publish."
+   "note": "13 Dec 13:2x UTC run. Facts: 340 all out 49.5 ov, Kohli 136(96) c Asitha Fernando b Wellalage, Rohit 116(108) b Madushanka, 230 stand, 7 for 61 in last 9.5 ov, Asitha 4-72, Madushanka 2-74 (ianslive); Chameera 2 wkts, target 341 (adaderana); SL 27/0 after 3.4 ov (cricketaddictor live). No uploads/done file within 20 min of the upload commit (13:2x-13:4x UTC); next run should check for it and publish. 14:2x UTC run: Zapier workflow run for commit 40d4cea FAILED - YouTube upload_video 'throttled without retry' (same error on ilt20-2026-m28-result at 14:13 UTC). Not retried this run."
   }
  },
  "ilt20-2026-m28": {
