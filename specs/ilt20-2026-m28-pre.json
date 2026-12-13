@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m28-pre","home":"Dubai Capitals","away":"MI Emirates","tag":"ILT20 · MATCH 28 · TOSS","seed":"ilt20-2026-m28-pre",
+ "scenes":[
+  {"kicker":"MATCH 28 · ABU DHABI","big":["DC vs MIE"],"small":"Dubai Capitals take on MI Emirates at Zayed Cricket Stadium, Abu Dhabi","theme":"brand"},
+  {"kicker":"TOSS","big":["DC","BOWL FIRST"],"small":"Dubai Capitals won the toss and chose to bowl","theme":"home"},
+  {"kicker":"MIE BAT FIRST","big":["MI EMIRATES","SET THE TARGET"],"small":"MI Emirates, level on 12 points at the top, bat first in Abu Dhabi","theme":"away"},
+  {"kicker":"POINTS TABLE","rows":[["Gulf Giants (9)","12 | +0.850"],["MI Emirates (9)","12 | +0.138"],["Knight Riders (9)","10 | -0.006"],["Sharjah Warriorz (10)","8 | -0.002"],["Dubai Capitals (8)","8 | -0.446"],["Desert Vipers (9)","4 | -0.536"]],"small":"(Played) · Points | NRR, before Match 28","theme":"brand"},
+  {"kicker":"YOUR CALL","big":["CAN DC","CHASE IT?"],"small":"MI Emirates bat first. Can Dubai Capitals chase it down? Tell us in the comments","theme":"home"}
+ ]}

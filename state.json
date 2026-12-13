@@ -214,5 +214,17 @@
    "video_id": "DmBouZRgmkk",
    "uploaded_via": "zapier-workflow"
   }
+ },
+ "ilt20-2026-m28": {
+  "match": "Dubai Capitals vs MI Emirates, Match 28, Abu Dhabi, 13 Dec 2026",
+  "made": [
+   "pre"
+  ],
+  "pre": {
+   "status": "upload_queued",
+   "video": "videos/ilt20-2026-m28-pre.mp4",
+   "title": "Dubai Capitals Win the Toss, MI Emirates Bat First | Match 28 | ILT20",
+   "note": "13 Dec 2026 10:1x UTC run. Toss ('Toss: Dubai Capitals (fielding)', 'DC elected to bowl'), MIE batting first, venue and 3:30 PM IST start from crictracker live page; venue Zayed Cricket Stadium, Abu Dhabi from CREX match page; points table (after Match 27, played totals = 54) from CREX points-table page. Playing XIs not clearly marked on crictracker - left out."
+  }
  }
 }
