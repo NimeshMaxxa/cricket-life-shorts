@@ -70,10 +70,12 @@
    "note": "12 Dec 2026 10:0x UTC run. Facts: stumps AUS 185/4 (63 ov), lead 84, Green 19*/Inglis 6* from VAVEL day-4 stumps headline + CREX title + SEN live (stumps entry); NZ 480 all out, Blundell 100 (7th Test ton) from SEN + VAVEL + headtopics; Smith b O'Rourke 44 and Clayton c sub b O'Rourke 65 from SEN; Head 24 from CREX + headtopics. Day-4 bowling figures conflicted/unavailable (Cummins wicket count differs SEN vs VAVEL; ESPNcricinfo refused) - left out. Uploaded private by Zapier workflow 10:09 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
   },
   "result": {
-   "status": "pending_upload",
+   "status": "publish_requested",
    "video": "videos/aus-nz-t1-result.mp4",
    "title": "Perth Test Drawn as Carey and Cummins Hold Out | 1st Test | AUS vs NZ",
-   "note": "13 Dec 2026 09:0x UTC run. Facts: draw + Clayton Player of the Match (144 & 65, 209 runs, most by an Australian on Test debut) from devdiscourse (Reuters) + newsbytes + cricketaddictor; Australia 307/6 from devdiscourse + cricketaddictor; O'Rourke 5/44 from newsbytes (VAVEL tea 21.5-8-44-5), third Test five-for from devdiscourse + newsbytes; Carey 60* (202) and Cummins 16 (151) from devdiscourse (Cummins 151 balls also newsbytes); 255/6 from newsbytes + ABC FOW. Whether Australia declared or hands were shaken conflicted (cricketaddictor vs devdiscourse) - left out; 'first draw in Perth since 2015' single-source - left out; WTC standings not used. Day-5 Short skipped (match ended that day). Music seed changed to '-b' (render.py/music.py broadcast error with original seed)."
+   "note": "13 Dec 2026 09:0x UTC run. Facts: draw + Clayton Player of the Match (144 & 65, 209 runs, most by an Australian on Test debut) from devdiscourse (Reuters) + newsbytes + cricketaddictor; Australia 307/6 from devdiscourse + cricketaddictor; O'Rourke 5/44 from newsbytes (VAVEL tea 21.5-8-44-5), third Test five-for from devdiscourse + newsbytes; Carey 60* (202) and Cummins 16 (151) from devdiscourse (Cummins 151 balls also newsbytes); 255/6 from newsbytes + ABC FOW. Whether Australia declared or hands were shaken conflicted (cricketaddictor vs devdiscourse) - left out; 'first draw in Perth since 2015' single-source - left out; WTC standings not used. Day-5 Short skipped (match ended that day). Music seed changed to '-b' (render.py/music.py broadcast error with original seed). Uploaded private by Zapier workflow 09:04 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification.",
+   "video_id": "unqQ63Sg1ak",
+   "uploaded_via": "zapier-workflow"
   }
  },
  "ilt20-2026-m24": {
