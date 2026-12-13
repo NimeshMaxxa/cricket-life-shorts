@@ -289,7 +289,7 @@
    "status": "publish_requested",
    "video": "videos/ilt20-2026-m28-pre.mp4",
    "title": "Dubai Capitals Win the Toss, MI Emirates Bat First | Match 28 | ILT20",
-   "note": "13 Dec 2026 10:1x UTC run. Toss ('Toss: Dubai Capitals (fielding)', 'DC elected to bowl'), MIE batting first, venue and 3:30 PM IST start from crictracker live page; venue Zayed Cricket Stadium, Abu Dhabi from CREX match page; points table (after Match 27, played totals = 54) from CREX points-table page. Playing XIs not clearly marked on crictracker - left out. Uploaded private by Zapier workflow 10:14 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. 13 Dec 11:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 12:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 13:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 14:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 15:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 16:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 17:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified.",
+   "note": "13 Dec 2026 10:1x UTC run. Toss ('Toss: Dubai Capitals (fielding)', 'DC elected to bowl'), MIE batting first, venue and 3:30 PM IST start from crictracker live page; venue Zayed Cricket Stadium, Abu Dhabi from CREX match page; points table (after Match 27, played totals = 54) from CREX points-table page. Playing XIs not clearly marked on crictracker - left out. Uploaded private by Zapier workflow 10:14 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. 13 Dec 11:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 12:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 13:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 14:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 15:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 16:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 17:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 18:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified.",
    "video_id": "qZa9YKuDcyc",
    "uploaded_via": "zapier-workflow"
   },
@@ -297,7 +297,7 @@
    "status": "publish_requested",
    "video": "videos/ilt20-2026-m28-break.mp4",
    "title": "MI Emirates Post 140/9, Dubai Capitals Need 141 | Match 28 | ILT20",
-   "note": "13 Dec 2026 12:0x UTC run. Facts: MIE 140/9 (20 ov), full batting card (Waseem 40 (30), Krishnamurthi 28 (26)), bowling card (Hassan Khan 4-0-15-3, Wood 3-0-26-2, Noor Ahmad 4-0-30-2) and FOW from crictracker full scorecard (reconciles: runs+extras 140, bowling 20 ov/9 wkts, bowler runs 138 + 2 lb); total and target 141 also on khelnow and crictracker live page. Cricinfo refused, ilt20.ae not loaded. Seed '-b' (music broadcast error with original seed). Uploaded private by Zapier workflow 12:08 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 13 Dec 13:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. Result not yet due: no source read at 13:20 UTC showed the match finished (khelnow/CREX stale, cricinfo refused, ilt20.ae not loaded). 13 Dec 14:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 15:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 16:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 17:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified.",
+   "note": "13 Dec 2026 12:0x UTC run. Facts: MIE 140/9 (20 ov), full batting card (Waseem 40 (30), Krishnamurthi 28 (26)), bowling card (Hassan Khan 4-0-15-3, Wood 3-0-26-2, Noor Ahmad 4-0-30-2) and FOW from crictracker full scorecard (reconciles: runs+extras 140, bowling 20 ov/9 wkts, bowler runs 138 + 2 lb); total and target 141 also on khelnow and crictracker live page. Cricinfo refused, ilt20.ae not loaded. Seed '-b' (music broadcast error with original seed). Uploaded private by Zapier workflow 12:08 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 13 Dec 13:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. Result not yet due: no source read at 13:20 UTC showed the match finished (khelnow/CREX stale, cricinfo refused, ilt20.ae not loaded). 13 Dec 14:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 15:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 16:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 17:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 18:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified.",
    "video_id": "4mPsTpMrmBE",
    "uploaded_via": "zapier-workflow"
   },
@@ -312,7 +312,8 @@
   "match": "Desert Vipers vs Gulf Giants, Match 29, Dubai, 13 Dec 2026",
   "made": [
    "pre",
-   "break"
+   "break",
+   "result"
   ],
   "pre": {
    "status": "upload_failed",
@@ -325,6 +326,14 @@
    "video": "videos/ilt20-2026-m29-break.mp4",
    "title": "Desert Vipers Post 173/5, Gulf Giants Need 174 | Match 29 | ILT20",
    "note": "13 Dec 2026 16:0x UTC run. Facts: DV 173-5 (20.0), innings break, Alzarri Joseph 2-39 (4.0) from CREX match page; Hetmyer 55(33) c Ibrahim Zadran b Joseph, Shadab Khan 45(19) c SH Ranjane b Haider Razzaq, Haider Razzaq 4-0-36-2 from crictracker live page (stale at 19.4 ov); target 174 = 173+1. Other DV batters' scores not seen - 'top scorer' claim avoided. Full scorecards (CREX/crictracker) not fetchable this run; cricinfo refused. Seed default. Pushed as 'upload: ilt20-2026-m29-break' (f2b2abc) 16:23 UTC. Zapier workflow run 01a27038-c520-792a-b907-a49d1bc37447 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry' (3rd in a row after m28-result, m29-pre). Not on YouTube. Not retried automatically; needs user decision.",
+   "uploaded_via": "zapier-workflow"
+  },
+  "result": {
+   "status": "publish_requested",
+   "video": "videos/ilt20-2026-m29-result.mp4",
+   "title": "Desert Vipers Beat Gulf Giants by 35 Runs | Match 29 | ILT20",
+   "note": "13 Dec 2026 18:0x-18:20 UTC run. Facts: result 'Desert Vipers beat Gulf Giants by 35 runs', DV 173/5 (20), GG 138/7 (20) from Fancode match page; DV 173-5 (20.0) and Hetmyer 55(33) from CREX match page (stale innings-break copy). Points = pre-match table (m29-pre spec) + DV win. Player of the Match, GG top performers (CREX search title showed Miller 64(43) at 18 ov, not final), turning point and NRR could not be verified (Cricinfo refused, CREX stale, crictracker/CREX scorecard URLs not fetchable) - scenes dropped. Uploaded private by Zapier workflow 18:18 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification.",
+   "video_id": "RVwJ3cAX1vw",
    "uploaded_via": "zapier-workflow"
   }
  }
