@@ -197,7 +197,8 @@
  "slind-odi1": {
   "match": "India vs Sri Lanka, 1st ODI, Visakhapatnam, 13 Dec 2026",
   "made": [
-   "pre"
+   "pre",
+   "break"
   ],
   "fb_posts": [
    {
@@ -228,6 +229,12 @@
    "note": "13 Dec 2026 09:2x UTC run. Facts: toss (SL field) + 69/1 from cricketaddictor live and wisden match page; Gill c K Mendis b D Madushanka 2(7), FOW 4-1, Kohli 37(28), Rohit 26(25), 65 stand from cricketaddictor; series venues/dates from cricket.com.au. Playing XIs/captains not shown on pages read - left out. Uploaded private by Zapier workflow 09:22 UTC; made public automatically (user's choice 13 Dec) via Zapier make_api_mutating_request; GET confirmed public/processed.",
    "video_id": "DmBouZRgmkk",
    "uploaded_via": "zapier-workflow"
+  },
+  "break": {
+   "status": "upload_requested",
+   "video": "videos/slind-odi1-break.mp4",
+   "title": "Kohli 136, Rohit 116 as India Post 340 | 1st ODI | IND vs SL",
+   "note": "13 Dec 13:2x UTC run. Facts: 340 all out 49.5 ov, Kohli 136(96) c Asitha Fernando b Wellalage, Rohit 116(108) b Madushanka, 230 stand, 7 for 61 in last 9.5 ov, Asitha 4-72, Madushanka 2-74 (ianslive); Chameera 2 wkts, target 341 (adaderana); SL 27/0 after 3.4 ov (cricketaddictor live)."
   }
  },
  "ilt20-2026-m28": {

@@ -1,0 +1,8 @@
+{"id":"slind-odi1-break","home":"India","away":"Sri Lanka","tag":"IND vs SL · 1ST ODI · VIZAG","seed":"slind-odi1-break",
+ "scenes":[
+  {"kicker":"INNINGS BREAK","big":["INDIA","340 ALL OUT"],"small":"Bowled out in 49.5 overs. Sri Lanka need 341 to win","theme":"home"},
+  {"kicker":"TWIN CENTURIES","rows":[["Virat Kohli","136 (96)"],["Rohit Sharma","116 (108)"]],"small":"Kohli and Rohit added 230 for the second wicket","theme":"home"},
+  {"kicker":"LATE FIGHTBACK","big":["7 FOR 61"],"small":"Sri Lanka took 7 wickets for 61 runs in the last 9.5 overs of the innings","theme":"away"},
+  {"kicker":"BEST WITH THE BALL","rows":[["Asitha Fernando","4-72"],["Dilshan Madushanka","2-74"]],"small":"Dushmantha Chameera also picked up two wickets","theme":"away"},
+  {"kicker":"YOUR CALL","big":["CAN SRI LANKA","CHASE 341?"],"small":"Who wins the series opener? Tell us in the comments","theme":"brand"}
+ ]}
