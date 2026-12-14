@@ -341,7 +341,8 @@
   "match": "Abu Dhabi Knight Riders vs Dubai Capitals, Match 30, 14 Dec 2026",
   "made": [
    "pre",
-   "break"
+   "break",
+   "result"
   ],
   "pre": {
    "status": "public",
@@ -358,6 +359,14 @@
    "uploaded_via": "zapier-workflow",
    "title": "Faf du Plessis 100 as Dubai Capitals Post 194/5 | Match 30 | ILT20",
    "note": "14 Dec 2026 16:0x-16:25 UTC run. Facts: innings break DC 194/5 (20 ov), full batting card (du Plessis 100 (53) 12x4 3x6, Powell 29 (29), Moores 23* (20)) and ADKR bowling card (Holder 4-0-35-2, Tahir Zaman 4-0-36-2, Narine 4-0-24-0) from ESPN (espn.co.uk) scorecard; card reconciles (bat 189 + extras 5 = 194; bowling runs 193 + lb 1; 5 wkts; 20 ov). du Plessis 100 (53), Holder/Zaman/Narine figures and FoW cross-checked on mrcricketuae (18.2-ov copy). du Plessis's catcher conflicted between sources - left out. CREX and crictracker served stale copies. Uploaded private by Zapier workflow 16:22 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
+  },
+  "result": {
+   "status": "publish_requested",
+   "video": "videos/ilt20-2026-m30-result.mp4",
+   "video_id": "JpyD6S5Zf8I",
+   "uploaded_via": "zapier-workflow",
+   "title": "Knight Riders Beat Dubai Capitals by 4 Wickets | Match 30 | ILT20",
+   "note": "14 Dec 2026 18:05-18:40 UTC run. Facts: result 'ADKR Won by 4 wickets', ADKR 196/6 (19.5), DC 194/5 (20.0) from CREX team matches page and CREX series matches page (read this run); du Plessis 100 (53), venue Zayed Cricket Stadium from ESPN (espn.co.uk) innings-break scorecard. Points table computed from all 30 CREX results (2 pts/win, all teams played 10); tied teams on 12 listed in CREX playoff-fixture order (Q1 GG v ADKR 16 Dec, Eliminator MIE v DC 17 Dec), NRR not verified so omitted. Player of the Match, KR chase top performers and turning point unverifiable (all fetchable pages were stale pre-chase copies) - scenes dropped. Uploaded private by Zapier workflow 18:34 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification."
   }
  }
 }
