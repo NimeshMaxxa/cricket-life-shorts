@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m30-result","home":"Abu Dhabi Knight Riders","away":"Dubai Capitals","tag":"ILT20 · MATCH 30 · RESULT","seed":"ilt20-2026-m30-result",
+ "scenes":[
+  {"kicker":"RESULT · ABU DHABI","big":["KR WIN BY","4 WICKETS"],"small":"Abu Dhabi Knight Riders chased down 195 against Dubai Capitals with one ball to spare","theme":"home"},
+  {"kicker":"FAF HITS 100","big":["100 OFF 53"],"small":"Faf du Plessis made 100 from 53 balls as Dubai Capitals posted 194 for 5","theme":"away"},
+  {"kicker":"THE CHASE","big":["196/6"],"small":"Knight Riders reached 196 for 6 in 19.5 overs at Zayed Cricket Stadium","theme":"home"},
+  {"kicker":"LEAGUE STAGE DONE","rows":[["Gulf Giants (10)","12"],["Knight Riders (10)","12"],["MI Emirates (10)","12"],["Dubai Capitals (10)","10"],["Sharjah Warriorz (10)","8"],["Desert Vipers (10)","6"]],"small":"(Played) · Points after Match 30","theme":"brand"},
+  {"kicker":"PLAYOFFS NEXT","rows":[["Qualifier 1 · 16 Dec","GG v KR"],["Eliminator · 17 Dec","MIE v DC"]],"small":"Who lifts the ILT20 trophy on 20 December? Tell us in the comments","theme":"brand"}
+ ]}
