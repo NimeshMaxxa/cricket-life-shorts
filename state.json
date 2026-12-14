@@ -343,12 +343,12 @@
    "pre"
   ],
   "pre": {
-   "status": "publish_requested",
+   "status": "public",
    "video": "videos/ilt20-2026-m30-pre.mp4",
    "video_id": "CuOk0ZxYNq4",
    "uploaded_via": "zapier-workflow",
    "title": "Knight Riders Win the Toss, Dubai Capitals Bat First | Match 30 | ILT20",
-   "note": "Toss from livescore.com; venue + points table from CREX. Playing XIs not verifiable, omitted. Uploaded private 14 Dec 14:19 UTC; publish requested in notification."
+   "note": "Toss from livescore.com; venue + points table from CREX. Playing XIs not verifiable, omitted. Uploaded private 14 Dec 14:19 UTC; publish requested in notification. User replied 'publish' in session; made public via Zapier PUT, confirmed by GET 14 Dec 2026."
   }
  }
 }
