@@ -336,5 +336,19 @@
    "video_id": "RVwJ3cAX1vw",
    "uploaded_via": "zapier-workflow"
   }
+ },
+ "ilt20-2026-m30": {
+  "match": "Abu Dhabi Knight Riders vs Dubai Capitals, Match 30, 14 Dec 2026",
+  "made": [
+   "pre"
+  ],
+  "pre": {
+   "status": "publish_requested",
+   "video": "videos/ilt20-2026-m30-pre.mp4",
+   "video_id": "CuOk0ZxYNq4",
+   "uploaded_via": "zapier-workflow",
+   "title": "Knight Riders Win the Toss, Dubai Capitals Bat First | Match 30 | ILT20",
+   "note": "Toss from livescore.com; venue + points table from CREX. Playing XIs not verifiable, omitted. Uploaded private 14 Dec 14:19 UTC; publish requested in notification."
+  }
  }
 }
