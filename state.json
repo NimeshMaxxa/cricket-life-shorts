@@ -352,12 +352,12 @@
    "note": "Toss from livescore.com; venue + points table from CREX. Playing XIs not verifiable, omitted. Uploaded private 14 Dec 14:19 UTC; publish requested in notification. User replied 'publish' in session; made public via Zapier PUT, confirmed by GET 14 Dec 2026."
   },
   "break": {
-   "status": "publish_requested",
+   "status": "public",
    "video": "videos/ilt20-2026-m30-break.mp4",
    "video_id": "XoMf6VJeY00",
    "uploaded_via": "zapier-workflow",
    "title": "Faf du Plessis 100 as Dubai Capitals Post 194/5 | Match 30 | ILT20",
-   "note": "14 Dec 2026 16:0x-16:25 UTC run. Facts: innings break DC 194/5 (20 ov), full batting card (du Plessis 100 (53) 12x4 3x6, Powell 29 (29), Moores 23* (20)) and ADKR bowling card (Holder 4-0-35-2, Tahir Zaman 4-0-36-2, Narine 4-0-24-0) from ESPN (espn.co.uk) scorecard; card reconciles (bat 189 + extras 5 = 194; bowling runs 193 + lb 1; 5 wkts; 20 ov). du Plessis 100 (53), Holder/Zaman/Narine figures and FoW cross-checked on mrcricketuae (18.2-ov copy). du Plessis's catcher conflicted between sources - left out. CREX and crictracker served stale copies. Uploaded private by Zapier workflow 16:22 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification."
+   "note": "14 Dec 2026 16:0x-16:25 UTC run. Facts: innings break DC 194/5 (20 ov), full batting card (du Plessis 100 (53) 12x4 3x6, Powell 29 (29), Moores 23* (20)) and ADKR bowling card (Holder 4-0-35-2, Tahir Zaman 4-0-36-2, Narine 4-0-24-0) from ESPN (espn.co.uk) scorecard; card reconciles (bat 189 + extras 5 = 194; bowling runs 193 + lb 1; 5 wkts; 20 ov). du Plessis 100 (53), Holder/Zaman/Narine figures and FoW cross-checked on mrcricketuae (18.2-ov copy). du Plessis's catcher conflicted between sources - left out. CREX and crictracker served stale copies. Uploaded private by Zapier workflow 16:22 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
   }
  }
 }
