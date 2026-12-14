@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m30-pre","home":"Abu Dhabi Knight Riders","away":"Dubai Capitals","tag":"ILT20 · MATCH 30 · TOSS","seed":"ilt20-2026-m30-pre",
+ "scenes":[
+  {"kicker":"MATCH 30 · ABU DHABI","big":["ADKR vs DC"],"small":"Abu Dhabi Knight Riders take on Dubai Capitals at Zayed Cricket Stadium, Abu Dhabi","theme":"brand"},
+  {"kicker":"TOSS","big":["ADKR","BOWL FIRST"],"small":"Abu Dhabi Knight Riders won the toss and chose to field","theme":"home"},
+  {"kicker":"DC BAT FIRST","big":["DUBAI CAPITALS","SET THE TARGET"],"small":"Dubai Capitals, level with ADKR on 10 points, bat first in Abu Dhabi","theme":"away"},
+  {"kicker":"POINTS TABLE","rows":[["Gulf Giants (10)","12 | +0.577"],["MI Emirates (10)","12 | -0.004"],["Knight Riders (9)","10 | -0.006"],["Dubai Capitals (9)","10 | -0.258"],["Sharjah Warriorz (10)","8 | -0.002"],["Desert Vipers (10)","6 | -0.304"]],"small":"(Played) · Points | NRR, before Match 30","theme":"brand"},
+  {"kicker":"YOUR CALL","big":["CAN ADKR","CHASE IT?"],"small":"Dubai Capitals bat first. Can the Knight Riders chase it down? Tell us in the comments","theme":"home"}
+ ]}
