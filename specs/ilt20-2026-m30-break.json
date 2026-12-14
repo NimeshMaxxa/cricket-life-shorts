@@ -1,0 +1,8 @@
+{"id":"ilt20-2026-m30-break","home":"Abu Dhabi Knight Riders","away":"Dubai Capitals","tag":"ILT20 · MATCH 30 · INNINGS BREAK","seed":"ilt20-2026-m30-break",
+ "scenes":[
+  {"kicker":"INNINGS BREAK","big":["DC 194/5"],"small":"Dubai Capitals post 194 for 5 in 20 overs against Abu Dhabi Knight Riders in Abu Dhabi","theme":"away"},
+  {"kicker":"FAF HITS 100","big":["100 OFF 53"],"small":"Captain Faf du Plessis made 100 from 53 balls with 12 fours and 3 sixes","theme":"away"},
+  {"kicker":"TOP BATTERS","rows":[["Faf du Plessis","100 (53)"],["Rovman Powell","29 (29)"]],"small":"Dubai Capitals' top scorers, runs (balls). Tom Moores added 23 not out from 20","theme":"away"},
+  {"kicker":"TOP BOWLERS","rows":[["Jason Holder","2/35"],["Tahir Zaman","2/36"]],"small":"Knight Riders' best figures. Sunil Narine went for just 24 in his 4 overs","theme":"home"},
+  {"kicker":"YOUR CALL","big":["195","TO WIN"],"small":"Can Abu Dhabi Knight Riders chase 195? Tell us in the comments","theme":"home"}
+ ]}
