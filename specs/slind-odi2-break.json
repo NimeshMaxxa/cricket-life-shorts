@@ -1,0 +1,64 @@
+{
+ "id": "slind-odi2-break",
+ "home": "India",
+ "away": "Sri Lanka",
+ "tag": "IND vs SL · 2ND ODI · BENGALURU",
+ "seed": "slind-odi2-break",
+ "scenes": [
+  {
+   "kicker": "INNINGS BREAK",
+   "big": [
+    "INDIA",
+    "397/8"
+   ],
+   "small": "50 overs in Bengaluru. Sri Lanka need 398 to win",
+   "theme": "home"
+  },
+  {
+   "kicker": "ROHIT SHARMA",
+   "big": [
+    "179",
+    "OFF 122"
+   ],
+   "small": "16 fours and 11 sixes before he was caught by Rathnayake off Chameera",
+   "theme": "home"
+  },
+  {
+   "kicker": "THE SUPPORT ACTS",
+   "rows": [
+    [
+     "Ishan Kishan",
+     "64 (46)"
+    ],
+    [
+     "Shubman Gill",
+     "52 (50)"
+    ],
+    [
+     "KL Rahul",
+     "34 (27)"
+    ]
+   ],
+   "small": "Rohit and Gill opened with a stand of 143",
+   "theme": "home"
+  },
+  {
+   "kicker": "STOPPED SHORT OF 400",
+   "big": [
+    "1 RUN",
+    "2 WICKETS"
+   ],
+   "small": "India were 396/6 after 49 overs. Then came Dasun Shanaka's final over",
+   "theme": "away"
+  },
+  {
+   "kicker": "YOUR CALL",
+   "big": [
+    "CAN SRI LANKA",
+    "CHASE 398?"
+   ],
+   "small": "A win seals the series. Tell us in the comments",
+   "theme": "brand"
+  }
+ ]
+}

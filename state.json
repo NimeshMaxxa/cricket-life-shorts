@@ -385,7 +385,8 @@
  "slind-odi2": {
   "match": "India vs Sri Lanka, 2nd ODI, Bengaluru, 16 Dec 2026",
   "made": [
-   "pre"
+   "pre",
+   "break"
   ],
   "fb_posts": [
    {
@@ -407,6 +408,11 @@
     "utc": "2026-12-16T11:5xZ",
     "post_id": "302830786742786_1199980189356609",
     "summary": "IND 320/4 (39.4 ov): Rohit 179(122, 16x4 11x6) c Rathnayake b Chameera 287/3 (35.4), 150 off 107, 9th ODI 150+ (record), oldest to 150+; 100 3rd-wkt stand with Kishan; Kishan passed 50, 4th out (score/dismissal not verified); Rahul 5(7), W Sundar 0(1). Question: highest total SL could chase. Sources: CREX live title, vavel, mykhel 462059, uccricket.live, zoomnews, outlookindia headline. Innings total not yet known - break Short pending."
+   },
+   {
+    "utc": "2026-12-16T12:45Z",
+    "post_id": "302830786742786_1200031969351431",
+    "summary": "INNINGS BREAK: IND 397/8 (50 ov), SL need 398; Rohit 179(122), Kishan 64(46), Gill 52(50), Rahul 34(27); Madushanka 10-0-78-2; 396/6 after 49, Shanaka final over 1 run + 2 wkts. Question: SL target score after 10 overs. Sources: crex series page (397/8, innings break), espn.com scorecard (45.5 ov), dainikjagranmpcg (396/6 after 49, Rahul), outlookindia headline (Shanaka final over), crictracker."
    }
   ],
   "pre": {
@@ -415,6 +421,13 @@
    "title": "Sri Lanka Bowl First, Siraj Returns for India | 2nd ODI | IND vs SL",
    "uploaded_via": "zapier-workflow",
    "note": "16 Dec 08:2x UTC run. Toss, XIs, changes, dew reason from deccanherald + crictoday + CREX match page (crex.com/cricket-live-score/...-11AR). Zapier run 01a27df2-50a2-7453-8dca-58c8fda67387 for commit 4769fe8 FAILED 08:25 UTC: YouTube upload_video 'throttled without retry' (pathirana auction Short hit the same limit 07:13-08:17 UTC). Not retried this run; nothing on YouTube."
+  },
+  "break": {
+   "status": "upload_pending",
+   "video": "videos/slind-odi2-break.mp4",
+   "title": "Rohit 179 as India Post 397/8, Sri Lanka Need 398 | 2nd ODI | IND vs SL",
+   "uploaded_via": "zapier-workflow",
+   "note": "16 Dec 12:2x UTC run. Same sources as the innings-break Facebook post. Pushed as 'upload: slind-odi2-break'."
   }
  }
 }
