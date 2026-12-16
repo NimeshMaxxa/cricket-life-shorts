@@ -462,7 +462,7 @@
       },
       "status": "upload_failed_throttled",
       "uploaded_via": "zapier-workflow",
-      "note": "16 Dec 16:2x UTC run. Zapier run 01a27fb0-d9a7-7baf-a38e-de9a49a95eb4 (commit ed72b60) FAILED 16:33 UTC: YouTube upload_video 'throttled without retry'. Not retried; nothing on YouTube. Facebook Reel is published, so do not post the result again."
+      "note": "16 Dec 16:2x UTC run. Zapier run 01a27fb0-d9a7-7baf-a38e-de9a49a95eb4 (commit ed72b60) FAILED 16:33 UTC: YouTube upload_video 'throttled without retry'. Not retried; nothing on YouTube. Facebook Reel is published, so do not post the result again. 17:2x UTC run: facts re-read on newsable.asianetnews.com; upload retried once via the same queue."
     }
   },
   "ilt20-2026-q1": {
