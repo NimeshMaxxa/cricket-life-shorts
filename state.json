@@ -377,9 +377,29 @@
   "auction": {
    "status": "upload_failed",
    "video": "videos/ipl-2027-pathirana-auction.mp4",
-   "title": "Matheesha Pathirana Sold to Mumbai Indians for \u20b928 Crore | IPL 2027 Auction",
+   "title": "Matheesha Pathirana Sold to Mumbai Indians for ₹28 Crore | IPL 2027 Auction",
    "uploaded_via": "zapier-workflow",
    "note": "Pushed 82455e3 07:08 UTC. Live run 01a27daf failed (YouTube 429). Zapier 'Proposed fix' draft run 01a27db5-d5b8-7508-aa67-fc462429df53 retried 12 times and was cancelled 08:17 UTC (upload_video throttled every time). Not on YouTube. Not retried automatically; needs user decision. Publish only after user approval in session. Facts: MI, Rs 28 cr from CREX headline + india.com; bidding from CREX; career and past prices from iplt20players/thecricpanda; Pant Rs 27 cr from Business Today."
+  }
+ },
+ "slind-odi2": {
+  "match": "India vs Sri Lanka, 2nd ODI, Bengaluru, 16 Dec 2026",
+  "made": [
+   "pre"
+  ],
+  "fb_posts": [
+   {
+    "utc": "2026-12-16T08:2xZ",
+    "post_id": "302830786742786_1199832006038094",
+    "summary": "TOSS: SL (K Mendis) won toss, bowl first, dew expected; Gill would also have bowled; SL unchanged; IND: Siraj for Arshdeep, W Sundar for Kuldeep; both XIs; SL lead 1-0. Question: what total is comfortable to chase. Sources: deccanherald, crictoday, crex 11AR, cricketaddictor live (wicketkeeper differs between sources - not stated)."
+   }
+  ],
+  "pre": {
+   "status": "upload_pending",
+   "video": "videos/slind-odi2-pre.mp4",
+   "title": "Sri Lanka Bowl First, Siraj Returns for India | 2nd ODI | IND vs SL",
+   "uploaded_via": "zapier-workflow",
+   "note": "16 Dec 08:2x UTC run. Toss, XIs, changes, dew reason from deccanherald + crictoday + CREX match page (crex.com/cricket-live-score/...-11AR)."
   }
  }
 }

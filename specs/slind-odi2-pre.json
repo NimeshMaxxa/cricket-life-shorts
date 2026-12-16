@@ -1,0 +1,8 @@
+{"id":"slind-odi2-pre","home":"India","away":"Sri Lanka","tag":"IND vs SL · 2ND ODI · BENGALURU","seed":"slind-odi2-pre",
+ "scenes":[
+  {"kicker":"TOSS · 2ND ODI","big":["SRI LANKA","BOWL FIRST"],"small":"Kusal Mendis wins the toss in Bengaluru and backs his side to chase","theme":"away"},
+  {"kicker":"SERIES ON THE LINE","big":["SRI LANKA","LEAD 1-0"],"small":"Win today and Sri Lanka take the three-match series","theme":"away"},
+  {"kicker":"INDIA · TWO CHANGES","rows":[["Mohammed Siraj","IN"],["Washington Sundar","IN"],["Arshdeep Singh","OUT"],["Kuldeep Yadav","OUT"]],"small":"Sri Lanka are unchanged from the first ODI","theme":"home"},
+  {"kicker":"WHY BOWL FIRST?","big":["THE DEW","FACTOR"],"small":"Mendis expects dew in the second innings. Gill would have bowled too","theme":"brand"},
+  {"kicker":"YOUR CALL","big":["SERIES SEALED","OR 1-1?"],"small":"Who wins in Bengaluru? Tell us in the comments","theme":"brand"}
+ ]}
