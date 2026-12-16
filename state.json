@@ -434,5 +434,18 @@
    "uploaded_via": "zapier-workflow",
    "note": "16 Dec 12:2x UTC run. Same sources as the innings-break Facebook post. Pushed as 'upload: slind-odi2-break'. Zapier run 01a27ee4-6b62-721d-a52f-8d5e26f11f07 (commit f5fa5f8) FAILED 12:49 UTC: YouTube upload_video 'throttled without retry'. Not retried; nothing on YouTube."
   }
+ },
+ "ilt20-2026-q1": {
+  "match": "Gulf Giants vs Abu Dhabi Knight Riders, Qualifier 1, Abu Dhabi, 16 Dec 2026",
+  "made": [
+   "pre"
+  ],
+  "pre": {
+   "status": "upload_failed_throttled",
+   "video": "videos/ilt20-2026-q1-pre.mp4",
+   "title": "Gulf Giants Win the Toss, Knight Riders Bat First | Qualifier 1 | ILT20",
+   "uploaded_via": "zapier-workflow",
+   "note": "16 Dec 14:00-14:27 UTC run. Toss (GG won, field) from fancode.com match page and livescore.com match 1928227; final league table and venue from CREX (series 2GZ, match 14SL); playoff format from khaleejtimes; Match 17 result from livescore 1903947, Match 19 from CREX 14S9. Playing XIs not available, omitted. Zapier run 01a27f37-f54b-73ee-a73e-6d55d7db3a99 (commit 171f3eb) FAILED 14:21 UTC: YouTube upload_video 'throttled without retry'. Not retried; no video_id."
+  }
  }
 }
