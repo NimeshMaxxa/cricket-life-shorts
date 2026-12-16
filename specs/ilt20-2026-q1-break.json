@@ -1,0 +1,65 @@
+{
+ "id": "ilt20-2026-q1-break",
+ "home": "Gulf Giants",
+ "away": "Abu Dhabi Knight Riders",
+ "tag": "ILT20 · QUALIFIER 1 · BREAK",
+ "seed": "ilt20-2026-q1-break",
+ "scenes": [
+  {
+   "kicker": "INNINGS BREAK",
+   "big": [
+    "ADKR 220/6"
+   ],
+   "small": "Abu Dhabi Knight Riders post 220 for 6 in 20 overs against Gulf Giants in Abu Dhabi",
+   "theme": "away"
+  },
+  {
+   "kicker": "WHAT A FINISH",
+   "big": [
+    "60 RUNS",
+    "LAST 2 OVERS"
+   ],
+   "small": "32 off the 19th over and 28 off the 20th. Jason Holder ended 35 not out from 10 balls",
+   "theme": "away"
+  },
+  {
+   "kicker": "TOP BATTERS",
+   "rows": [
+    [
+     "Moeen Ali",
+     "53 (19)"
+    ],
+    [
+     "Finn Allen",
+     "51 (33)"
+    ]
+   ],
+   "small": "Runs (balls). Moeen hit 6 fours and 3 sixes",
+   "theme": "away"
+  },
+  {
+   "kicker": "TOP BOWLERS",
+   "rows": [
+    [
+     "Wahidullah Zadran",
+     "4/21"
+    ],
+    [
+     "Tabraiz Shamsi",
+     "1/31"
+    ]
+   ],
+   "small": "Gulf Giants' best figures. Wahidullah took 4 wickets in his 4 overs",
+   "theme": "home"
+  },
+  {
+   "kicker": "YOUR CALL",
+   "big": [
+    "221",
+    "TO WIN"
+   ],
+   "small": "The winner goes straight to the final. Can Gulf Giants chase 221? Tell us in the comments",
+   "theme": "home"
+  }
+ ]
+}
