@@ -395,11 +395,11 @@
    }
   ],
   "pre": {
-   "status": "upload_pending",
+   "status": "upload_failed_throttled",
    "video": "videos/slind-odi2-pre.mp4",
    "title": "Sri Lanka Bowl First, Siraj Returns for India | 2nd ODI | IND vs SL",
    "uploaded_via": "zapier-workflow",
-   "note": "16 Dec 08:2x UTC run. Toss, XIs, changes, dew reason from deccanherald + crictoday + CREX match page (crex.com/cricket-live-score/...-11AR)."
+   "note": "16 Dec 08:2x UTC run. Toss, XIs, changes, dew reason from deccanherald + crictoday + CREX match page (crex.com/cricket-live-score/...-11AR). Zapier run 01a27df2-50a2-7453-8dca-58c8fda67387 for commit 4769fe8 FAILED 08:25 UTC: YouTube upload_video 'throttled without retry' (pathirana auction Short hit the same limit 07:13-08:17 UTC). Not retried this run; nothing on YouTube."
   }
  }
 }
