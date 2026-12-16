@@ -1,0 +1,75 @@
+{
+ "id": "ilt20-2026-q1-pre",
+ "home": "Gulf Giants",
+ "away": "Abu Dhabi Knight Riders",
+ "tag": "ILT20 · QUALIFIER 1 · TOSS",
+ "seed": "ilt20-2026-q1-pre",
+ "scenes": [
+  {
+   "kicker": "QUALIFIER 1 · ABU DHABI",
+   "big": [
+    "GG vs ADKR"
+   ],
+   "small": "Gulf Giants take on Abu Dhabi Knight Riders at Zayed Cricket Stadium. The winner goes straight to the final",
+   "theme": "brand"
+  },
+  {
+   "kicker": "TOSS",
+   "big": [
+    "GIANTS",
+    "BOWL FIRST"
+   ],
+   "small": "Gulf Giants won the toss and chose to field",
+   "theme": "home"
+  },
+  {
+   "kicker": "ADKR BAT FIRST",
+   "big": [
+    "1-1 THIS",
+    "SEASON"
+   ],
+   "small": "Knight Riders won Match 17 by 4 wickets. Giants won Match 19 by 6 wickets",
+   "theme": "away"
+  },
+  {
+   "kicker": "FINAL LEAGUE TABLE",
+   "rows": [
+    [
+     "Gulf Giants (10)",
+     "12 | +0.577"
+    ],
+    [
+     "Knight Riders (10)",
+     "12 | +0.012"
+    ],
+    [
+     "MI Emirates (10)",
+     "12 | -0.004"
+    ],
+    [
+     "Dubai Capitals (10)",
+     "10 | -0.254"
+    ],
+    [
+     "Sharjah Warriorz (10)",
+     "8 | -0.002"
+    ],
+    [
+     "Desert Vipers (10)",
+     "6 | -0.304"
+    ]
+   ],
+   "small": "(Played) · Points | NRR",
+   "theme": "brand"
+  },
+  {
+   "kicker": "YOUR CALL",
+   "big": [
+    "WHO REACHES",
+    "THE FINAL?"
+   ],
+   "small": "Giants or Knight Riders? The loser gets another chance in Qualifier 2. Tell us in the comments",
+   "theme": "home"
+  }
+ ]
+}
