@@ -1,0 +1,69 @@
+{
+ "id": "ilt20-2026-q1-result",
+ "home": "Gulf Giants",
+ "away": "Abu Dhabi Knight Riders",
+ "tag": "ILT20 · QUALIFIER 1 · RESULT",
+ "seed": "ilt20-2026-q1-result",
+ "scenes": [
+  {
+   "kicker": "INTO THE FINAL",
+   "big": [
+    "KR WIN BY",
+    "38 RUNS"
+   ],
+   "small": "Abu Dhabi Knight Riders 220/6 beat Gulf Giants 182/5 in Abu Dhabi and go straight to the ILT20 final",
+   "theme": "away"
+  },
+  {
+   "kicker": "TURNING POINT",
+   "big": [
+    "88 RUNS",
+    "29 BALLS"
+   ],
+   "small": "Moeen Ali 53 off 19 and Jason Holder 35 not out off 10 took Knight Riders to 220",
+   "theme": "away"
+  },
+  {
+   "kicker": "OMARZAI STANDS ALONE",
+   "big": [
+    "84* (48)"
+   ],
+   "small": "Azmatullah Omarzai hit 9 fours and 4 sixes, but Gulf Giants finished on 182 for 5",
+   "theme": "home"
+  },
+  {
+   "kicker": "TOP BOWLERS",
+   "rows": [
+    [
+     "Wahidullah Zadran (GG)",
+     "4/21"
+    ],
+    [
+     "Sunil Narine (KR)",
+     "2/15"
+    ]
+   ],
+   "small": "Both bowled 4 overs. Narine's spell included a maiden in a 221 chase",
+   "theme": "away"
+  },
+  {
+   "kicker": "WHAT'S NEXT",
+   "rows": [
+    [
+     "Eliminator · 17 Dec",
+     "MIE v DC"
+    ],
+    [
+     "Qualifier 2 · 18 Dec",
+     "GG v Winner"
+    ],
+    [
+     "Final · 20 Dec",
+     "KR v ?"
+    ]
+   ],
+   "small": "Who will face Knight Riders in the final? Tell us in the comments",
+   "theme": "brand"
+  }
+ ]
+}
