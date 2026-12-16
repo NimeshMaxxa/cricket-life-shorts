@@ -375,11 +375,11 @@
    "auction"
   ],
   "auction": {
-   "status": "upload_retrying",
+   "status": "upload_failed",
    "video": "videos/ipl-2027-pathirana-auction.mp4",
    "title": "Matheesha Pathirana Sold to Mumbai Indians for \u20b928 Crore | IPL 2027 Auction",
    "uploaded_via": "zapier-workflow",
-   "note": "Pushed 82455e3 07:08 UTC. Live run 01a27daf failed (YouTube 429). Zapier 'Proposed fix' draft run 01a27db5-d5b8-7508-aa67-fc462429df53 retries every 5 min until about 08:17 UTC; do not push again while it runs. Publish only after user approval in session. Facts: MI, Rs 28 cr from CREX headline + india.com; bidding from CREX; career and past prices from iplt20players/thecricpanda; Pant Rs 27 cr from Business Today."
+   "note": "Pushed 82455e3 07:08 UTC. Live run 01a27daf failed (YouTube 429). Zapier 'Proposed fix' draft run 01a27db5-d5b8-7508-aa67-fc462429df53 retried 12 times and was cancelled 08:17 UTC (upload_video throttled every time). Not on YouTube. Not retried automatically; needs user decision. Publish only after user approval in session. Facts: MI, Rs 28 cr from CREX headline + india.com; bidding from CREX; career and past prices from iplt20players/thecricpanda; Pant Rs 27 cr from Business Today."
   }
  }
 }
