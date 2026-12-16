@@ -488,12 +488,12 @@
       "note": "16 Dec 16:00-16:32 UTC run. Facts: ADKR 220/6 (20), Moeen 53 (19, 6x4 3x6), Holder 35* (10), Wahidullah 4-0-21-4, Shamsi 4-0-31-1, 19th over 32, 20th over 28 from ESPN.in commentary page (game 1557473, innings break); Allen 51 (33) from ESPN.in scorecard (16.4 ov); total cross-checked on CREX series/team pages. Batting + extras and bowling totals reconcile to 220. ESPN.in /scorecard/ and /commentary/ links are the best source for this match. Zapier run 01a27fa9-60d8-749c-8597-31a6df0879e3 (commit 96c11aa) FAILED 16:25 UTC: YouTube upload_video 'throttled without retry'. Not retried; no video_id."
     },
     "result": {
-      "status": "publish_requested",
+      "status": "public",
       "video_id": "3kFGw_M-4Kk",
       "video": "videos/ilt20-2026-q1-result.mp4",
       "title": "Knight Riders Beat Gulf Giants by 38 Runs to Reach the Final | Qualifier 1 | ILT20",
       "uploaded_via": "zapier-workflow",
-      "note": "16 Dec 18:00 UTC run. Result from CREX 14SL/match-details and cricketnmore.com scorecard 13072011901 (full scorecard, both innings reconcile). Player of the Match not named by either source, omitted. Playoff scene instead of points table. Uploaded private 18:25 UTC (commit 95a4fba)."
+      "note": "16 Dec 18:00 UTC run. Result from CREX 14SL/match-details and cricketnmore.com scorecard 13072011901 (full scorecard, both innings reconcile). Player of the Match not named by either source, omitted. Playoff scene instead of points table. Uploaded private 18:25 UTC (commit 95a4fba). Approved by user in session (\"publish\"); made public via Zapier, GET confirmed."
     }
   }
 }
