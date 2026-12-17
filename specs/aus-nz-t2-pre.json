@@ -1,0 +1,8 @@
+{"id":"aus-nz-t2-pre","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 2ND TEST · ADELAIDE","seed":"aus-nz-t2-pre",
+ "scenes":[
+  {"kicker":"TOSS · DAY 1","big":["NEW ZEALAND","WIN THE TOSS"],"small":"Tom Latham chooses to bat first at Adelaide Oval. The series is level at 0-0","theme":"away"},
+  {"kicker":"AUSTRALIA XI","rows":[["Head · Renshaw","Clayton"],["Smith (c) · Green","Inglis"],["Carey (wk) · Neser","Starc"],["Swepson","Boland"]],"small":"Neser and Swepson come in. Steve Smith captains with Pat Cummins out injured","theme":"home"},
+  {"kicker":"NEW ZEALAND XI","rows":[["Latham (c) · Conway","Nicholls"],["Ravindra · Mitchell","Blundell (wk)"],["Phillips · N Smith","Fisher"],["Duffy","Rae"]],"small":"Duffy, Fisher and Rae come in. O'Rourke, Henry and Jamieson are unavailable","theme":"away"},
+  {"kicker":"SWEPSON RETURNS","big":["FIRST IN","19 YEARS"],"small":"Mitch Swepson is the first wrist-spinner picked for a home Test by Australia in 19 years","theme":"home"},
+  {"kicker":"YOUR CALL","big":["WHO WINS","IN ADELAIDE?"],"small":"Australia or New Zealand? Drop your prediction in the comments","theme":"brand"}
+ ]}
