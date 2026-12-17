@@ -518,5 +518,19 @@
       "uploaded_via": "zapier-workflow",
       "note": "17 Dec 2026 08:0x UTC run. Facts: close of play NZ 240/4 (86 ov) and full scorecard from espn.com series 24270 scorecard 1528712 (runs and bowling reconcile), cross-checked with CREX 117Z (85.5 ov); stumps 240/4, Latham out first ball after tea, Swepson first Test wicket in Australia from nzsportswire (also SEN). Record NZ opening stand v Australia: single readable source - left out. Starc fitness: ABC headline only ('limps through to stumps'), body stale - left out. Uploaded private 08:23 UTC."
     }
+  },
+  "ilt20-2026-elim": {
+    "match": "MI Emirates vs Dubai Capitals, Eliminator, Dubai, 17 Dec 2026",
+    "made": [
+      "pre"
+    ],
+    "pre": {
+      "status": "publish_requested",
+      "video_id": "WjTh2tDc5e0",
+      "video": "videos/ilt20-2026-elim-pre.mp4",
+      "title": "MI Emirates Win the Toss, Dubai Capitals Bat First | Eliminator | ILT20",
+      "uploaded_via": "zapier-workflow",
+      "note": "17 Dec 14:00-14:20 UTC run. Toss (MIE won, bowl) only from crictracker.com live page (the .../live-scores/tba-vs-tba-eliminator-... URL is fresher than the mie-vs-dcp one). Table, Match 16/28 results and Qualifier 2 opponent from CREX 2GZ; venue from CREX 14SM. Playing XIs not available, omitted. cricketnmore 'Pollard wins toss' article is from 2023 - do not use. Uploaded private 14:19 UTC; publish requested in push notification."
+    }
   }
 }
