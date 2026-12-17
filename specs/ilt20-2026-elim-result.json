@@ -1,0 +1,65 @@
+{
+ "id": "ilt20-2026-elim-result",
+ "home": "MI Emirates",
+ "away": "Dubai Capitals",
+ "tag": "ILT20 · ELIMINATOR · RESULT",
+ "seed": "ilt20-2026-elim-result",
+ "scenes": [
+  {
+   "kicker": "CAPITALS SURVIVE",
+   "big": [
+    "DC WIN BY",
+    "5 RUNS"
+   ],
+   "small": "Dubai Capitals 168/7 beat MI Emirates 163 all out in Dubai. MI Emirates are out of the ILT20",
+   "theme": "away"
+  },
+  {
+   "kicker": "TURNING POINT",
+   "big": [
+    "12 NEEDED",
+    "6 SCORED"
+   ],
+   "small": "Mustafizur Rahman bowled the last over and had Chris Jordan caught. MI Emirates were all out with a ball left",
+   "theme": "away"
+  },
+  {
+   "kicker": "SO CLOSE",
+   "rows": [
+    [
+     "Sherfane Rutherford",
+     "33 (24)"
+    ],
+    [
+     "Chris Jordan",
+     "24 (13)"
+    ]
+   ],
+   "small": "MI Emirates were 66 for 6, then 21 runs off the 19th over brought them back into it",
+   "theme": "home"
+  },
+  {
+   "kicker": "TOP SCORER",
+   "big": [
+    "54 (45)"
+   ],
+   "small": "Rehan Ahmed hit 6 fours and a six, and added 71 with Hassan Khan for Dubai Capitals",
+   "theme": "away"
+  },
+  {
+   "kicker": "WHAT'S NEXT",
+   "rows": [
+    [
+     "Qualifier 2 · 18 Dec",
+     "GG v DC"
+    ],
+    [
+     "Final · 20 Dec",
+     "KR v Winner"
+    ]
+   ],
+   "small": "Gulf Giants or Dubai Capitals: who reaches the final? Tell us in the comments",
+   "theme": "brand"
+  }
+ ]
+}
