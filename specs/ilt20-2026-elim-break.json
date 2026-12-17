@@ -1,0 +1,65 @@
+{
+ "id": "ilt20-2026-elim-break",
+ "home": "MI Emirates",
+ "away": "Dubai Capitals",
+ "tag": "ILT20 · ELIMINATOR · BREAK",
+ "seed": "ilt20-2026-elim-break",
+ "scenes": [
+  {
+   "kicker": "INNINGS BREAK",
+   "big": [
+    "DC 168/7"
+   ],
+   "small": "Dubai Capitals post 168 for 7 in 20 overs against MI Emirates in Dubai",
+   "theme": "away"
+  },
+  {
+   "kicker": "THE RESCUE ACT",
+   "big": [
+    "71-RUN",
+    "STAND"
+   ],
+   "small": "Rehan Ahmed and Hassan Khan took Dubai Capitals from 54 for 3 to 125 for 4",
+   "theme": "away"
+  },
+  {
+   "kicker": "TOP BATTERS",
+   "rows": [
+    [
+     "Rehan Ahmed",
+     "54 (45)"
+    ],
+    [
+     "Hassan Khan",
+     "47 (27)"
+    ]
+   ],
+   "small": "Runs (balls). Hassan hit 3 fours and 3 sixes before he was run out in the last over",
+   "theme": "away"
+  },
+  {
+   "kicker": "TOP BOWLERS",
+   "rows": [
+    [
+     "Zain-ul-Abidin",
+     "2/21"
+    ],
+    [
+     "AM Ghazanfar",
+     "2/26"
+    ]
+   ],
+   "small": "MI Emirates' best figures. Both bowled their full 4 overs",
+   "theme": "home"
+  },
+  {
+   "kicker": "YOUR CALL",
+   "big": [
+    "169",
+    "TO WIN"
+   ],
+   "small": "Lose and you are out. Can MI Emirates chase 169? Tell us in the comments",
+   "theme": "home"
+  }
+ ]
+}
