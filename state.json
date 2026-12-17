@@ -523,7 +523,8 @@
     "match": "MI Emirates vs Dubai Capitals, Eliminator, Dubai, 17 Dec 2026",
     "made": [
       "pre",
-      "break"
+      "break",
+      "result"
     ],
     "pre": {
       "status": "publish_requested",
@@ -540,6 +541,14 @@
       "uploaded_via": "zapier-workflow",
       "note": "17 Dec 16:00-16:50 UTC run. Facts: DC 168/7 (20) from CREX series page 2GZ; batting, bowling and fall of wickets from crictracker.com full-scorecard (19.3 ov), Hassan run out 47 (27) from crictracker tba-vs-tba live page. Zapier live run 01a284d5-601f-7386-9808-3cf3b4f867ac (commit b02a07a) FAILED 16:31 UTC: YouTube upload_video 'throttled without retry'. A separate draft run 01a284da-ec7b-79ee-9140-e7446fbd49e6 for the same commit was started 16:34 UTC outside this session and was still 'started' at 16:48; if uploads/done/ilt20-2026-elim-break.json appears, use it. Do not re-push while that run is open (duplicate risk). No video_id at 16:48. User told in push notification. 17:00 UTC run: late upload succeeded, done file committed, uploaded private 16:56 UTC (YouTube GET confirmed private). Publish requested in push notification. Match in second innings at ~17:10 (MIE 39/3 after 6 ov on crictracker tba-vs-tba page); result Short left for the next run. Approved by user in session (\"publish\"); made public via Zapier.",
       "video_id": "4OxdPZb_RA8"
+    },
+    "result": {
+      "status": "publish_requested",
+      "video_id": "mdk49jwrrG8",
+      "video": "videos/ilt20-2026-elim-result.mp4",
+      "title": "Dubai Capitals Beat MI Emirates by 5 Runs in Last-Over Thriller | Eliminator | ILT20",
+      "uploaded_via": "zapier-workflow",
+      "note": "17 Dec 18:00 UTC run. Result (DC 168/7 beat MIE 163 all out 19.5 ov, 5 runs) from CREX 14SM/news and series page 2GZ; chase details from crictracker tba-vs-tba page (19.4 ov snapshot), DC innings from crictracker full-scorecard. Player of the Match and final DC bowling figures not available, omitted. Qualifier 2 GG v DC 18 Dec Sharjah from CREX 14SN. Uploaded private 18:47 UTC; publish requested in push notification."
     }
   }
 }
