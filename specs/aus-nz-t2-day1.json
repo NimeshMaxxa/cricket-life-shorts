@@ -1,0 +1,8 @@
+{"id":"aus-nz-t2-day1","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 2ND TEST · ADELAIDE","seed":"aus-nz-t2-day1",
+ "scenes":[
+  {"kicker":"DAY 1 STUMPS","big":["NZ","240/4"],"small":"New Zealand chose to bat and finished day one on 240/4 after 86 overs at Adelaide Oval","theme":"away"},
+  {"kicker":"NZ BATTING","rows":[["Tom Latham","82"],["Devon Conway","61"],["Rachin Ravindra","49"],["Daryl Mitchell","24*"]],"small":"Latham and Conway put on 134 for the first wicket. Mitchell resumes with Tom Blundell, 2*","theme":"away"},
+  {"kicker":"STARC STRIKES","big":["161/1 TO","166/3"],"small":"Starc trapped Latham lbw with the first ball after tea, then had Nicholls caught behind for 12","theme":"home"},
+  {"kicker":"AUSTRALIA BOWLING","rows":[["Mitchell Starc","2-46"],["Scott Boland","1-30"],["Mitchell Swepson","1-61"],["Cameron Green","0-31"]],"small":"Swepson had Ravindra caught one short of fifty: his first Test wicket in Australia","theme":"home"},
+  {"kicker":"YOUR CALL","big":["WHO WINS","DAY 2?"],"small":"Can New Zealand push past 400, or will Australia strike early? Tell us in the comments","theme":"brand"}
+ ]}
