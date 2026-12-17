@@ -1,0 +1,75 @@
+{
+ "id": "ilt20-2026-elim-pre",
+ "home": "MI Emirates",
+ "away": "Dubai Capitals",
+ "tag": "ILT20 · ELIMINATOR · TOSS",
+ "seed": "ilt20-2026-elim-pre",
+ "scenes": [
+  {
+   "kicker": "ELIMINATOR · DUBAI",
+   "big": [
+    "MIE vs DC"
+   ],
+   "small": "MI Emirates take on Dubai Capitals at Dubai International Cricket Stadium. Lose and you are out",
+   "theme": "brand"
+  },
+  {
+   "kicker": "TOSS",
+   "big": [
+    "MI EMIRATES",
+    "BOWL FIRST"
+   ],
+   "small": "MI Emirates won the toss and chose to bowl",
+   "theme": "home"
+  },
+  {
+   "kicker": "DC BAT FIRST",
+   "big": [
+    "1-1 THIS",
+    "SEASON"
+   ],
+   "small": "MI Emirates won Match 16 by 6 wickets. Dubai Capitals won Match 28 by 6 wickets",
+   "theme": "away"
+  },
+  {
+   "kicker": "FINAL LEAGUE TABLE",
+   "rows": [
+    [
+     "Gulf Giants (10)",
+     "12 | +0.577"
+    ],
+    [
+     "Knight Riders (10)",
+     "12 | +0.012"
+    ],
+    [
+     "MI Emirates (10)",
+     "12 | -0.004"
+    ],
+    [
+     "Dubai Capitals (10)",
+     "10 | -0.254"
+    ],
+    [
+     "Sharjah Warriorz (10)",
+     "8 | -0.002"
+    ],
+    [
+     "Desert Vipers (10)",
+     "6 | -0.304"
+    ]
+   ],
+   "small": "(Played) · Points | NRR",
+   "theme": "brand"
+  },
+  {
+   "kicker": "YOUR CALL",
+   "big": [
+    "WHO STAYS",
+    "ALIVE?"
+   ],
+   "small": "The winner plays Gulf Giants in Qualifier 2. Emirates or Capitals? Tell us in the comments",
+   "theme": "home"
+  }
+ ]
+}
