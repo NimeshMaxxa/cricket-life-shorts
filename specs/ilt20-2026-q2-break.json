@@ -1,0 +1,14 @@
+{
+ "id": "ilt20-2026-q2-break",
+ "home": "Gulf Giants",
+ "away": "Dubai Capitals",
+ "tag": "ILT20 · QUALIFIER 2 · BREAK",
+ "seed": "ilt20-2026-q2-break",
+ "scenes": [
+  {"kicker": "INNINGS BREAK", "big": ["GG 164", "ALL OUT"], "small": "Gulf Giants are bowled out for 164 in 20 overs by Dubai Capitals in Sharjah", "theme": "home"},
+  {"kicker": "TOP BATTERS", "rows": [["Azmatullah Omarzai", "50 (33)"], ["Rahmanullah Gurbaz", "30 (24)"], ["David Miller", "29 (18)"]], "small": "Runs (balls). Omarzai hit 3 fours and 2 sixes", "theme": "home"},
+  {"kicker": "THE COLLAPSE", "big": ["LAST 6 WKTS", "FOR 11"], "small": "Gulf Giants lost their last six wickets for 11 runs in 15 balls", "theme": "away"},
+  {"kicker": "TOP BOWLERS", "rows": [["Mustafizur Rahman", "3/27"], ["Muhammad Arfan", "2/23"]], "small": "Dubai Capitals' best figures after Faf du Plessis chose to bowl first", "theme": "away"},
+  {"kicker": "YOUR CALL", "big": ["165", "TO WIN"], "small": "A place in the final is at stake. Can Dubai Capitals chase 165? Tell us in the comments", "theme": "away"}
+ ]
+}
