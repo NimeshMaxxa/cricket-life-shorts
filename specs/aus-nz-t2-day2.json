@@ -1,0 +1,8 @@
+{"id":"aus-nz-t2-day2","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 2ND TEST · ADELAIDE","seed":"aus-nz-t2-day2",
+ "scenes":[
+  {"kicker":"DAY 2 STUMPS","big":["AUS","108/2"],"small":"Australia trail New Zealand's 384 by 276 runs after 41 overs at Adelaide Oval","theme":"home"},
+  {"kicker":"NZ TAIL FIGHTS","rows":[["Jacob Duffy","63"],["Nathan Smith","47"]],"small":"Duffy's career-best 63 off 102 balls and an 83-run eighth-wicket stand helped New Zealand recover from 283/7 to 384","theme":"away"},
+  {"kicker":"AUSTRALIA BOWLING","rows":[["Mitchell Starc","3-73"],["Mitchell Swepson","3-93"]],"small":"Steve Smith held a stunning catch at second slip to remove Daryl Mitchell off Starc early on day 2","theme":"home"},
+  {"kicker":"AUSTRALIA REPLY","rows":[["Travis Head","65*"],["Steve Smith","23*"],["Jack Clayton","11"],["Matt Renshaw","3"]],"small":"Nathan Smith had Clayton caught by Latham. Head and Smith have added 49 unbeaten","theme":"home"},
+  {"kicker":"YOUR CALL","big":["WHO WINS","DAY 3?"],"small":"Can Head and Smith cut into the 276-run deficit, or will New Zealand strike early? Tell us in the comments","theme":"brand"}
+ ]}
