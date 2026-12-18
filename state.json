@@ -500,7 +500,8 @@
   "match": "Australia vs New Zealand, 2nd Test, Adelaide, 17-21 Dec 2026",
   "made": [
    "pre",
-   "day1"
+   "day1",
+   "day2"
   ],
   "pre": {
    "status": "public",
@@ -517,6 +518,14 @@
    "video_id": "-8k7gBz3qqk",
    "uploaded_via": "zapier-workflow",
    "note": "17 Dec 2026 08:0x UTC run. Facts: close of play NZ 240/4 (86 ov) and full scorecard from espn.com series 24270 scorecard 1528712 (runs and bowling reconcile), cross-checked with CREX 117Z (85.5 ov); stumps 240/4, Latham out first ball after tea, Swepson first Test wicket in Australia from nzsportswire (also SEN). Record NZ opening stand v Australia: single readable source - left out. Starc fitness: ABC headline only ('limps through to stumps'), body stale - left out. Uploaded private 08:23 UTC. User replied 'publish' in session 18 Dec 2026; made public via Zapier make_api_mutating_request; GET confirmed public."
+  },
+  "day2": {
+   "status": "publish_requested",
+   "video": "videos/aus-nz-t2-day2.mp4",
+   "title": "Duffy 63 Lifts New Zealand to 384, Australia 108/2 | Day 2 | 2nd Test | AUS vs NZ",
+   "video_id": "a3PmUaPvE-Q",
+   "uploaded_via": "zapier-workflow",
+   "note": "18 Dec 2026 08:0x UTC run. Facts: stumps AUS 108/2 (41 ov), trail by 276, Head 65* (98), Smith 23* (73), Clayton c Latham b N Smith 11, NZ 384 (131.3 ov) from CREX 117Z info page (stumps), 108/2 also in VAVEL day-2 stumps headline; Renshaw 3 from CREX + newsbeep; Duffy 63 (102), N Smith 47, 83-run 8th-wkt stand from 283/7, Starc 3-73, Swepson 3-93 from medicinehatnews (AP) + thedailystar + newsbytes; Smith catch at 2nd slip off Starc to remove Mitchell from ABC + medicinehatnews. Renshaw's dismissal bowler single source - left out. ESPNcricinfo, mykhel, france24 refused. Uploaded private by Zapier workflow 08:14 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification."
   }
  },
  "ilt20-2026-elim": {
