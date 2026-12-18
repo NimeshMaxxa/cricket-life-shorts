@@ -1,0 +1,14 @@
+{
+ "id": "ilt20-2026-q2-pre",
+ "home": "Gulf Giants",
+ "away": "Dubai Capitals",
+ "tag": "ILT20 · QUALIFIER 2 · TOSS",
+ "seed": "ilt20-2026-q2-pre",
+ "scenes": [
+  {"kicker": "QUALIFIER 2 · SHARJAH", "big": ["GG vs DC"], "small": "Gulf Giants take on Dubai Capitals at Sharjah Cricket Stadium. The winner goes to the final", "theme": "brand"},
+  {"kicker": "TOSS", "big": ["CAPITALS", "BOWL FIRST"], "small": "Dubai Capitals won the toss and chose to field", "theme": "away"},
+  {"kicker": "GIANTS BAT FIRST", "big": ["2-0 TO DC", "THIS SEASON"], "small": "Dubai Capitals beat Gulf Giants by 6 wickets in Match 10 and by 4 wickets in Match 25", "theme": "home"},
+  {"kicker": "THE ROAD HERE", "big": ["WON BY", "5 RUNS"], "small": "Capitals beat MI Emirates by 5 runs in the Eliminator. Knight Riders wait in Sunday's final in Dubai", "theme": "away"},
+  {"kicker": "YOUR CALL", "big": ["WHO MAKES", "THE FINAL?"], "small": "Giants or Capitals? Tell us in the comments", "theme": "home"}
+ ]
+}
