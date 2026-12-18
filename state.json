@@ -1,554 +1,554 @@
 {
- "ilt20-2026-m23": {
-  "match": "Dubai Capitals vs Sharjah Warriorz, Match 23, 8 Dec 2026",
-  "made": [
-   "result"
-  ],
-  "result": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m23-result.mp4",
-   "note": "Uploaded private by Zapier workflow test run 9 Dec 2026 03:35 UTC. Publish request not yet approved; ask on next run or when the user approves. 9 Dec 04:05 UTC run: publish request not sent - Windsor has no YouTube account connected. 9 Dec 05:05 UTC run: still blocked - Windsor has no YouTube account connected (only facebook_organic). 9 Dec 06:00 UTC run: still blocked - Windsor still has no YouTube account connected. 9 Dec 07:05 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic). 9 Dec 08:00 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic). 9 Dec 08:06 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic). 9 Dec 08:20 UTC: YouTube status checked via Zapier - already public.",
-   "video_id": "Yzf3pkvokAg",
-   "uploaded_via": "zapier-workflow",
-   "title": "Sharjah Warriorz Beat Dubai Capitals by 4 Wickets | ILT20"
+  "ilt20-2026-m23": {
+    "match": "Dubai Capitals vs Sharjah Warriorz, Match 23, 8 Dec 2026",
+    "made": [
+      "result"
+    ],
+    "result": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m23-result.mp4",
+      "note": "Uploaded private by Zapier workflow test run 9 Dec 2026 03:35 UTC. Publish request not yet approved; ask on next run or when the user approves. 9 Dec 04:05 UTC run: publish request not sent - Windsor has no YouTube account connected. 9 Dec 05:05 UTC run: still blocked - Windsor has no YouTube account connected (only facebook_organic). 9 Dec 06:00 UTC run: still blocked - Windsor still has no YouTube account connected. 9 Dec 07:05 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic). 9 Dec 08:00 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic). 9 Dec 08:06 UTC run: still blocked - Windsor still has no YouTube account connected (only facebook_organic). 9 Dec 08:20 UTC: YouTube status checked via Zapier - already public.",
+      "video_id": "Yzf3pkvokAg",
+      "uploaded_via": "zapier-workflow",
+      "title": "Sharjah Warriorz Beat Dubai Capitals by 4 Wickets | ILT20"
+    }
+  },
+  "aus-nz-t1": {
+    "match": "Australia vs New Zealand, 1st Test, Perth, 9-13 Dec 2026",
+    "made": [
+      "pre",
+      "day1",
+      "day2",
+      "day3",
+      "day4",
+      "result"
+    ],
+    "pre": {
+      "status": "public",
+      "video": "videos/aus-nz-t1-pre.mp4",
+      "title": "Australia Win the Toss and Bat in Perth | 1st Test | AUS vs NZ",
+      "note": "Uploaded privately via Zapier YouTube upload_video 9 Dec 2026 03:31 UTC (Windsor 1/day limit bypassed).",
+      "video_id": "mDZpOHJU_UU",
+      "uploaded_via": "zapier"
+    },
+    "day1": {
+      "status": "public",
+      "video": "videos/aus-nz-t1-day1.mp4",
+      "title": "Debutant Jack Clayton Hits 109* as Australia Reach 294/6 | Day 1 | AUS vs NZ",
+      "video_id": "2rNQxBhnIFI",
+      "uploaded_via": "zapier-workflow",
+      "note": "Uploaded private by Zapier workflow 9 Dec 2026 10:08 UTC; YouTube confirmed private. Publish approval requested in 9 Dec 10:00 UTC run notification. User approved in session; made public via Zapier make_api_mutating_request; GET confirmed public."
+    },
+    "day2": {
+      "status": "public",
+      "video": "videos/aus-nz-t1-day2.mp4",
+      "title": "Clayton 144 on Debut, New Zealand Reply 148/2 | Day 2 | AUS vs NZ",
+      "note": "10 Dec 2026 10:0x UTC run. Facts: AUS 379 all out (112.5 ov), Clayton 144 (339), Cummins 51, Ravindra 3-44, Latham c keeper b Starc 2 from ESPN (espn.com.au day-2 page); 139 2nd-wkt stand from Stuff; stumps NZ 148/2 (58 ov) and Nicholls 74* from VAVEL + CREX. Conway's dismissal (score/bowler) and Australian day-2 bowling figures could not be verified - left out. Uploaded private by Zapier workflow 10 Dec 10:03 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public. User asked in session to also publish as a Facebook Reel; published to Cricket Life Page via Windsor create_reel 10 Dec 2026.",
+      "video_id": "qHn0IWkbTD8",
+      "uploaded_via": "zapier-workflow",
+      "facebook_reel": {
+        "status": "published",
+        "video_id": "1439255878289225",
+        "post_id": "302830786742786_1193220363365925",
+        "via": "windsor create_reel"
+      }
+    },
+    "day3": {
+      "status": "public",
+      "video": "videos/aus-nz-t1-day3.mp4",
+      "title": "Nicholls 125 as New Zealand Lead by 4 at Stumps | Day 3 | AUS vs NZ",
+      "video_id": "NV1FW4-7SZg",
+      "uploaded_via": "zapier-workflow",
+      "note": "11 Dec 2026 10:0x UTC run. Facts: stumps NZ 383/7 (144 ov), lead by 4, Phillips 79 (154) b Rocchiccioli, Blundell 58* (116), Rocchiccioli 4 wkts / 38-4-108-4 from crictracker live page; stumps score also in VAVEL day-3 headline; Nicholls 125 (277) c Cummins b Rocchiccioli from VAVEL + SEN; Phillips-Blundell 100+ stand from SEN. ABC, cricketnews and VAVEL body served stale mid-day copies; RNZ, cricketworld, mykhel refused. Mitchell's dismissal mode conflicted (caught vs stumped) - left out. Uploaded private by Zapier workflow 10:03 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
+    },
+    "day4": {
+      "status": "public",
+      "video": "videos/aus-nz-t1-day4.mp4",
+      "title": "Blundell 100, Australia 185/4 and Lead by 84 | Day 4 | AUS vs NZ",
+      "video_id": "ea_oYSxSui4",
+      "uploaded_via": "zapier-workflow",
+      "note": "12 Dec 2026 10:0x UTC run. Facts: stumps AUS 185/4 (63 ov), lead 84, Green 19*/Inglis 6* from VAVEL day-4 stumps headline + CREX title + SEN live (stumps entry); NZ 480 all out, Blundell 100 (7th Test ton) from SEN + VAVEL + headtopics; Smith b O'Rourke 44 and Clayton c sub b O'Rourke 65 from SEN; Head 24 from CREX + headtopics. Day-4 bowling figures conflicted/unavailable (Cummins wicket count differs SEN vs VAVEL; ESPNcricinfo refused) - left out. Uploaded private by Zapier workflow 10:09 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
+    },
+    "result": {
+      "status": "public",
+      "video": "videos/aus-nz-t1-result.mp4",
+      "title": "Perth Test Drawn as Carey and Cummins Hold Out | 1st Test | AUS vs NZ",
+      "note": "13 Dec 2026 09:0x UTC run. Facts: draw + Clayton Player of the Match (144 & 65, 209 runs, most by an Australian on Test debut) from devdiscourse (Reuters) + newsbytes + cricketaddictor; Australia 307/6 from devdiscourse + cricketaddictor; O'Rourke 5/44 from newsbytes (VAVEL tea 21.5-8-44-5), third Test five-for from devdiscourse + newsbytes; Carey 60* (202) and Cummins 16 (151) from devdiscourse (Cummins 151 balls also newsbytes); 255/6 from newsbytes + ABC FOW. Whether Australia declared or hands were shaken conflicted (cricketaddictor vs devdiscourse) - left out; 'first draw in Perth since 2015' single-source - left out; WTC standings not used. Day-5 Short skipped (match ended that day). Music seed changed to '-b' (render.py/music.py broadcast error with original seed). Uploaded private by Zapier workflow 09:04 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "unqQ63Sg1ak",
+      "uploaded_via": "zapier-workflow"
+    }
+  },
+  "ilt20-2026-m24": {
+    "match": "Sharjah Warriorz vs Abu Dhabi Knight Riders, Match 24, Sharjah, 9 Dec 2026",
+    "made": [
+      "pre",
+      "break",
+      "result"
+    ],
+    "pre": {
+      "status": "upload_failed",
+      "video": "videos/ilt20-2026-m24-pre.mp4",
+      "title": "Knight Riders Win the Toss, Sharjah Warriorz Bat First | Match 24 | ILT20",
+      "note": "Rendered and pushed as 'upload: ilt20-2026-m24-pre' (2d06186) 9 Dec 14:22 UTC. Zapier workflow run 01a25b30-ba0c-7938-8a24-bbf7e9143335 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Not retried automatically; needs user decision. User replied 'retry' in session; re-ran workflow on commit 2d06186 (run 01a25b46-2916-7b0a-8944-8ddfce86d068, 14:47 UTC) - failed again, same YouTube 'throttled without retry'. Scheduled 1-hour retry (run 01a25b84-a8e6-7b1a-a69a-00f03bb749b3, 15:55 UTC) failed again, same Zapier YouTube 'throttled without retry'. No further automatic retries."
+    },
+    "break": {
+      "status": "upload_failed",
+      "video": "videos/ilt20-2026-m24-break.mp4",
+      "title": "Sharjah Warriorz Post 183/5, Knight Riders Need 184 | Match 24 | ILT20",
+      "note": "Rendered and pushed as 'upload: ilt20-2026-m24-break' (de1669d) 9 Dec 16:23 UTC. Zapier workflow run 01a25b9e-347b-7c67-b5bf-9f624a6aacb5 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Facts from cricketsky.com, cricred.com and crex.com (CREX scorecard tab not fetchable; ESPNcricinfo refused). Not retried automatically; needs user decision."
+    },
+    "result": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m24-result.mp4",
+      "title": "Sharjah Warriorz Beat Abu Dhabi Knight Riders by 25 Runs | Match 24 | ILT20",
+      "note": "9 Dec 18:3x UTC run. Facts: result/totals from cricred.com (match completed, 183/5 v 158/5) and khelnow/crex result titles ('Sharjah Warriorz won by 25 runs'); Vince/McMullen from cricketsky.com. Player of the Match, ADKR top performers, turning point and updated points table/NRR could not be verified (sites served stale copies) - those scenes dropped. 6 points = 4 (after m23) + win. Uploaded private by Zapier workflow 9 Dec 18:15 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 10 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public. User approved ('publish') in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "8pPODvkE4Fs",
+      "uploaded_via": "zapier-workflow"
+    }
+  },
+  "ilt20-2026-m25": {
+    "match": "Dubai Capitals vs Gulf Giants, Match 25, Dubai, 10 Dec 2026",
+    "made": [
+      "pre",
+      "break",
+      "result"
+    ],
+    "pre": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m25-pre.mp4",
+      "title": "Dubai Capitals Win the Toss, Gulf Giants Bat First | Match 25 | ILT20",
+      "note": "10 Dec 2026 14:1x UTC run. Toss ('Dubai Capitals won the toss and elected to BOWL first'), venue and 2:30 PM UTC start from CREX match page; points table (after Match 24) from CREX series page. Playing XIs only shown as 'Probable XI' - left out. Uploaded private by Zapier workflow 10 Dec 14:14 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "8Qtms1Qw4sw",
+      "uploaded_via": "zapier-workflow"
+    },
+    "break": {
+      "status": "skipped",
+      "note": "10 Dec 2026 16:0x-16:35 UTC run: innings break due (GG batted first; CREX series page showed GG '168/820.0', i.e. 168/8 in 20 overs, DC yet to bat). Final top batters/bowlers could not be verified - CREX match page/scorecard, crictracker and khelnow served stale mid-innings copies (last 149/3 after 17 ov), ESPNcricinfo and cricketworld refused. Short skipped rather than built on unverified figures; marked made so it is not produced late."
+    },
+    "result": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m25-result.mp4",
+      "title": "Dubai Capitals Beat Gulf Giants by 4 Wickets | Match 25 | ILT20",
+      "note": "10 Dec 2026 18:0x-18:20 UTC run. Facts: result 'Dubai Capitals won by 4 wickets', GG 168/8 (20 ov), DC 174/6 (20 ov), toss from CREX match-details and CREX series matches page; points table after Match 25 from CREX points-table page (GG/DC played and NRR changed vs pre-match table). Player of the Match, top performers and turning point could not be verified (CREX scorecard not fetchable, crictracker/khelnow stale, ESPNcricinfo refused, ilt20.ae not loaded, no match reports yet) - scenes dropped. Uploaded private by Zapier workflow 10 Dec 18:19 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. User replied 'public' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "ZAKiI-HG5XU",
+      "uploaded_via": "zapier-workflow"
+    }
+  },
+  "ilt20-2026-m26": {
+    "match": "MI Emirates vs Sharjah Warriorz, Match 26, Sharjah, 11 Dec 2026",
+    "made": [
+      "pre",
+      "break",
+      "result"
+    ],
+    "pre": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m26-pre.mp4",
+      "title": "Sharjah Warriorz Win the Toss, MI Emirates Bat First | Match 26 | ILT20",
+      "note": "11 Dec 2026 15:0x UTC run. Toss ('SW opt to Bowl') and venue Sharjah Cricket Stadium from CREX match page; points table (after Match 25) from CREX series page. Start time and playing XIs not shown - left out. Uploaded private by Zapier workflow 15:08 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "8FrdaK9R0xU",
+      "uploaded_via": "zapier-workflow"
+    },
+    "break": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m26-break.mp4",
+      "title": "MI Emirates Post 166/8, Sharjah Warriorz Need 167 | Match 26 | ILT20",
+      "note": "11 Dec 2026 16:0x-16:25 UTC run. Facts: MIE 166/8 (20 ov), full batting card (Waseem 49 (37), Perera 38 (26)) and bowling card (Salamkheil 4-0-25-3, A Rashid 4-0-23-2) from cricketsky.com scorecard (card totals reconcile: runs+extras 166, bowling 20 overs/8 wkts); innings break and target 167 from cricketsky live page; Milne/Raza figures and fall of wickets (80-1 at 8.1) cross-checked on crictracker. CREX served stale mid-innings copies. Uploaded private by Zapier workflow 16:23 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "S874kdZC_6Q",
+      "uploaded_via": "zapier-workflow"
+    },
+    "result": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m26-result.mp4",
+      "title": "Sharjah Warriorz Beat MI Emirates by 6 Wickets | Match 26 | ILT20",
+      "note": "11 Dec 2026 18:0x-18:16 UTC run. Facts: result 'Sharjah Warriorz won by 6 wickets', MIE 166/8 (20 ov), SW 167/4 (19.2 ov), toss from CREX match-details page and crictracker live page; points table after Match 26 from CREX points-table page (SW/MIE played and NRR changed vs pre-match table). Player of the Match, final chase top performers and turning point could not be verified (ESPNcricinfo refused, cricketsky/CREX match page stale, crictracker only partial cards) - scenes dropped. Uploaded private by Zapier workflow 18:15 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. m26-break still private (GET 18:0x), approval already requested - not re-notified. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "xWr9wzb_TlU",
+      "uploaded_via": "zapier-workflow"
+    }
+  },
+  "ilt20-2026-m27": {
+    "match": "Abu Dhabi Knight Riders vs Desert Vipers, Match 27, Dubai, 12 Dec 2026",
+    "made": [
+      "pre",
+      "break",
+      "result"
+    ],
+    "pre": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m27-pre.mp4",
+      "title": "Knight Riders Win the Toss, Desert Vipers Bat First | Match 27 | ILT20",
+      "note": "12 Dec 2026 14:0x UTC run. Toss ('Abu Dhabi Knight Riders have won the toss and elect to bowl first') and venue Dubai International Stadium from CREX match page; points table (after Match 26) from CREX points-table page. Start time on CREX inconsistent with toss time - left out; playing XIs only 'Probable XI' - left out. Uploaded private by Zapier workflow 14:08 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 12 Dec 16:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 12 Dec 18:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 08:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public. 13 Dec: user approved in session (confirmed 'Publish both'); made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "UxLxjO_KIMA",
+      "uploaded_via": "zapier-workflow"
+    },
+    "break": {
+      "status": "skipped",
+      "note": "12 Dec 2026 16:05-16:40 UTC run: innings break due (DV batting first, last seen 19.4 ov). Final first-innings total, target and final bowling figures could not be verified - crictracker scorecard/live page and cricketnmore served stale copies frozen at 117/8 (19.1) and 118/9 (19.4) with header/scorecard mismatch; ESPNcricinfo and cricketworld refused; ilt20.ae not loaded; ESPN stale pre-match. Short skipped rather than built on unverified figures; marked made so it is not produced late."
+    },
+    "result": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m27-result.mp4",
+      "title": "Knight Riders Beat Desert Vipers by 1 Wicket | Match 27 | ILT20",
+      "note": "12 Dec 2026 18:0x UTC run. Facts: result 'Abu Dhabi Knight Riders won by 1 wicket', DV 122/9 (20 ov), ADKR 123/9 (19.3 ov), Sharafu c Hetmyer b Hasan Nawaz for the 9th wicket in over 19 from crictracker live page (only source with the result; ESPNcricinfo search snippet showed ADKR tail Tarakhail/Ibrar batting at the end, consistent). Toss from CREX match page. 10 points = 8 (pre-match, CREX) + win. Player of the Match, top performers (crictracker figures internally inconsistent) and updated points table/NRR could not be verified (ESPNcricinfo refused, CREX/ESPN/Wisden/ilt20.ae stale) - scenes dropped. Uploaded private by Zapier workflow 18:14 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 13 Dec 08:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public. 13 Dec: user approved in session (confirmed 'Publish both'); made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "vgyv-xZHauY",
+      "uploaded_via": "zapier-workflow"
+    }
+  },
+  "slind-odi1": {
+    "match": "India vs Sri Lanka, 1st ODI, Visakhapatnam, 13 Dec 2026",
+    "made": [
+      "pre",
+      "break",
+      "result"
+    ],
+    "fb_posts": [
+      {
+        "utc": "2026-12-13T09:30Z",
+        "post_id": "302830786742786_1196494046371890",
+        "summary": "IND 69/1 (10 ov); SL won toss, bowled; Gill c K Mendis b Madushanka 2(7); Kohli 37(28), Rohit 26(25), 65 stand; Fernando 4-0-19-0, Madushanka 3-0-23-1. Sources: cricketaddictor live + wisden match page."
+      },
+      {
+        "utc": "2026-12-13T10:40Z",
+        "post_id": "302830786742786_1196542153033746",
+        "summary": "IND 106/1 (16.2 ov, ESPN snapshot 15:20 IST); Kohli 56*(48) fifty, Rohit 44*(43), 100+ stand; Madushanka 4-0-33-1; last 5 ov 31/0; Hasaranga into attack. Question: spin vs pace to break stand. Sources: espn.in match page, thesportstak live."
+      },
+      {
+        "utc": "2026-12-13T11:35Z",
+        "post_id": "302830786742786_1196591856362109",
+        "summary": "Twin tons: Kohli 136(96, 14x4 6x6), 100 off 83 balls in Wellalage over, 56th ODI/11th vs SL, out going for big hit; Rohit 36th ODI ton off 98 (10x4 4x6); 230 2nd-wkt stand; Gill c K Mendis b Madushanka. No live score/overs verified this run (CREX/ESPN/Vavel copies stale, Cricinfo/IndiaTV refused). Question: death-over plan yorkers/slower balls vs attack. Sources: argusenglish, deccanherald, newsbytesapp."
+      },
+      {
+        "utc": "2026-12-13T12:3xZ",
+        "post_id": "302830786742786_1196640879690540",
+        "summary": "IND 328/6 (47.4 ov, cricketaddictor live); Kohli 136(96) c Asitha Fernando b Wellalage, 32nd over, 234/2; Rohit out 276/3 (details unverified); Rahul b Hasaranga 14(16); Kishan c&b A Fernando 26(27); NKR c&b Chameera 2(4); Jadeja 24(26)* with Brar; Hasaranga 10-0-58-1, A Fernando 8.4-0-61-1, Chameera 7-0-60-1. First-innings total not yet confirmed - break Short pending. Question: is 330+ a winning total. Sources: cricketaddictor live, crictracker, wol.com."
+      },
+      {
+        "utc": "2026-12-13T13:2xZ",
+        "post_id": "302830786742786_1196697656351529",
+        "summary": "Innings break/chase start: IND 340 all out (49.5); Kohli 136(96) c Asitha b Wellalage, Rohit 116(108) b Madushanka, 230 stand; SL 7 for 61 in last 9.5 ov; Asitha 4-72 (last 3 wkts), Madushanka 2-74, Chameera 2 wkts; SL 27/0 (3.4) Avishka 21(13), Nissanka 5(9). Question: key wicket / can SL chase. Sources: ianslive, adaderana, cricketaddictor live."
+      },
+      {
+        "utc": "2026-12-13T14:2xZ",
+        "post_id": "302830786742786_1196752866346008",
+        "summary": "Chase drinks: SL 97/2 (15 ov), need 244 off 210; Nissanka out at 44/1, Avishka Fernando b Gurnoor Brar 39(26) at 51/2; K Mendis 34*(35), Pavan Rathnayake 10*(15); Brar 4-0-30-2, Arshdeep 5-0-48-0, Kuldeep 1-1-0-0. Question: can Mendis bat deep vs India spin in middle overs. Source: cricketaddictor live (vavel/india.com/fancode stale or blocked)."
+      },
+      {
+        "utc": "2026-12-13T15:2xZ",
+        "post_id": "302830786742786_1196818749672753",
+        "summary": "Chase drinks: SL 209/2 (29 ov), need 132 off 126 (8 wkts); K Mendis 84*(72, 11x4 3x6), Pavan Rathnayake 72*(62, 11x4), unbroken 158 3rd-wkt stand; Nissanka c Rahul b Brar 9(14), Avishka b Brar 39(26); Brar 5-0-40-2, Kuldeep 5-1-30-0, Jadeja 5-0-33-0, Bumrah 7-0-39-0, Arshdeep 6-0-55-0, NKR 1-0-11-0. Question: SL's game to lose or one wicket swings it. Sources: skysports scorecard + cricketaddictor live (both 209/2 at 29 ov)."
+      },
+      {
+        "utc": "2026-12-13T16:2xZ",
+        "post_id": "302830786742786_1196882086333086",
+        "summary": "SL 331/4 (40.4 ov), need 10 off 56, 6 wkts; Mendis 123(95) run out (Rahul/Reddy) 38th ov, 100 off 81, maiden ODI ton vs India; Rathnayake 119(87, 17x4 1x6) c Arshdeep b Bumrah, 100 off 77, 4th ODI ton; 243 3rd-wkt stand (2nd-highest ODI stand vs India); FOW 294/3, 298/4; Liyanage + Shanaka at crease; Brar 7.4-0-76-2, Bumrah 1 wkt, Kuldeep 10-1-79-0. Result not yet available. Question: best SL batting vs India in ODI chase. Sources: cricketaddictor live, newsbytesapp x2, crex records."
+      },
+      {
+        "utc": "2026-12-13T16:4xZ",
+        "post_id": "302830786742786_1196899339664694",
+        "summary": "RESULT (user request in session, as Facebook Reel): SL won by 6 wkts, 345/4 (42.1 ov) chasing 341, 47 balls left, lead series 1-0; Mendis 123(95), Rathnayake 119(87) 100 off 77, 243 3rd-wkt stand from 51/2; Shanaka 26(13), Liyanage 23(18); Asitha 4-72, Madushanka/Chameera 2 each; Kohli 136(96), Rohit 116(108), IND 340 (49.5), 7 for 64 from 276/3. Player of the Match not verified - left out. Question: can SL seal series in Bengaluru 16 Dec. Sources: kashmirlife.net report, cricketaddictor live (completed)."
+      }
+    ],
+    "pre": {
+      "status": "public",
+      "video": "videos/slind-odi1-pre.mp4",
+      "title": "Sri Lanka Bowl First, Kohli and Rohit Hit Back | 1st ODI | IND vs SL",
+      "note": "13 Dec 2026 09:2x UTC run. Facts: toss (SL field) + 69/1 from cricketaddictor live and wisden match page; Gill c K Mendis b D Madushanka 2(7), FOW 4-1, Kohli 37(28), Rohit 26(25), 65 stand from cricketaddictor; series venues/dates from cricket.com.au. Playing XIs/captains not shown on pages read - left out. Uploaded private by Zapier workflow 09:22 UTC; made public automatically (user's choice 13 Dec) via Zapier make_api_mutating_request; GET confirmed public/processed.",
+      "video_id": "DmBouZRgmkk",
+      "uploaded_via": "zapier-workflow"
+    },
+    "break": {
+      "status": "upload_failed_throttled",
+      "video": "videos/slind-odi1-break.mp4",
+      "title": "Kohli 136, Rohit 116 as India Post 340 | 1st ODI | IND vs SL",
+      "note": "13 Dec 13:2x UTC run. Facts: 340 all out 49.5 ov, Kohli 136(96) c Asitha Fernando b Wellalage, Rohit 116(108) b Madushanka, 230 stand, 7 for 61 in last 9.5 ov, Asitha 4-72, Madushanka 2-74 (ianslive); Chameera 2 wkts, target 341 (adaderana); SL 27/0 after 3.4 ov (cricketaddictor live). No uploads/done file within 20 min of the upload commit (13:2x-13:4x UTC); next run should check for it and publish. 14:2x UTC run: Zapier workflow run for commit 40d4cea FAILED - YouTube upload_video 'throttled without retry' (same error on ilt20-2026-m28-result at 14:13 UTC). Not retried this run."
+    },
+    "result": {
+      "video": "videos/slind-odi1-result.mp4",
+      "spec": "specs/slind-odi1-result.json",
+      "title": "Sri Lanka Chase 341, Mendis and Rathnayake Tons | 1st ODI | IND vs SL",
+      "facebook_reel": {
+        "status": "published",
+        "video_id": "1745964020286441",
+        "post_id": "302830786742786_1196899339664694",
+        "via": "windsor create_reel"
+      },
+      "note": "Rendered 13 Dec 16:4x UTC at user's in-session request and published as a Facebook Reel. YouTube upload NOT done yet (status not set) - routine may upload this same mp4 via the Zapier queue. 13 Dec 17:2x UTC routine run: scene 3 changed to Shanaka 26*, Liyanage 23*, winning six off Nitish Kumar Reddy (balls faced and 298/4 not verifiable this run); facts verified from thehawk.in, thedailystar.net, gulfnews. Re-rendered same path (Reel already published from earlier render), uploaded via Zapier queue 17:23 UTC, made public automatically; GET confirmed public/processed.",
+      "status": "public",
+      "video_id": "qFDhbhq7k98",
+      "uploaded_via": "zapier-workflow"
+    }
+  },
+  "ilt20-2026-m28": {
+    "match": "Dubai Capitals vs MI Emirates, Match 28, Abu Dhabi, 13 Dec 2026",
+    "made": [
+      "pre",
+      "break",
+      "result"
+    ],
+    "pre": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m28-pre.mp4",
+      "title": "Dubai Capitals Win the Toss, MI Emirates Bat First | Match 28 | ILT20",
+      "note": "13 Dec 2026 10:1x UTC run. Toss ('Toss: Dubai Capitals (fielding)', 'DC elected to bowl'), MIE batting first, venue and 3:30 PM IST start from crictracker live page; venue Zayed Cricket Stadium, Abu Dhabi from CREX match page; points table (after Match 27, played totals = 54) from CREX points-table page. Playing XIs not clearly marked on crictracker - left out. Uploaded private by Zapier workflow 10:14 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. 13 Dec 11:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 12:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 13:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 14:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 15:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 16:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 17:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 18:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "qZa9YKuDcyc",
+      "uploaded_via": "zapier-workflow"
+    },
+    "break": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m28-break.mp4",
+      "title": "MI Emirates Post 140/9, Dubai Capitals Need 141 | Match 28 | ILT20",
+      "note": "13 Dec 2026 12:0x UTC run. Facts: MIE 140/9 (20 ov), full batting card (Waseem 40 (30), Krishnamurthi 28 (26)), bowling card (Hassan Khan 4-0-15-3, Wood 3-0-26-2, Noor Ahmad 4-0-30-2) and FOW from crictracker full scorecard (reconciles: runs+extras 140, bowling 20 ov/9 wkts, bowler runs 138 + 2 lb); total and target 141 also on khelnow and crictracker live page. Cricinfo refused, ilt20.ae not loaded. Seed '-b' (music broadcast error with original seed). Uploaded private by Zapier workflow 12:08 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 13 Dec 13:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. Result not yet due: no source read at 13:20 UTC showed the match finished (khelnow/CREX stale, cricinfo refused, ilt20.ae not loaded). 13 Dec 14:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 15:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 16:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 17:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 18:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "4mPsTpMrmBE",
+      "uploaded_via": "zapier-workflow"
+    },
+    "result": {
+      "status": "upload_failed",
+      "video": "videos/ilt20-2026-m28-result.mp4",
+      "title": "Dubai Capitals Beat MI Emirates by 6 Wickets | Match 28 | ILT20",
+      "note": "13 Dec 2026 14:0x UTC run. Facts: 'Dubai Capitals won by 6 wickets', MIE 140/9 (20 ov), DC 142/4 (17.1 ov) from crictracker live page + CREX match-details + thesportsencounter (17 balls remaining); Player of the Match Hassan Khan from crictracker live page; Hassan Khan 4-0-15-3 from crictracker scorecard (break run) + thesportsencounter; Salt half-century (crictracker 76(53) vs thesportsencounter 80*(54) conflict - exact figure left out); points after Match 28 = pre-match CREX table + result, matches thesportsencounter standings; NRR not verified - left out. Seed '-b'. Pre/break YouTube GET 14:0x still private/processed; approval already requested - not re-notified. Pushed as 'upload: ilt20-2026-m28-result' (9fce316) 14:12 UTC. Zapier workflow run 01a26fc0-7cf4-7451-a47c-c1af9618ae33 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Not retried automatically; needs user decision."
+    }
+  },
+  "ilt20-2026-m29": {
+    "match": "Desert Vipers vs Gulf Giants, Match 29, Dubai, 13 Dec 2026",
+    "made": [
+      "pre",
+      "break",
+      "result"
+    ],
+    "pre": {
+      "status": "upload_failed",
+      "video": "videos/ilt20-2026-m29-pre.mp4",
+      "title": "Gulf Giants Win the Toss, Desert Vipers Bat First | Match 29 | ILT20",
+      "note": "13 Dec 2026 15:0x UTC run. Facts: Match 29, Dubai International Cricket Stadium, 8:00 PM IST start, toss GG won and elected to bowl, from crictracker live page (DV 51/2 in 8.5 ov at fetch); points table before Match 29 (with Q marks) from crictracker ILT20 points table, updated 20:35 IST after Match 28. Playing XIs not listed - left out. Seed default. Pushed as 'upload: ilt20-2026-m29-pre' (04d2696) 15:12 UTC. Zapier workflow run 01a26ff7-8545-73a3-94fb-528a40dbf33d failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry' (same as m28-result). Not on YouTube. Not retried automatically; needs user decision."
+    },
+    "break": {
+      "status": "upload_failed",
+      "video": "videos/ilt20-2026-m29-break.mp4",
+      "title": "Desert Vipers Post 173/5, Gulf Giants Need 174 | Match 29 | ILT20",
+      "note": "13 Dec 2026 16:0x UTC run. Facts: DV 173-5 (20.0), innings break, Alzarri Joseph 2-39 (4.0) from CREX match page; Hetmyer 55(33) c Ibrahim Zadran b Joseph, Shadab Khan 45(19) c SH Ranjane b Haider Razzaq, Haider Razzaq 4-0-36-2 from crictracker live page (stale at 19.4 ov); target 174 = 173+1. Other DV batters' scores not seen - 'top scorer' claim avoided. Full scorecards (CREX/crictracker) not fetchable this run; cricinfo refused. Seed default. Pushed as 'upload: ilt20-2026-m29-break' (f2b2abc) 16:23 UTC. Zapier workflow run 01a27038-c520-792a-b907-a49d1bc37447 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry' (3rd in a row after m28-result, m29-pre). Not on YouTube. Not retried automatically; needs user decision.",
+      "uploaded_via": "zapier-workflow"
+    },
+    "result": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m29-result.mp4",
+      "title": "Desert Vipers Beat Gulf Giants by 35 Runs | Match 29 | ILT20",
+      "note": "13 Dec 2026 18:0x-18:20 UTC run. Facts: result 'Desert Vipers beat Gulf Giants by 35 runs', DV 173/5 (20), GG 138/7 (20) from Fancode match page; DV 173-5 (20.0) and Hetmyer 55(33) from CREX match page (stale innings-break copy). Points = pre-match table (m29-pre spec) + DV win. Player of the Match, GG top performers (CREX search title showed Miller 64(43) at 18 ov, not final), turning point and NRR could not be verified (Cricinfo refused, CREX stale, crictracker/CREX scorecard URLs not fetchable) - scenes dropped. Uploaded private by Zapier workflow 18:18 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 13 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
+      "video_id": "RVwJ3cAX1vw",
+      "uploaded_via": "zapier-workflow"
+    }
+  },
+  "ilt20-2026-m30": {
+    "match": "Abu Dhabi Knight Riders vs Dubai Capitals, Match 30, 14 Dec 2026",
+    "made": [
+      "pre",
+      "break",
+      "result"
+    ],
+    "pre": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m30-pre.mp4",
+      "video_id": "CuOk0ZxYNq4",
+      "uploaded_via": "zapier-workflow",
+      "title": "Knight Riders Win the Toss, Dubai Capitals Bat First | Match 30 | ILT20",
+      "note": "Toss from livescore.com; venue + points table from CREX. Playing XIs not verifiable, omitted. Uploaded private 14 Dec 14:19 UTC; publish requested in notification. User replied 'publish' in session; made public via Zapier PUT, confirmed by GET 14 Dec 2026."
+    },
+    "break": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m30-break.mp4",
+      "video_id": "XoMf6VJeY00",
+      "uploaded_via": "zapier-workflow",
+      "title": "Faf du Plessis 100 as Dubai Capitals Post 194/5 | Match 30 | ILT20",
+      "note": "14 Dec 2026 16:0x-16:25 UTC run. Facts: innings break DC 194/5 (20 ov), full batting card (du Plessis 100 (53) 12x4 3x6, Powell 29 (29), Moores 23* (20)) and ADKR bowling card (Holder 4-0-35-2, Tahir Zaman 4-0-36-2, Narine 4-0-24-0) from ESPN (espn.co.uk) scorecard; card reconciles (bat 189 + extras 5 = 194; bowling runs 193 + lb 1; 5 wkts; 20 ov). du Plessis 100 (53), Holder/Zaman/Narine figures and FoW cross-checked on mrcricketuae (18.2-ov copy). du Plessis's catcher conflicted between sources - left out. CREX and crictracker served stale copies. Uploaded private by Zapier workflow 16:22 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
+    },
+    "result": {
+      "status": "public",
+      "video": "videos/ilt20-2026-m30-result.mp4",
+      "video_id": "JpyD6S5Zf8I",
+      "uploaded_via": "zapier-workflow",
+      "title": "Knight Riders Beat Dubai Capitals by 4 Wickets | Match 30 | ILT20",
+      "note": "14 Dec 2026 18:05-18:40 UTC run. Facts: result 'ADKR Won by 4 wickets', ADKR 196/6 (19.5), DC 194/5 (20.0) from CREX team matches page and CREX series matches page (read this run); du Plessis 100 (53), venue Zayed Cricket Stadium from ESPN (espn.co.uk) innings-break scorecard. Points table computed from all 30 CREX results (2 pts/win, all teams played 10); tied teams on 12 listed in CREX playoff-fixture order (Q1 GG v ADKR 16 Dec, Eliminator MIE v DC 17 Dec), NRR not verified so omitted. Player of the Match, KR chase top performers and turning point unverifiable (all fetchable pages were stale pre-chase copies) - scenes dropped. Uploaded private by Zapier workflow 18:34 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
+    }
+  },
+  "ipl-2027-pathirana-auction": {
+    "match": "IPL 2027 auction, Goa, 16 Dec 2026 (one-off Short requested by user)",
+    "made": [
+      "auction"
+    ],
+    "auction": {
+      "status": "upload_failed",
+      "video": "videos/ipl-2027-pathirana-auction.mp4",
+      "title": "Matheesha Pathirana Sold to Mumbai Indians for ₹28 Crore | IPL 2027 Auction",
+      "uploaded_via": "zapier-workflow",
+      "note": "Pushed 82455e3 07:08 UTC. Live run 01a27daf failed (YouTube 429). Zapier 'Proposed fix' draft run 01a27db5-d5b8-7508-aa67-fc462429df53 retried 12 times and was cancelled 08:17 UTC (upload_video throttled every time). Not on YouTube. Not retried automatically; needs user decision. Publish only after user approval in session. Facts: MI, Rs 28 cr from CREX headline + india.com; bidding from CREX; career and past prices from iplt20players/thecricpanda; Pant Rs 27 cr from Business Today."
+    }
+  },
+  "slind-odi2": {
+    "match": "India vs Sri Lanka, 2nd ODI, Bengaluru, 16 Dec 2026",
+    "made": [
+      "pre",
+      "break",
+      "result"
+    ],
+    "fb_posts": [
+      {
+        "utc": "2026-12-16T08:2xZ",
+        "post_id": "302830786742786_1199832006038094",
+        "summary": "TOSS: SL (K Mendis) won toss, bowl first, dew expected; Gill would also have bowled; SL unchanged; IND: Siraj for Arshdeep, W Sundar for Kuldeep; both XIs; SL lead 1-0. Question: what total is comfortable to chase. Sources: deccanherald, crictoday, crex 11AR, cricketaddictor live (wicketkeeper differs between sources - not stated)."
+      },
+      {
+        "utc": "2026-12-16T09:32Z",
+        "post_id": "302830786742786_1199880719366556",
+        "summary": "IND 86/0 (12.3 ov): Rohit 53*(43, 3x4 4x6) fifty, Gill 32*(32, 4x4 1x6); 73/0 after 10; Asitha 4-0-26-0, Madushanka 3-0-25-0, Wellalage 2-0-15-0, Chameera 2.3-0-11-0, Hasaranga 1-0-9-0. Question: Rohit back-to-back hundreds or which bowler gets him. Sources: espn.in series 24286 game 1529236 /scorecard, /commentary, /statistics pages (live there; other sites stale)."
+      },
+      {
+        "utc": "2026-12-16T10:27Z",
+        "post_id": "302830786742786_1199922026029092",
+        "summary": "IND 189/2 (25 ov): Rohit 122*(87, 14x4 6x6), 37th ODI ton, 8th v SL, 100th 50+ score; Gill 52(50) c Hasaranga b Wellalage 143/1 (19.1); Kohli 11(12) c Wellalage b Madushanka 187/2 (24.5); Kishan 2*. Question: which bowler for Rohit's wicket. Sources: CREX 11AR /match-scorecard (live), newsbytesapp; ESPN.in pages stale at 12.3 ov."
+      },
+      {
+        "utc": "2026-12-16T11:5xZ",
+        "post_id": "302830786742786_1199980189356609",
+        "summary": "IND 320/4 (39.4 ov): Rohit 179(122, 16x4 11x6) c Rathnayake b Chameera 287/3 (35.4), 150 off 107, 9th ODI 150+ (record), oldest to 150+; 100 3rd-wkt stand with Kishan; Kishan passed 50, 4th out (score/dismissal not verified); Rahul 5(7), W Sundar 0(1). Question: highest total SL could chase. Sources: CREX live title, vavel, mykhel 462059, uccricket.live, zoomnews, outlookindia headline. Innings total not yet known - break Short pending."
+      },
+      {
+        "utc": "2026-12-16T12:45Z",
+        "post_id": "302830786742786_1200031969351431",
+        "summary": "INNINGS BREAK: IND 397/8 (50 ov), SL need 398; Rohit 179(122), Kishan 64(46), Gill 52(50), Rahul 34(27); Madushanka 10-0-78-2; 396/6 after 49, Shanaka final over 1 run + 2 wkts. Question: SL target score after 10 overs. Sources: crex series page (397/8, innings break), espn.com scorecard (45.5 ov), dainikjagranmpcg (396/6 after 49, Rahul), outlookindia headline (Shanaka final over), crictracker."
+      },
+      {
+        "utc": "2026-12-16T13:33Z",
+        "post_id": "302830786742786_1200081696013125",
+        "summary": "Chase start: SL 32/0 (4.4 ov), need 366 off 45.2 ov; Nissanka 11*(12) with 6 and 4 off Bumrah and Siraj 1.2-0-2-0 as of 3.1 ov; Avishka other opener. Question: attack in first 10 or keep wickets. Sources: livescore.com match 1759400 (4.4 ov), espn.co.uk series 24286 game page (3.1 ov); CREX, vavel, outlook copies stale."
+      },
+      {
+        "utc": "2026-12-16T14:37Z",
+        "post_id": "302830786742786_1200136836007611",
+        "summary": "SL 122/4 (18.3 ov), need 276 off 31.3: Avishka 23(22) c Kishan b Siraj 49/1; Nissanka 43(36) c Jadeja b Brar 75/2; Mendis 10(15) lbw Brar 84/3; Rathnayake out (score/dismissal not verified), 93/4 after 14; Liyanage 23*(17), Shanaka 9*(14). Question: attack now or bat normally until 30th over. Sources: crictime.com 96255 scorecard (14 ov, 14:11 UTC), CREX 11AR live title in search results (18.3 ov); other copies stale."
+      },
+      {
+        "utc": "2026-12-16T15:28Z",
+        "post_id": "302830786742786_1200190052668956",
+        "summary": "SL 221/6 (30 ov), need 177 off 120: Wellalage 62*(33), 50 off 27; Hasaranga 18*(17); 81 stand off 45 balls from 140/6; Rathnayake 8(7) c Rahul b NKR 93/4; Liyanage 29(23) c Rahul b Bumrah 136/5; Shanaka 20(28) c Kishan b Jadeja 140/6; Brar 6-0-65-2, Bumrah/Siraj/Jadeja/NKR 1 each. Question: who bowls to Wellalage now. Source: sports-now.com live score page insl12162026270279 (live, full scorecard - best source for this match), outlookindia headline, CREX title (29.1 ov)."
+      },
+      {
+        "utc": "2026-12-16T16:4xZ",
+        "post_id": "302830786742786_1200248832663078",
+        "summary": "RESULT REEL: IND won by 96 runs, SL 301 all out (39.4 ov), series 1-1. Rohit 179(122), Kishan 64, Gill 52; Wellalage 94(65), Hasaranga 58(39), 142 for 7th wkt from 140/6; 282/6 to 301 all out; Siraj 3, Brar 2, NKR 2; India's 100th win over SL. Player of the Match and last-wicket dismissal not verified - omitted. Sources: indiatvnews headline (result), cricketaddictor live page, bcci.tv scorecard, CREX live title, ianslive/thenewsmill (India innings)."
+      }
+    ],
+    "pre": {
+      "status": "upload_failed_throttled",
+      "video": "videos/slind-odi2-pre.mp4",
+      "title": "Sri Lanka Bowl First, Siraj Returns for India | 2nd ODI | IND vs SL",
+      "uploaded_via": "zapier-workflow",
+      "note": "16 Dec 08:2x UTC run. Toss, XIs, changes, dew reason from deccanherald + crictoday + CREX match page (crex.com/cricket-live-score/...-11AR). Zapier run 01a27df2-50a2-7453-8dca-58c8fda67387 for commit 4769fe8 FAILED 08:25 UTC: YouTube upload_video 'throttled without retry' (pathirana auction Short hit the same limit 07:13-08:17 UTC). Not retried this run; nothing on YouTube."
+    },
+    "break": {
+      "status": "upload_failed_throttled",
+      "video": "videos/slind-odi2-break.mp4",
+      "title": "Rohit 179 as India Post 397/8, Sri Lanka Need 398 | 2nd ODI | IND vs SL",
+      "uploaded_via": "zapier-workflow",
+      "note": "16 Dec 12:2x UTC run. Same sources as the innings-break Facebook post. Pushed as 'upload: slind-odi2-break'. Zapier run 01a27ee4-6b62-721d-a52f-8d5e26f11f07 (commit f5fa5f8) FAILED 12:49 UTC: YouTube upload_video 'throttled without retry'. Not retried; nothing on YouTube."
+    },
+    "result": {
+      "video": "videos/slind-odi2-result.mp4",
+      "spec": "specs/slind-odi2-result.json",
+      "title": "Wellalage 94 in Vain as India Win by 96 Runs | 2nd ODI | IND vs SL",
+      "facebook_reel": {
+        "status": "published",
+        "video_id": "29572879082369845",
+        "post_id": "302830786742786_1200248832663078",
+        "via": "windsor create_reel"
+      },
+      "status": "public",
+      "video_id": "XbuKL3jPd7Y",
+      "uploaded_via": "zapier-workflow",
+      "note": "16 Dec 16:2x UTC run. Zapier run 01a27fb0-d9a7-7baf-a38e-de9a49a95eb4 (commit ed72b60) FAILED 16:33 UTC: YouTube upload_video 'throttled without retry'. Not retried; nothing on YouTube. Facebook Reel is published, so do not post the result again. 17:2x UTC run: facts re-read on newsable.asianetnews.com; upload retried once via the same queue. Succeeded 17:21 UTC (commit 7ee9341), made public automatically; GET confirmed. Pre and break Shorts not retried (out of date)."
+    }
+  },
+  "ilt20-2026-q1": {
+    "match": "Gulf Giants vs Abu Dhabi Knight Riders, Qualifier 1, Abu Dhabi, 16 Dec 2026",
+    "made": [
+      "pre",
+      "break",
+      "result"
+    ],
+    "pre": {
+      "status": "upload_failed_throttled",
+      "video": "videos/ilt20-2026-q1-pre.mp4",
+      "title": "Gulf Giants Win the Toss, Knight Riders Bat First | Qualifier 1 | ILT20",
+      "uploaded_via": "zapier-workflow",
+      "note": "16 Dec 14:00-14:27 UTC run. Toss (GG won, field) from fancode.com match page and livescore.com match 1928227; final league table and venue from CREX (series 2GZ, match 14SL); playoff format from khaleejtimes; Match 17 result from livescore 1903947, Match 19 from CREX 14S9. Playing XIs not available, omitted. Zapier run 01a27f37-f54b-73ee-a73e-6d55d7db3a99 (commit 171f3eb) FAILED 14:21 UTC: YouTube upload_video 'throttled without retry'. Not retried; no video_id."
+    },
+    "break": {
+      "status": "upload_failed_throttled",
+      "video": "videos/ilt20-2026-q1-break.mp4",
+      "title": "Moeen 53 off 19 as Knight Riders Post 220/6 | Qualifier 1 | ILT20",
+      "uploaded_via": "zapier-workflow",
+      "note": "16 Dec 16:00-16:32 UTC run. Facts: ADKR 220/6 (20), Moeen 53 (19, 6x4 3x6), Holder 35* (10), Wahidullah 4-0-21-4, Shamsi 4-0-31-1, 19th over 32, 20th over 28 from ESPN.in commentary page (game 1557473, innings break); Allen 51 (33) from ESPN.in scorecard (16.4 ov); total cross-checked on CREX series/team pages. Batting + extras and bowling totals reconcile to 220. ESPN.in /scorecard/ and /commentary/ links are the best source for this match. Zapier run 01a27fa9-60d8-749c-8597-31a6df0879e3 (commit 96c11aa) FAILED 16:25 UTC: YouTube upload_video 'throttled without retry'. Not retried; no video_id."
+    },
+    "result": {
+      "status": "public",
+      "video_id": "3kFGw_M-4Kk",
+      "video": "videos/ilt20-2026-q1-result.mp4",
+      "title": "Knight Riders Beat Gulf Giants by 38 Runs to Reach the Final | Qualifier 1 | ILT20",
+      "uploaded_via": "zapier-workflow",
+      "note": "16 Dec 18:00 UTC run. Result from CREX 14SL/match-details and cricketnmore.com scorecard 13072011901 (full scorecard, both innings reconcile). Player of the Match not named by either source, omitted. Playoff scene instead of points table. Uploaded private 18:25 UTC (commit 95a4fba). Approved by user in session (\"publish\"); made public via Zapier, GET confirmed."
+    }
+  },
+  "aus-nz-t2": {
+    "match": "Australia vs New Zealand, 2nd Test, Adelaide, 17-21 Dec 2026",
+    "made": [
+      "pre",
+      "day1"
+    ],
+    "pre": {
+      "status": "public",
+      "video": "videos/aus-nz-t2-pre.mp4",
+      "title": "New Zealand Win the Toss and Bat in Adelaide | 2nd Test | AUS vs NZ",
+      "video_id": "FPd2-mnyieY",
+      "uploaded_via": "zapier-workflow",
+      "note": "Uploaded private 17 Dec 2026 00:19 UTC; publish requested in push notification. User replied 'publish' in session 18 Dec 2026; made public via Zapier make_api_mutating_request; GET confirmed public."
+    },
+    "day1": {
+      "status": "public",
+      "video": "videos/aus-nz-t2-day1.mp4",
+      "title": "Latham 82 as New Zealand Reach 240/4 | Day 1 | 2nd Test | AUS vs NZ",
+      "video_id": "-8k7gBz3qqk",
+      "uploaded_via": "zapier-workflow",
+      "note": "17 Dec 2026 08:0x UTC run. Facts: close of play NZ 240/4 (86 ov) and full scorecard from espn.com series 24270 scorecard 1528712 (runs and bowling reconcile), cross-checked with CREX 117Z (85.5 ov); stumps 240/4, Latham out first ball after tea, Swepson first Test wicket in Australia from nzsportswire (also SEN). Record NZ opening stand v Australia: single readable source - left out. Starc fitness: ABC headline only ('limps through to stumps'), body stale - left out. Uploaded private 08:23 UTC. User replied 'publish' in session 18 Dec 2026; made public via Zapier make_api_mutating_request; GET confirmed public."
+    }
+  },
+  "ilt20-2026-elim": {
+    "match": "MI Emirates vs Dubai Capitals, Eliminator, Dubai, 17 Dec 2026",
+    "made": [
+      "pre",
+      "break",
+      "result"
+    ],
+    "pre": {
+      "status": "publish_requested",
+      "video_id": "WjTh2tDc5e0",
+      "video": "videos/ilt20-2026-elim-pre.mp4",
+      "title": "MI Emirates Win the Toss, Dubai Capitals Bat First | Eliminator | ILT20",
+      "uploaded_via": "zapier-workflow",
+      "note": "17 Dec 14:00-14:20 UTC run. Toss (MIE won, bowl) only from crictracker.com live page (the .../live-scores/tba-vs-tba-eliminator-... URL is fresher than the mie-vs-dcp one). Table, Match 16/28 results and Qualifier 2 opponent from CREX 2GZ; venue from CREX 14SM. Playing XIs not available, omitted. cricketnmore 'Pollard wins toss' article is from 2023 - do not use. Uploaded private 14:19 UTC; publish requested in push notification."
+    },
+    "break": {
+      "status": "public",
+      "video": "videos/ilt20-2026-elim-break.mp4",
+      "title": "Rehan 54, Hassan 47 as Dubai Capitals Post 168/7 | Eliminator | ILT20",
+      "uploaded_via": "zapier-workflow",
+      "note": "17 Dec 16:00-16:50 UTC run. Facts: DC 168/7 (20) from CREX series page 2GZ; batting, bowling and fall of wickets from crictracker.com full-scorecard (19.3 ov), Hassan run out 47 (27) from crictracker tba-vs-tba live page. Zapier live run 01a284d5-601f-7386-9808-3cf3b4f867ac (commit b02a07a) FAILED 16:31 UTC: YouTube upload_video 'throttled without retry'. A separate draft run 01a284da-ec7b-79ee-9140-e7446fbd49e6 for the same commit was started 16:34 UTC outside this session and was still 'started' at 16:48; if uploads/done/ilt20-2026-elim-break.json appears, use it. Do not re-push while that run is open (duplicate risk). No video_id at 16:48. User told in push notification. 17:00 UTC run: late upload succeeded, done file committed, uploaded private 16:56 UTC (YouTube GET confirmed private). Publish requested in push notification. Match in second innings at ~17:10 (MIE 39/3 after 6 ov on crictracker tba-vs-tba page); result Short left for the next run. Approved by user in session (\"publish\"); made public via Zapier.",
+      "video_id": "4OxdPZb_RA8"
+    },
+    "result": {
+      "status": "public",
+      "video_id": "mdk49jwrrG8",
+      "video": "videos/ilt20-2026-elim-result.mp4",
+      "title": "Dubai Capitals Beat MI Emirates by 5 Runs in Last-Over Thriller | Eliminator | ILT20",
+      "uploaded_via": "zapier-workflow",
+      "note": "17 Dec 18:00 UTC run. Result (DC 168/7 beat MIE 163 all out 19.5 ov, 5 runs) from CREX 14SM/news and series page 2GZ; chase details from crictracker tba-vs-tba page (19.4 ov snapshot), DC innings from crictracker full-scorecard. Player of the Match and final DC bowling figures not available, omitted. Qualifier 2 GG v DC 18 Dec Sharjah from CREX 14SN. Uploaded private 18:47 UTC; publish requested in push notification. Approved by user in session (\"publish\"); made public via Zapier, GET confirmed."
+    }
   }
- },
- "aus-nz-t1": {
-  "match": "Australia vs New Zealand, 1st Test, Perth, 9-13 Dec 2026",
-  "made": [
-   "pre",
-   "day1",
-   "day2",
-   "day3",
-   "day4",
-   "result"
-  ],
-  "pre": {
-   "status": "public",
-   "video": "videos/aus-nz-t1-pre.mp4",
-   "title": "Australia Win the Toss and Bat in Perth | 1st Test | AUS vs NZ",
-   "note": "Uploaded privately via Zapier YouTube upload_video 9 Dec 2026 03:31 UTC (Windsor 1/day limit bypassed).",
-   "video_id": "mDZpOHJU_UU",
-   "uploaded_via": "zapier"
-  },
-  "day1": {
-   "status": "public",
-   "video": "videos/aus-nz-t1-day1.mp4",
-   "title": "Debutant Jack Clayton Hits 109* as Australia Reach 294/6 | Day 1 | AUS vs NZ",
-   "video_id": "2rNQxBhnIFI",
-   "uploaded_via": "zapier-workflow",
-   "note": "Uploaded private by Zapier workflow 9 Dec 2026 10:08 UTC; YouTube confirmed private. Publish approval requested in 9 Dec 10:00 UTC run notification. User approved in session; made public via Zapier make_api_mutating_request; GET confirmed public."
-  },
-  "day2": {
-   "status": "public",
-   "video": "videos/aus-nz-t1-day2.mp4",
-   "title": "Clayton 144 on Debut, New Zealand Reply 148/2 | Day 2 | AUS vs NZ",
-   "note": "10 Dec 2026 10:0x UTC run. Facts: AUS 379 all out (112.5 ov), Clayton 144 (339), Cummins 51, Ravindra 3-44, Latham c keeper b Starc 2 from ESPN (espn.com.au day-2 page); 139 2nd-wkt stand from Stuff; stumps NZ 148/2 (58 ov) and Nicholls 74* from VAVEL + CREX. Conway's dismissal (score/bowler) and Australian day-2 bowling figures could not be verified - left out. Uploaded private by Zapier workflow 10 Dec 10:03 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public. User asked in session to also publish as a Facebook Reel; published to Cricket Life Page via Windsor create_reel 10 Dec 2026.",
-   "video_id": "qHn0IWkbTD8",
-   "uploaded_via": "zapier-workflow",
-   "facebook_reel": {
-    "status": "published",
-    "video_id": "1439255878289225",
-    "post_id": "302830786742786_1193220363365925",
-    "via": "windsor create_reel"
-   }
-  },
-  "day3": {
-   "status": "public",
-   "video": "videos/aus-nz-t1-day3.mp4",
-   "title": "Nicholls 125 as New Zealand Lead by 4 at Stumps | Day 3 | AUS vs NZ",
-   "video_id": "NV1FW4-7SZg",
-   "uploaded_via": "zapier-workflow",
-   "note": "11 Dec 2026 10:0x UTC run. Facts: stumps NZ 383/7 (144 ov), lead by 4, Phillips 79 (154) b Rocchiccioli, Blundell 58* (116), Rocchiccioli 4 wkts / 38-4-108-4 from crictracker live page; stumps score also in VAVEL day-3 headline; Nicholls 125 (277) c Cummins b Rocchiccioli from VAVEL + SEN; Phillips-Blundell 100+ stand from SEN. ABC, cricketnews and VAVEL body served stale mid-day copies; RNZ, cricketworld, mykhel refused. Mitchell's dismissal mode conflicted (caught vs stumped) - left out. Uploaded private by Zapier workflow 10:03 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
-  },
-  "day4": {
-   "status": "public",
-   "video": "videos/aus-nz-t1-day4.mp4",
-   "title": "Blundell 100, Australia 185/4 and Lead by 84 | Day 4 | AUS vs NZ",
-   "video_id": "ea_oYSxSui4",
-   "uploaded_via": "zapier-workflow",
-   "note": "12 Dec 2026 10:0x UTC run. Facts: stumps AUS 185/4 (63 ov), lead 84, Green 19*/Inglis 6* from VAVEL day-4 stumps headline + CREX title + SEN live (stumps entry); NZ 480 all out, Blundell 100 (7th Test ton) from SEN + VAVEL + headtopics; Smith b O'Rourke 44 and Clayton c sub b O'Rourke 65 from SEN; Head 24 from CREX + headtopics. Day-4 bowling figures conflicted/unavailable (Cummins wicket count differs SEN vs VAVEL; ESPNcricinfo refused) - left out. Uploaded private by Zapier workflow 10:09 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
-  },
-  "result": {
-   "status": "public",
-   "video": "videos/aus-nz-t1-result.mp4",
-   "title": "Perth Test Drawn as Carey and Cummins Hold Out | 1st Test | AUS vs NZ",
-   "note": "13 Dec 2026 09:0x UTC run. Facts: draw + Clayton Player of the Match (144 & 65, 209 runs, most by an Australian on Test debut) from devdiscourse (Reuters) + newsbytes + cricketaddictor; Australia 307/6 from devdiscourse + cricketaddictor; O'Rourke 5/44 from newsbytes (VAVEL tea 21.5-8-44-5), third Test five-for from devdiscourse + newsbytes; Carey 60* (202) and Cummins 16 (151) from devdiscourse (Cummins 151 balls also newsbytes); 255/6 from newsbytes + ABC FOW. Whether Australia declared or hands were shaken conflicted (cricketaddictor vs devdiscourse) - left out; 'first draw in Perth since 2015' single-source - left out; WTC standings not used. Day-5 Short skipped (match ended that day). Music seed changed to '-b' (render.py/music.py broadcast error with original seed). Uploaded private by Zapier workflow 09:04 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "unqQ63Sg1ak",
-   "uploaded_via": "zapier-workflow"
-  }
- },
- "ilt20-2026-m24": {
-  "match": "Sharjah Warriorz vs Abu Dhabi Knight Riders, Match 24, Sharjah, 9 Dec 2026",
-  "made": [
-   "pre",
-   "break",
-   "result"
-  ],
-  "pre": {
-   "status": "upload_failed",
-   "video": "videos/ilt20-2026-m24-pre.mp4",
-   "title": "Knight Riders Win the Toss, Sharjah Warriorz Bat First | Match 24 | ILT20",
-   "note": "Rendered and pushed as 'upload: ilt20-2026-m24-pre' (2d06186) 9 Dec 14:22 UTC. Zapier workflow run 01a25b30-ba0c-7938-8a24-bbf7e9143335 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Not retried automatically; needs user decision. User replied 'retry' in session; re-ran workflow on commit 2d06186 (run 01a25b46-2916-7b0a-8944-8ddfce86d068, 14:47 UTC) - failed again, same YouTube 'throttled without retry'. Scheduled 1-hour retry (run 01a25b84-a8e6-7b1a-a69a-00f03bb749b3, 15:55 UTC) failed again, same Zapier YouTube 'throttled without retry'. No further automatic retries."
-  },
-  "break": {
-   "status": "upload_failed",
-   "video": "videos/ilt20-2026-m24-break.mp4",
-   "title": "Sharjah Warriorz Post 183/5, Knight Riders Need 184 | Match 24 | ILT20",
-   "note": "Rendered and pushed as 'upload: ilt20-2026-m24-break' (de1669d) 9 Dec 16:23 UTC. Zapier workflow run 01a25b9e-347b-7c67-b5bf-9f624a6aacb5 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Facts from cricketsky.com, cricred.com and crex.com (CREX scorecard tab not fetchable; ESPNcricinfo refused). Not retried automatically; needs user decision."
-  },
-  "result": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m24-result.mp4",
-   "title": "Sharjah Warriorz Beat Abu Dhabi Knight Riders by 25 Runs | Match 24 | ILT20",
-   "note": "9 Dec 18:3x UTC run. Facts: result/totals from cricred.com (match completed, 183/5 v 158/5) and khelnow/crex result titles ('Sharjah Warriorz won by 25 runs'); Vince/McMullen from cricketsky.com. Player of the Match, ADKR top performers, turning point and updated points table/NRR could not be verified (sites served stale copies) - those scenes dropped. 6 points = 4 (after m23) + win. Uploaded private by Zapier workflow 9 Dec 18:15 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 10 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public. User approved ('publish') in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "8pPODvkE4Fs",
-   "uploaded_via": "zapier-workflow"
-  }
- },
- "ilt20-2026-m25": {
-  "match": "Dubai Capitals vs Gulf Giants, Match 25, Dubai, 10 Dec 2026",
-  "made": [
-   "pre",
-   "break",
-   "result"
-  ],
-  "pre": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m25-pre.mp4",
-   "title": "Dubai Capitals Win the Toss, Gulf Giants Bat First | Match 25 | ILT20",
-   "note": "10 Dec 2026 14:1x UTC run. Toss ('Dubai Capitals won the toss and elected to BOWL first'), venue and 2:30 PM UTC start from CREX match page; points table (after Match 24) from CREX series page. Playing XIs only shown as 'Probable XI' - left out. Uploaded private by Zapier workflow 10 Dec 14:14 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "8Qtms1Qw4sw",
-   "uploaded_via": "zapier-workflow"
-  },
-  "break": {
-   "status": "skipped",
-   "note": "10 Dec 2026 16:0x-16:35 UTC run: innings break due (GG batted first; CREX series page showed GG '168/820.0', i.e. 168/8 in 20 overs, DC yet to bat). Final top batters/bowlers could not be verified - CREX match page/scorecard, crictracker and khelnow served stale mid-innings copies (last 149/3 after 17 ov), ESPNcricinfo and cricketworld refused. Short skipped rather than built on unverified figures; marked made so it is not produced late."
-  },
-  "result": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m25-result.mp4",
-   "title": "Dubai Capitals Beat Gulf Giants by 4 Wickets | Match 25 | ILT20",
-   "note": "10 Dec 2026 18:0x-18:20 UTC run. Facts: result 'Dubai Capitals won by 4 wickets', GG 168/8 (20 ov), DC 174/6 (20 ov), toss from CREX match-details and CREX series matches page; points table after Match 25 from CREX points-table page (GG/DC played and NRR changed vs pre-match table). Player of the Match, top performers and turning point could not be verified (CREX scorecard not fetchable, crictracker/khelnow stale, ESPNcricinfo refused, ilt20.ae not loaded, no match reports yet) - scenes dropped. Uploaded private by Zapier workflow 10 Dec 18:19 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. User replied 'public' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "ZAKiI-HG5XU",
-   "uploaded_via": "zapier-workflow"
-  }
- },
- "ilt20-2026-m26": {
-  "match": "MI Emirates vs Sharjah Warriorz, Match 26, Sharjah, 11 Dec 2026",
-  "made": [
-   "pre",
-   "break",
-   "result"
-  ],
-  "pre": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m26-pre.mp4",
-   "title": "Sharjah Warriorz Win the Toss, MI Emirates Bat First | Match 26 | ILT20",
-   "note": "11 Dec 2026 15:0x UTC run. Toss ('SW opt to Bowl') and venue Sharjah Cricket Stadium from CREX match page; points table (after Match 25) from CREX series page. Start time and playing XIs not shown - left out. Uploaded private by Zapier workflow 15:08 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "8FrdaK9R0xU",
-   "uploaded_via": "zapier-workflow"
-  },
-  "break": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m26-break.mp4",
-   "title": "MI Emirates Post 166/8, Sharjah Warriorz Need 167 | Match 26 | ILT20",
-   "note": "11 Dec 2026 16:0x-16:25 UTC run. Facts: MIE 166/8 (20 ov), full batting card (Waseem 49 (37), Perera 38 (26)) and bowling card (Salamkheil 4-0-25-3, A Rashid 4-0-23-2) from cricketsky.com scorecard (card totals reconcile: runs+extras 166, bowling 20 overs/8 wkts); innings break and target 167 from cricketsky live page; Milne/Raza figures and fall of wickets (80-1 at 8.1) cross-checked on crictracker. CREX served stale mid-innings copies. Uploaded private by Zapier workflow 16:23 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "S874kdZC_6Q",
-   "uploaded_via": "zapier-workflow"
-  },
-  "result": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m26-result.mp4",
-   "title": "Sharjah Warriorz Beat MI Emirates by 6 Wickets | Match 26 | ILT20",
-   "note": "11 Dec 2026 18:0x-18:16 UTC run. Facts: result 'Sharjah Warriorz won by 6 wickets', MIE 166/8 (20 ov), SW 167/4 (19.2 ov), toss from CREX match-details page and crictracker live page; points table after Match 26 from CREX points-table page (SW/MIE played and NRR changed vs pre-match table). Player of the Match, final chase top performers and turning point could not be verified (ESPNcricinfo refused, cricketsky/CREX match page stale, crictracker only partial cards) - scenes dropped. Uploaded private by Zapier workflow 18:15 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. m26-break still private (GET 18:0x), approval already requested - not re-notified. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "xWr9wzb_TlU",
-   "uploaded_via": "zapier-workflow"
-  }
- },
- "ilt20-2026-m27": {
-  "match": "Abu Dhabi Knight Riders vs Desert Vipers, Match 27, Dubai, 12 Dec 2026",
-  "made": [
-   "pre",
-   "break",
-   "result"
-  ],
-  "pre": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m27-pre.mp4",
-   "title": "Knight Riders Win the Toss, Desert Vipers Bat First | Match 27 | ILT20",
-   "note": "12 Dec 2026 14:0x UTC run. Toss ('Abu Dhabi Knight Riders have won the toss and elect to bowl first') and venue Dubai International Stadium from CREX match page; points table (after Match 26) from CREX points-table page. Start time on CREX inconsistent with toss time - left out; playing XIs only 'Probable XI' - left out. Uploaded private by Zapier workflow 14:08 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 12 Dec 16:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 12 Dec 18:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 08:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public. 13 Dec: user approved in session (confirmed 'Publish both'); made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "UxLxjO_KIMA",
-   "uploaded_via": "zapier-workflow"
-  },
-  "break": {
-   "status": "skipped",
-   "note": "12 Dec 2026 16:05-16:40 UTC run: innings break due (DV batting first, last seen 19.4 ov). Final first-innings total, target and final bowling figures could not be verified - crictracker scorecard/live page and cricketnmore served stale copies frozen at 117/8 (19.1) and 118/9 (19.4) with header/scorecard mismatch; ESPNcricinfo and cricketworld refused; ilt20.ae not loaded; ESPN stale pre-match. Short skipped rather than built on unverified figures; marked made so it is not produced late."
-  },
-  "result": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m27-result.mp4",
-   "title": "Knight Riders Beat Desert Vipers by 1 Wicket | Match 27 | ILT20",
-   "note": "12 Dec 2026 18:0x UTC run. Facts: result 'Abu Dhabi Knight Riders won by 1 wicket', DV 122/9 (20 ov), ADKR 123/9 (19.3 ov), Sharafu c Hetmyer b Hasan Nawaz for the 9th wicket in over 19 from crictracker live page (only source with the result; ESPNcricinfo search snippet showed ADKR tail Tarakhail/Ibrar batting at the end, consistent). Toss from CREX match page. 10 points = 8 (pre-match, CREX) + win. Player of the Match, top performers (crictracker figures internally inconsistent) and updated points table/NRR could not be verified (ESPNcricinfo refused, CREX/ESPN/Wisden/ilt20.ae stale) - scenes dropped. Uploaded private by Zapier workflow 18:14 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 13 Dec 08:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public. 13 Dec: user approved in session (confirmed 'Publish both'); made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "vgyv-xZHauY",
-   "uploaded_via": "zapier-workflow"
-  }
- },
- "slind-odi1": {
-  "match": "India vs Sri Lanka, 1st ODI, Visakhapatnam, 13 Dec 2026",
-  "made": [
-   "pre",
-   "break",
-   "result"
-  ],
-  "fb_posts": [
-   {
-    "utc": "2026-12-13T09:30Z",
-    "post_id": "302830786742786_1196494046371890",
-    "summary": "IND 69/1 (10 ov); SL won toss, bowled; Gill c K Mendis b Madushanka 2(7); Kohli 37(28), Rohit 26(25), 65 stand; Fernando 4-0-19-0, Madushanka 3-0-23-1. Sources: cricketaddictor live + wisden match page."
-   },
-   {
-    "utc": "2026-12-13T10:40Z",
-    "post_id": "302830786742786_1196542153033746",
-    "summary": "IND 106/1 (16.2 ov, ESPN snapshot 15:20 IST); Kohli 56*(48) fifty, Rohit 44*(43), 100+ stand; Madushanka 4-0-33-1; last 5 ov 31/0; Hasaranga into attack. Question: spin vs pace to break stand. Sources: espn.in match page, thesportstak live."
-   },
-   {
-    "utc": "2026-12-13T11:35Z",
-    "post_id": "302830786742786_1196591856362109",
-    "summary": "Twin tons: Kohli 136(96, 14x4 6x6), 100 off 83 balls in Wellalage over, 56th ODI/11th vs SL, out going for big hit; Rohit 36th ODI ton off 98 (10x4 4x6); 230 2nd-wkt stand; Gill c K Mendis b Madushanka. No live score/overs verified this run (CREX/ESPN/Vavel copies stale, Cricinfo/IndiaTV refused). Question: death-over plan yorkers/slower balls vs attack. Sources: argusenglish, deccanherald, newsbytesapp."
-   },
-   {
-    "utc": "2026-12-13T12:3xZ",
-    "post_id": "302830786742786_1196640879690540",
-    "summary": "IND 328/6 (47.4 ov, cricketaddictor live); Kohli 136(96) c Asitha Fernando b Wellalage, 32nd over, 234/2; Rohit out 276/3 (details unverified); Rahul b Hasaranga 14(16); Kishan c&b A Fernando 26(27); NKR c&b Chameera 2(4); Jadeja 24(26)* with Brar; Hasaranga 10-0-58-1, A Fernando 8.4-0-61-1, Chameera 7-0-60-1. First-innings total not yet confirmed - break Short pending. Question: is 330+ a winning total. Sources: cricketaddictor live, crictracker, wol.com."
-   },
-   {
-    "utc": "2026-12-13T13:2xZ",
-    "post_id": "302830786742786_1196697656351529",
-    "summary": "Innings break/chase start: IND 340 all out (49.5); Kohli 136(96) c Asitha b Wellalage, Rohit 116(108) b Madushanka, 230 stand; SL 7 for 61 in last 9.5 ov; Asitha 4-72 (last 3 wkts), Madushanka 2-74, Chameera 2 wkts; SL 27/0 (3.4) Avishka 21(13), Nissanka 5(9). Question: key wicket / can SL chase. Sources: ianslive, adaderana, cricketaddictor live."
-   },
-   {
-    "utc": "2026-12-13T14:2xZ",
-    "post_id": "302830786742786_1196752866346008",
-    "summary": "Chase drinks: SL 97/2 (15 ov), need 244 off 210; Nissanka out at 44/1, Avishka Fernando b Gurnoor Brar 39(26) at 51/2; K Mendis 34*(35), Pavan Rathnayake 10*(15); Brar 4-0-30-2, Arshdeep 5-0-48-0, Kuldeep 1-1-0-0. Question: can Mendis bat deep vs India spin in middle overs. Source: cricketaddictor live (vavel/india.com/fancode stale or blocked)."
-   },
-   {
-    "utc": "2026-12-13T15:2xZ",
-    "post_id": "302830786742786_1196818749672753",
-    "summary": "Chase drinks: SL 209/2 (29 ov), need 132 off 126 (8 wkts); K Mendis 84*(72, 11x4 3x6), Pavan Rathnayake 72*(62, 11x4), unbroken 158 3rd-wkt stand; Nissanka c Rahul b Brar 9(14), Avishka b Brar 39(26); Brar 5-0-40-2, Kuldeep 5-1-30-0, Jadeja 5-0-33-0, Bumrah 7-0-39-0, Arshdeep 6-0-55-0, NKR 1-0-11-0. Question: SL's game to lose or one wicket swings it. Sources: skysports scorecard + cricketaddictor live (both 209/2 at 29 ov)."
-   },
-   {
-    "utc": "2026-12-13T16:2xZ",
-    "post_id": "302830786742786_1196882086333086",
-    "summary": "SL 331/4 (40.4 ov), need 10 off 56, 6 wkts; Mendis 123(95) run out (Rahul/Reddy) 38th ov, 100 off 81, maiden ODI ton vs India; Rathnayake 119(87, 17x4 1x6) c Arshdeep b Bumrah, 100 off 77, 4th ODI ton; 243 3rd-wkt stand (2nd-highest ODI stand vs India); FOW 294/3, 298/4; Liyanage + Shanaka at crease; Brar 7.4-0-76-2, Bumrah 1 wkt, Kuldeep 10-1-79-0. Result not yet available. Question: best SL batting vs India in ODI chase. Sources: cricketaddictor live, newsbytesapp x2, crex records."
-   },
-   {
-    "utc": "2026-12-13T16:4xZ",
-    "post_id": "302830786742786_1196899339664694",
-    "summary": "RESULT (user request in session, as Facebook Reel): SL won by 6 wkts, 345/4 (42.1 ov) chasing 341, 47 balls left, lead series 1-0; Mendis 123(95), Rathnayake 119(87) 100 off 77, 243 3rd-wkt stand from 51/2; Shanaka 26(13), Liyanage 23(18); Asitha 4-72, Madushanka/Chameera 2 each; Kohli 136(96), Rohit 116(108), IND 340 (49.5), 7 for 64 from 276/3. Player of the Match not verified - left out. Question: can SL seal series in Bengaluru 16 Dec. Sources: kashmirlife.net report, cricketaddictor live (completed)."
-   }
-  ],
-  "pre": {
-   "status": "public",
-   "video": "videos/slind-odi1-pre.mp4",
-   "title": "Sri Lanka Bowl First, Kohli and Rohit Hit Back | 1st ODI | IND vs SL",
-   "note": "13 Dec 2026 09:2x UTC run. Facts: toss (SL field) + 69/1 from cricketaddictor live and wisden match page; Gill c K Mendis b D Madushanka 2(7), FOW 4-1, Kohli 37(28), Rohit 26(25), 65 stand from cricketaddictor; series venues/dates from cricket.com.au. Playing XIs/captains not shown on pages read - left out. Uploaded private by Zapier workflow 09:22 UTC; made public automatically (user's choice 13 Dec) via Zapier make_api_mutating_request; GET confirmed public/processed.",
-   "video_id": "DmBouZRgmkk",
-   "uploaded_via": "zapier-workflow"
-  },
-  "break": {
-   "status": "upload_failed_throttled",
-   "video": "videos/slind-odi1-break.mp4",
-   "title": "Kohli 136, Rohit 116 as India Post 340 | 1st ODI | IND vs SL",
-   "note": "13 Dec 13:2x UTC run. Facts: 340 all out 49.5 ov, Kohli 136(96) c Asitha Fernando b Wellalage, Rohit 116(108) b Madushanka, 230 stand, 7 for 61 in last 9.5 ov, Asitha 4-72, Madushanka 2-74 (ianslive); Chameera 2 wkts, target 341 (adaderana); SL 27/0 after 3.4 ov (cricketaddictor live). No uploads/done file within 20 min of the upload commit (13:2x-13:4x UTC); next run should check for it and publish. 14:2x UTC run: Zapier workflow run for commit 40d4cea FAILED - YouTube upload_video 'throttled without retry' (same error on ilt20-2026-m28-result at 14:13 UTC). Not retried this run."
-  },
-  "result": {
-   "video": "videos/slind-odi1-result.mp4",
-   "spec": "specs/slind-odi1-result.json",
-   "title": "Sri Lanka Chase 341, Mendis and Rathnayake Tons | 1st ODI | IND vs SL",
-   "facebook_reel": {
-    "status": "published",
-    "video_id": "1745964020286441",
-    "post_id": "302830786742786_1196899339664694",
-    "via": "windsor create_reel"
-   },
-   "note": "Rendered 13 Dec 16:4x UTC at user's in-session request and published as a Facebook Reel. YouTube upload NOT done yet (status not set) - routine may upload this same mp4 via the Zapier queue. 13 Dec 17:2x UTC routine run: scene 3 changed to Shanaka 26*, Liyanage 23*, winning six off Nitish Kumar Reddy (balls faced and 298/4 not verifiable this run); facts verified from thehawk.in, thedailystar.net, gulfnews. Re-rendered same path (Reel already published from earlier render), uploaded via Zapier queue 17:23 UTC, made public automatically; GET confirmed public/processed.",
-   "status": "public",
-   "video_id": "qFDhbhq7k98",
-   "uploaded_via": "zapier-workflow"
-  }
- },
- "ilt20-2026-m28": {
-  "match": "Dubai Capitals vs MI Emirates, Match 28, Abu Dhabi, 13 Dec 2026",
-  "made": [
-   "pre",
-   "break",
-   "result"
-  ],
-  "pre": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m28-pre.mp4",
-   "title": "Dubai Capitals Win the Toss, MI Emirates Bat First | Match 28 | ILT20",
-   "note": "13 Dec 2026 10:1x UTC run. Toss ('Toss: Dubai Capitals (fielding)', 'DC elected to bowl'), MIE batting first, venue and 3:30 PM IST start from crictracker live page; venue Zayed Cricket Stadium, Abu Dhabi from CREX match page; points table (after Match 27, played totals = 54) from CREX points-table page. Playing XIs not clearly marked on crictracker - left out. Uploaded private by Zapier workflow 10:14 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. 13 Dec 11:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 12:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 13:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 14:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 15:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 16:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 17:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 18:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "qZa9YKuDcyc",
-   "uploaded_via": "zapier-workflow"
-  },
-  "break": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m28-break.mp4",
-   "title": "MI Emirates Post 140/9, Dubai Capitals Need 141 | Match 28 | ILT20",
-   "note": "13 Dec 2026 12:0x UTC run. Facts: MIE 140/9 (20 ov), full batting card (Waseem 40 (30), Krishnamurthi 28 (26)), bowling card (Hassan Khan 4-0-15-3, Wood 3-0-26-2, Noor Ahmad 4-0-30-2) and FOW from crictracker full scorecard (reconciles: runs+extras 140, bowling 20 ov/9 wkts, bowler runs 138 + 2 lb); total and target 141 also on khelnow and crictracker live page. Cricinfo refused, ilt20.ae not loaded. Seed '-b' (music broadcast error with original seed). Uploaded private by Zapier workflow 12:08 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 13 Dec 13:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. Result not yet due: no source read at 13:20 UTC showed the match finished (khelnow/CREX stale, cricinfo refused, ilt20.ae not loaded). 13 Dec 14:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 15:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 16:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 17:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 18:0x UTC run: YouTube GET still private/processed; approval already requested - not re-notified. 13 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "4mPsTpMrmBE",
-   "uploaded_via": "zapier-workflow"
-  },
-  "result": {
-   "status": "upload_failed",
-   "video": "videos/ilt20-2026-m28-result.mp4",
-   "title": "Dubai Capitals Beat MI Emirates by 6 Wickets | Match 28 | ILT20",
-   "note": "13 Dec 2026 14:0x UTC run. Facts: 'Dubai Capitals won by 6 wickets', MIE 140/9 (20 ov), DC 142/4 (17.1 ov) from crictracker live page + CREX match-details + thesportsencounter (17 balls remaining); Player of the Match Hassan Khan from crictracker live page; Hassan Khan 4-0-15-3 from crictracker scorecard (break run) + thesportsencounter; Salt half-century (crictracker 76(53) vs thesportsencounter 80*(54) conflict - exact figure left out); points after Match 28 = pre-match CREX table + result, matches thesportsencounter standings; NRR not verified - left out. Seed '-b'. Pre/break YouTube GET 14:0x still private/processed; approval already requested - not re-notified. Pushed as 'upload: ilt20-2026-m28-result' (9fce316) 14:12 UTC. Zapier workflow run 01a26fc0-7cf4-7451-a47c-c1af9618ae33 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry'. Not on YouTube. Not retried automatically; needs user decision."
-  }
- },
- "ilt20-2026-m29": {
-  "match": "Desert Vipers vs Gulf Giants, Match 29, Dubai, 13 Dec 2026",
-  "made": [
-   "pre",
-   "break",
-   "result"
-  ],
-  "pre": {
-   "status": "upload_failed",
-   "video": "videos/ilt20-2026-m29-pre.mp4",
-   "title": "Gulf Giants Win the Toss, Desert Vipers Bat First | Match 29 | ILT20",
-   "note": "13 Dec 2026 15:0x UTC run. Facts: Match 29, Dubai International Cricket Stadium, 8:00 PM IST start, toss GG won and elected to bowl, from crictracker live page (DV 51/2 in 8.5 ov at fetch); points table before Match 29 (with Q marks) from crictracker ILT20 points table, updated 20:35 IST after Match 28. Playing XIs not listed - left out. Seed default. Pushed as 'upload: ilt20-2026-m29-pre' (04d2696) 15:12 UTC. Zapier workflow run 01a26ff7-8545-73a3-94fb-528a40dbf33d failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry' (same as m28-result). Not on YouTube. Not retried automatically; needs user decision."
-  },
-  "break": {
-   "status": "upload_failed",
-   "video": "videos/ilt20-2026-m29-break.mp4",
-   "title": "Desert Vipers Post 173/5, Gulf Giants Need 174 | Match 29 | ILT20",
-   "note": "13 Dec 2026 16:0x UTC run. Facts: DV 173-5 (20.0), innings break, Alzarri Joseph 2-39 (4.0) from CREX match page; Hetmyer 55(33) c Ibrahim Zadran b Joseph, Shadab Khan 45(19) c SH Ranjane b Haider Razzaq, Haider Razzaq 4-0-36-2 from crictracker live page (stale at 19.4 ov); target 174 = 173+1. Other DV batters' scores not seen - 'top scorer' claim avoided. Full scorecards (CREX/crictracker) not fetchable this run; cricinfo refused. Seed default. Pushed as 'upload: ilt20-2026-m29-break' (f2b2abc) 16:23 UTC. Zapier workflow run 01a27038-c520-792a-b907-a49d1bc37447 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry' (3rd in a row after m28-result, m29-pre). Not on YouTube. Not retried automatically; needs user decision.",
-   "uploaded_via": "zapier-workflow"
-  },
-  "result": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m29-result.mp4",
-   "title": "Desert Vipers Beat Gulf Giants by 35 Runs | Match 29 | ILT20",
-   "note": "13 Dec 2026 18:0x-18:20 UTC run. Facts: result 'Desert Vipers beat Gulf Giants by 35 runs', DV 173/5 (20), GG 138/7 (20) from Fancode match page; DV 173-5 (20.0) and Hetmyer 55(33) from CREX match page (stale innings-break copy). Points = pre-match table (m29-pre spec) + DV win. Player of the Match, GG top performers (CREX search title showed Miller 64(43) at 18 ov, not final), turning point and NRR could not be verified (Cricinfo refused, CREX stale, crictracker/CREX scorecard URLs not fetchable) - scenes dropped. Uploaded private by Zapier workflow 18:18 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 13 Dec 2026: user replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public.",
-   "video_id": "RVwJ3cAX1vw",
-   "uploaded_via": "zapier-workflow"
-  }
- },
- "ilt20-2026-m30": {
-  "match": "Abu Dhabi Knight Riders vs Dubai Capitals, Match 30, 14 Dec 2026",
-  "made": [
-   "pre",
-   "break",
-   "result"
-  ],
-  "pre": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m30-pre.mp4",
-   "video_id": "CuOk0ZxYNq4",
-   "uploaded_via": "zapier-workflow",
-   "title": "Knight Riders Win the Toss, Dubai Capitals Bat First | Match 30 | ILT20",
-   "note": "Toss from livescore.com; venue + points table from CREX. Playing XIs not verifiable, omitted. Uploaded private 14 Dec 14:19 UTC; publish requested in notification. User replied 'publish' in session; made public via Zapier PUT, confirmed by GET 14 Dec 2026."
-  },
-  "break": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m30-break.mp4",
-   "video_id": "XoMf6VJeY00",
-   "uploaded_via": "zapier-workflow",
-   "title": "Faf du Plessis 100 as Dubai Capitals Post 194/5 | Match 30 | ILT20",
-   "note": "14 Dec 2026 16:0x-16:25 UTC run. Facts: innings break DC 194/5 (20 ov), full batting card (du Plessis 100 (53) 12x4 3x6, Powell 29 (29), Moores 23* (20)) and ADKR bowling card (Holder 4-0-35-2, Tahir Zaman 4-0-36-2, Narine 4-0-24-0) from ESPN (espn.co.uk) scorecard; card reconciles (bat 189 + extras 5 = 194; bowling runs 193 + lb 1; 5 wkts; 20 ov). du Plessis 100 (53), Holder/Zaman/Narine figures and FoW cross-checked on mrcricketuae (18.2-ov copy). du Plessis's catcher conflicted between sources - left out. CREX and crictracker served stale copies. Uploaded private by Zapier workflow 16:22 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
-  },
-  "result": {
-   "status": "public",
-   "video": "videos/ilt20-2026-m30-result.mp4",
-   "video_id": "JpyD6S5Zf8I",
-   "uploaded_via": "zapier-workflow",
-   "title": "Knight Riders Beat Dubai Capitals by 4 Wickets | Match 30 | ILT20",
-   "note": "14 Dec 2026 18:05-18:40 UTC run. Facts: result 'ADKR Won by 4 wickets', ADKR 196/6 (19.5), DC 194/5 (20.0) from CREX team matches page and CREX series matches page (read this run); du Plessis 100 (53), venue Zayed Cricket Stadium from ESPN (espn.co.uk) innings-break scorecard. Points table computed from all 30 CREX results (2 pts/win, all teams played 10); tied teams on 12 listed in CREX playoff-fixture order (Q1 GG v ADKR 16 Dec, Eliminator MIE v DC 17 Dec), NRR not verified so omitted. Player of the Match, KR chase top performers and turning point unverifiable (all fetchable pages were stale pre-chase copies) - scenes dropped. Uploaded private by Zapier workflow 18:34 UTC; YouTube GET confirmed private/processed. Publish approval requested in this run's notification. User replied 'publish' in session; made public via Zapier make_api_mutating_request; GET confirmed public."
-  }
- },
- "ipl-2027-pathirana-auction": {
-  "match": "IPL 2027 auction, Goa, 16 Dec 2026 (one-off Short requested by user)",
-  "made": [
-   "auction"
-  ],
-  "auction": {
-   "status": "upload_failed",
-   "video": "videos/ipl-2027-pathirana-auction.mp4",
-   "title": "Matheesha Pathirana Sold to Mumbai Indians for ₹28 Crore | IPL 2027 Auction",
-   "uploaded_via": "zapier-workflow",
-   "note": "Pushed 82455e3 07:08 UTC. Live run 01a27daf failed (YouTube 429). Zapier 'Proposed fix' draft run 01a27db5-d5b8-7508-aa67-fc462429df53 retried 12 times and was cancelled 08:17 UTC (upload_video throttled every time). Not on YouTube. Not retried automatically; needs user decision. Publish only after user approval in session. Facts: MI, Rs 28 cr from CREX headline + india.com; bidding from CREX; career and past prices from iplt20players/thecricpanda; Pant Rs 27 cr from Business Today."
-  }
- },
- "slind-odi2": {
-  "match": "India vs Sri Lanka, 2nd ODI, Bengaluru, 16 Dec 2026",
-  "made": [
-   "pre",
-   "break",
-   "result"
-  ],
-  "fb_posts": [
-   {
-    "utc": "2026-12-16T08:2xZ",
-    "post_id": "302830786742786_1199832006038094",
-    "summary": "TOSS: SL (K Mendis) won toss, bowl first, dew expected; Gill would also have bowled; SL unchanged; IND: Siraj for Arshdeep, W Sundar for Kuldeep; both XIs; SL lead 1-0. Question: what total is comfortable to chase. Sources: deccanherald, crictoday, crex 11AR, cricketaddictor live (wicketkeeper differs between sources - not stated)."
-   },
-   {
-    "utc": "2026-12-16T09:32Z",
-    "post_id": "302830786742786_1199880719366556",
-    "summary": "IND 86/0 (12.3 ov): Rohit 53*(43, 3x4 4x6) fifty, Gill 32*(32, 4x4 1x6); 73/0 after 10; Asitha 4-0-26-0, Madushanka 3-0-25-0, Wellalage 2-0-15-0, Chameera 2.3-0-11-0, Hasaranga 1-0-9-0. Question: Rohit back-to-back hundreds or which bowler gets him. Sources: espn.in series 24286 game 1529236 /scorecard, /commentary, /statistics pages (live there; other sites stale)."
-   },
-   {
-    "utc": "2026-12-16T10:27Z",
-    "post_id": "302830786742786_1199922026029092",
-    "summary": "IND 189/2 (25 ov): Rohit 122*(87, 14x4 6x6), 37th ODI ton, 8th v SL, 100th 50+ score; Gill 52(50) c Hasaranga b Wellalage 143/1 (19.1); Kohli 11(12) c Wellalage b Madushanka 187/2 (24.5); Kishan 2*. Question: which bowler for Rohit's wicket. Sources: CREX 11AR /match-scorecard (live), newsbytesapp; ESPN.in pages stale at 12.3 ov."
-   },
-   {
-    "utc": "2026-12-16T11:5xZ",
-    "post_id": "302830786742786_1199980189356609",
-    "summary": "IND 320/4 (39.4 ov): Rohit 179(122, 16x4 11x6) c Rathnayake b Chameera 287/3 (35.4), 150 off 107, 9th ODI 150+ (record), oldest to 150+; 100 3rd-wkt stand with Kishan; Kishan passed 50, 4th out (score/dismissal not verified); Rahul 5(7), W Sundar 0(1). Question: highest total SL could chase. Sources: CREX live title, vavel, mykhel 462059, uccricket.live, zoomnews, outlookindia headline. Innings total not yet known - break Short pending."
-   },
-   {
-    "utc": "2026-12-16T12:45Z",
-    "post_id": "302830786742786_1200031969351431",
-    "summary": "INNINGS BREAK: IND 397/8 (50 ov), SL need 398; Rohit 179(122), Kishan 64(46), Gill 52(50), Rahul 34(27); Madushanka 10-0-78-2; 396/6 after 49, Shanaka final over 1 run + 2 wkts. Question: SL target score after 10 overs. Sources: crex series page (397/8, innings break), espn.com scorecard (45.5 ov), dainikjagranmpcg (396/6 after 49, Rahul), outlookindia headline (Shanaka final over), crictracker."
-   },
-   {
-    "utc": "2026-12-16T13:33Z",
-    "post_id": "302830786742786_1200081696013125",
-    "summary": "Chase start: SL 32/0 (4.4 ov), need 366 off 45.2 ov; Nissanka 11*(12) with 6 and 4 off Bumrah and Siraj 1.2-0-2-0 as of 3.1 ov; Avishka other opener. Question: attack in first 10 or keep wickets. Sources: livescore.com match 1759400 (4.4 ov), espn.co.uk series 24286 game page (3.1 ov); CREX, vavel, outlook copies stale."
-   },
-   {
-    "utc": "2026-12-16T14:37Z",
-    "post_id": "302830786742786_1200136836007611",
-    "summary": "SL 122/4 (18.3 ov), need 276 off 31.3: Avishka 23(22) c Kishan b Siraj 49/1; Nissanka 43(36) c Jadeja b Brar 75/2; Mendis 10(15) lbw Brar 84/3; Rathnayake out (score/dismissal not verified), 93/4 after 14; Liyanage 23*(17), Shanaka 9*(14). Question: attack now or bat normally until 30th over. Sources: crictime.com 96255 scorecard (14 ov, 14:11 UTC), CREX 11AR live title in search results (18.3 ov); other copies stale."
-   },
-   {
-    "utc": "2026-12-16T15:28Z",
-    "post_id": "302830786742786_1200190052668956",
-    "summary": "SL 221/6 (30 ov), need 177 off 120: Wellalage 62*(33), 50 off 27; Hasaranga 18*(17); 81 stand off 45 balls from 140/6; Rathnayake 8(7) c Rahul b NKR 93/4; Liyanage 29(23) c Rahul b Bumrah 136/5; Shanaka 20(28) c Kishan b Jadeja 140/6; Brar 6-0-65-2, Bumrah/Siraj/Jadeja/NKR 1 each. Question: who bowls to Wellalage now. Source: sports-now.com live score page insl12162026270279 (live, full scorecard - best source for this match), outlookindia headline, CREX title (29.1 ov)."
-   },
-   {
-    "utc": "2026-12-16T16:4xZ",
-    "post_id": "302830786742786_1200248832663078",
-    "summary": "RESULT REEL: IND won by 96 runs, SL 301 all out (39.4 ov), series 1-1. Rohit 179(122), Kishan 64, Gill 52; Wellalage 94(65), Hasaranga 58(39), 142 for 7th wkt from 140/6; 282/6 to 301 all out; Siraj 3, Brar 2, NKR 2; India's 100th win over SL. Player of the Match and last-wicket dismissal not verified - omitted. Sources: indiatvnews headline (result), cricketaddictor live page, bcci.tv scorecard, CREX live title, ianslive/thenewsmill (India innings)."
-   }
-  ],
-  "pre": {
-   "status": "upload_failed_throttled",
-   "video": "videos/slind-odi2-pre.mp4",
-   "title": "Sri Lanka Bowl First, Siraj Returns for India | 2nd ODI | IND vs SL",
-   "uploaded_via": "zapier-workflow",
-   "note": "16 Dec 08:2x UTC run. Toss, XIs, changes, dew reason from deccanherald + crictoday + CREX match page (crex.com/cricket-live-score/...-11AR). Zapier run 01a27df2-50a2-7453-8dca-58c8fda67387 for commit 4769fe8 FAILED 08:25 UTC: YouTube upload_video 'throttled without retry' (pathirana auction Short hit the same limit 07:13-08:17 UTC). Not retried this run; nothing on YouTube."
-  },
-  "break": {
-   "status": "upload_failed_throttled",
-   "video": "videos/slind-odi2-break.mp4",
-   "title": "Rohit 179 as India Post 397/8, Sri Lanka Need 398 | 2nd ODI | IND vs SL",
-   "uploaded_via": "zapier-workflow",
-   "note": "16 Dec 12:2x UTC run. Same sources as the innings-break Facebook post. Pushed as 'upload: slind-odi2-break'. Zapier run 01a27ee4-6b62-721d-a52f-8d5e26f11f07 (commit f5fa5f8) FAILED 12:49 UTC: YouTube upload_video 'throttled without retry'. Not retried; nothing on YouTube."
-  },
-  "result": {
-   "video": "videos/slind-odi2-result.mp4",
-   "spec": "specs/slind-odi2-result.json",
-   "title": "Wellalage 94 in Vain as India Win by 96 Runs | 2nd ODI | IND vs SL",
-   "facebook_reel": {
-    "status": "published",
-    "video_id": "29572879082369845",
-    "post_id": "302830786742786_1200248832663078",
-    "via": "windsor create_reel"
-   },
-   "status": "public",
-   "video_id": "XbuKL3jPd7Y",
-   "uploaded_via": "zapier-workflow",
-   "note": "16 Dec 16:2x UTC run. Zapier run 01a27fb0-d9a7-7baf-a38e-de9a49a95eb4 (commit ed72b60) FAILED 16:33 UTC: YouTube upload_video 'throttled without retry'. Not retried; nothing on YouTube. Facebook Reel is published, so do not post the result again. 17:2x UTC run: facts re-read on newsable.asianetnews.com; upload retried once via the same queue. Succeeded 17:21 UTC (commit 7ee9341), made public automatically; GET confirmed. Pre and break Shorts not retried (out of date)."
-  }
- },
- "ilt20-2026-q1": {
-  "match": "Gulf Giants vs Abu Dhabi Knight Riders, Qualifier 1, Abu Dhabi, 16 Dec 2026",
-  "made": [
-   "pre",
-   "break",
-   "result"
-  ],
-  "pre": {
-   "status": "upload_failed_throttled",
-   "video": "videos/ilt20-2026-q1-pre.mp4",
-   "title": "Gulf Giants Win the Toss, Knight Riders Bat First | Qualifier 1 | ILT20",
-   "uploaded_via": "zapier-workflow",
-   "note": "16 Dec 14:00-14:27 UTC run. Toss (GG won, field) from fancode.com match page and livescore.com match 1928227; final league table and venue from CREX (series 2GZ, match 14SL); playoff format from khaleejtimes; Match 17 result from livescore 1903947, Match 19 from CREX 14S9. Playing XIs not available, omitted. Zapier run 01a27f37-f54b-73ee-a73e-6d55d7db3a99 (commit 171f3eb) FAILED 14:21 UTC: YouTube upload_video 'throttled without retry'. Not retried; no video_id."
-  },
-  "break": {
-   "status": "upload_failed_throttled",
-   "video": "videos/ilt20-2026-q1-break.mp4",
-   "title": "Moeen 53 off 19 as Knight Riders Post 220/6 | Qualifier 1 | ILT20",
-   "uploaded_via": "zapier-workflow",
-   "note": "16 Dec 16:00-16:32 UTC run. Facts: ADKR 220/6 (20), Moeen 53 (19, 6x4 3x6), Holder 35* (10), Wahidullah 4-0-21-4, Shamsi 4-0-31-1, 19th over 32, 20th over 28 from ESPN.in commentary page (game 1557473, innings break); Allen 51 (33) from ESPN.in scorecard (16.4 ov); total cross-checked on CREX series/team pages. Batting + extras and bowling totals reconcile to 220. ESPN.in /scorecard/ and /commentary/ links are the best source for this match. Zapier run 01a27fa9-60d8-749c-8597-31a6df0879e3 (commit 96c11aa) FAILED 16:25 UTC: YouTube upload_video 'throttled without retry'. Not retried; no video_id."
-  },
-  "result": {
-   "status": "public",
-   "video_id": "3kFGw_M-4Kk",
-   "video": "videos/ilt20-2026-q1-result.mp4",
-   "title": "Knight Riders Beat Gulf Giants by 38 Runs to Reach the Final | Qualifier 1 | ILT20",
-   "uploaded_via": "zapier-workflow",
-   "note": "16 Dec 18:00 UTC run. Result from CREX 14SL/match-details and cricketnmore.com scorecard 13072011901 (full scorecard, both innings reconcile). Player of the Match not named by either source, omitted. Playoff scene instead of points table. Uploaded private 18:25 UTC (commit 95a4fba). Approved by user in session (\"publish\"); made public via Zapier, GET confirmed."
-  }
- },
- "aus-nz-t2": {
-  "match": "Australia vs New Zealand, 2nd Test, Adelaide, 17-21 Dec 2026",
-  "made": [
-   "pre",
-   "day1"
-  ],
-  "pre": {
-   "status": "publish_requested",
-   "video": "videos/aus-nz-t2-pre.mp4",
-   "title": "New Zealand Win the Toss and Bat in Adelaide | 2nd Test | AUS vs NZ",
-   "video_id": "FPd2-mnyieY",
-   "uploaded_via": "zapier-workflow",
-   "note": "Uploaded private 17 Dec 2026 00:19 UTC; publish requested in push notification."
-  },
-  "day1": {
-   "status": "publish_requested",
-   "video": "videos/aus-nz-t2-day1.mp4",
-   "title": "Latham 82 as New Zealand Reach 240/4 | Day 1 | 2nd Test | AUS vs NZ",
-   "video_id": "-8k7gBz3qqk",
-   "uploaded_via": "zapier-workflow",
-   "note": "17 Dec 2026 08:0x UTC run. Facts: close of play NZ 240/4 (86 ov) and full scorecard from espn.com series 24270 scorecard 1528712 (runs and bowling reconcile), cross-checked with CREX 117Z (85.5 ov); stumps 240/4, Latham out first ball after tea, Swepson first Test wicket in Australia from nzsportswire (also SEN). Record NZ opening stand v Australia: single readable source - left out. Starc fitness: ABC headline only ('limps through to stumps'), body stale - left out. Uploaded private 08:23 UTC."
-  }
- },
- "ilt20-2026-elim": {
-  "match": "MI Emirates vs Dubai Capitals, Eliminator, Dubai, 17 Dec 2026",
-  "made": [
-   "pre",
-   "break",
-   "result"
-  ],
-  "pre": {
-   "status": "publish_requested",
-   "video_id": "WjTh2tDc5e0",
-   "video": "videos/ilt20-2026-elim-pre.mp4",
-   "title": "MI Emirates Win the Toss, Dubai Capitals Bat First | Eliminator | ILT20",
-   "uploaded_via": "zapier-workflow",
-   "note": "17 Dec 14:00-14:20 UTC run. Toss (MIE won, bowl) only from crictracker.com live page (the .../live-scores/tba-vs-tba-eliminator-... URL is fresher than the mie-vs-dcp one). Table, Match 16/28 results and Qualifier 2 opponent from CREX 2GZ; venue from CREX 14SM. Playing XIs not available, omitted. cricketnmore 'Pollard wins toss' article is from 2023 - do not use. Uploaded private 14:19 UTC; publish requested in push notification."
-  },
-  "break": {
-   "status": "public",
-   "video": "videos/ilt20-2026-elim-break.mp4",
-   "title": "Rehan 54, Hassan 47 as Dubai Capitals Post 168/7 | Eliminator | ILT20",
-   "uploaded_via": "zapier-workflow",
-   "note": "17 Dec 16:00-16:50 UTC run. Facts: DC 168/7 (20) from CREX series page 2GZ; batting, bowling and fall of wickets from crictracker.com full-scorecard (19.3 ov), Hassan run out 47 (27) from crictracker tba-vs-tba live page. Zapier live run 01a284d5-601f-7386-9808-3cf3b4f867ac (commit b02a07a) FAILED 16:31 UTC: YouTube upload_video 'throttled without retry'. A separate draft run 01a284da-ec7b-79ee-9140-e7446fbd49e6 for the same commit was started 16:34 UTC outside this session and was still 'started' at 16:48; if uploads/done/ilt20-2026-elim-break.json appears, use it. Do not re-push while that run is open (duplicate risk). No video_id at 16:48. User told in push notification. 17:00 UTC run: late upload succeeded, done file committed, uploaded private 16:56 UTC (YouTube GET confirmed private). Publish requested in push notification. Match in second innings at ~17:10 (MIE 39/3 after 6 ov on crictracker tba-vs-tba page); result Short left for the next run. Approved by user in session (\"publish\"); made public via Zapier.",
-   "video_id": "4OxdPZb_RA8"
-  },
-  "result": {
-   "status": "public",
-   "video_id": "mdk49jwrrG8",
-   "video": "videos/ilt20-2026-elim-result.mp4",
-   "title": "Dubai Capitals Beat MI Emirates by 5 Runs in Last-Over Thriller | Eliminator | ILT20",
-   "uploaded_via": "zapier-workflow",
-   "note": "17 Dec 18:00 UTC run. Result (DC 168/7 beat MIE 163 all out 19.5 ov, 5 runs) from CREX 14SM/news and series page 2GZ; chase details from crictracker tba-vs-tba page (19.4 ov snapshot), DC innings from crictracker full-scorecard. Player of the Match and final DC bowling figures not available, omitted. Qualifier 2 GG v DC 18 Dec Sharjah from CREX 14SN. Uploaded private 18:47 UTC; publish requested in push notification. Approved by user in session (\"publish\"); made public via Zapier, GET confirmed."
-  }
- }
 }
