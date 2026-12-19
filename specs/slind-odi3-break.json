@@ -1,0 +1,14 @@
+{
+ "id": "slind-odi3-break",
+ "home": "India",
+ "away": "Sri Lanka",
+ "tag": "IND vs SL · 3RD ODI · AHMEDABAD",
+ "seed": "slind-odi3-break-b",
+ "scenes": [
+  {"kicker": "INNINGS BREAK", "big": ["SRI LANKA", "311/5"], "small": "50 overs in Ahmedabad. India need 312 to win", "theme": "away"},
+  {"kicker": "KUSAL MENDIS", "big": ["108", "OFF 113"], "small": "A century before he was caught by Sundar off Nitish Kumar Reddy", "theme": "away"},
+  {"kicker": "DASUN SHANAKA", "big": ["79", "OFF 61"], "small": "5 fours and 4 sixes as Sri Lanka finished strongly", "theme": "away"},
+  {"kicker": "INDIA'S BEST", "rows": [["Jasprit Bumrah", "10-1-63-2"], ["N Kumar Reddy", "2-0-18-1"]], "small": "Sri Lanka were 95/3 before the fightback", "theme": "home"},
+  {"kicker": "YOUR CALL", "big": ["CAN INDIA", "CHASE 312?"], "small": "312 off 300 balls. Tell us in the comments", "theme": "brand"}
+ ]
+}
