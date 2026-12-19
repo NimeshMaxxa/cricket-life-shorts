@@ -1,0 +1,14 @@
+{
+ "id": "slind-odi3-result",
+ "home": "India",
+ "away": "Sri Lanka",
+ "tag": "IND vs SL · 3RD ODI · AHMEDABAD",
+ "seed": "slind-odi3-result",
+ "scenes": [
+  {"kicker": "INDIA WIN", "big": ["BY 9", "WICKETS"], "small": "314/1 in 47.2 overs chasing 312. India take the series 2-1", "theme": "home"},
+  {"kicker": "SHUBMAN GILL", "big": ["172*"], "small": "22 fours and 3 sixes in an unbeaten chase-winning knock", "theme": "home"},
+  {"kicker": "VIRAT KOHLI", "big": ["107*", "OFF 111"], "small": "His 57th ODI hundred", "theme": "home"},
+  {"kicker": "THE TURNING POINT", "big": ["273*", "STAND"], "small": "Gill and Kohli came together at 41/1 and never parted", "theme": "home"},
+  {"kicker": "YOUR CALL", "big": ["WHO WINS", "THE T20Is?"], "small": "Kusal Mendis made 108 in vain. Tell us in the comments", "theme": "brand"}
+ ]
+}
