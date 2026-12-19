@@ -685,9 +685,9 @@
     "post_id": "302830786742786_1203594968995131",
     "via": "windsor create_reel"
    },
-   "status": "upload_failed",
+   "status": "upload_queued",
    "uploaded_via": "zapier-workflow",
-   "note": "19 Dec 16:2x UTC run. Facebook Reel published (do not post result again). Zapier run 01a28f1d-5114-7d06-a203-94174f00a8e8 (commit 3b2a6ef) FAILED 16:26 UTC: YouTube upload_video 'throttled without retry'. Nothing on YouTube. Next run: retry once via the same queue (new 'upload: slind-odi3-result' commit), as done for slind-odi2-result."
+   "note": "19 Dec 16:2x UTC run. Facebook Reel published (do not post result again). Zapier run 01a28f1d-5114-7d06-a203-94174f00a8e8 (commit 3b2a6ef) FAILED 16:26 UTC: YouTube upload_video 'throttled without retry'. Nothing on YouTube. Next run: retry once via the same queue (new 'upload: slind-odi3-result' commit), as done for slind-odi2-result. 19 Dec ~16:5x UTC: user replied 'publish' in session; upload retried once via queue."
   }
  }
 }
