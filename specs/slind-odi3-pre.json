@@ -1,0 +1,8 @@
+{"id":"slind-odi3-pre","home":"India","away":"Sri Lanka","tag":"IND vs SL · 3RD ODI · AHMEDABAD","seed":"slind-odi3-pre",
+ "scenes":[
+  {"kicker":"TOSS · 3RD ODI","big":["INDIA","BOWL FIRST"],"small":"Shubman Gill wins the toss at the Narendra Modi Stadium","theme":"home"},
+  {"kicker":"SERIES DECIDER","big":["LEVEL","AT 1-1"],"small":"Winner in Ahmedabad takes the three-match series","theme":"brand"},
+  {"kicker":"INDIA · SAME XI","big":["UNCHANGED","SIDE"],"small":"Gill: a lot of boxes were ticked in the last game","theme":"home"},
+  {"kicker":"SRI LANKA · ONE IN","rows":[["Kamindu Mendis","IN"]],"small":"Kusal Mendis would have batted first - he calls it a good batting wicket","theme":"away"},
+  {"kicker":"YOUR CALL","big":["WHAT TOTAL","IS SAFE?"],"small":"Sri Lanka bat first. What score wins the series? Tell us in the comments","theme":"brand"}
+ ]}
