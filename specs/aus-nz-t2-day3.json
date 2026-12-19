@@ -1,0 +1,8 @@
+{"id":"aus-nz-t2-day3","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 2ND TEST · ADELAIDE","seed":"aus-nz-t2-day3",
+ "scenes":[
+  {"kicker":"DAY 3 STUMPS","big":["AUS","363"],"small":"Australia were all out 21 runs behind New Zealand's 384. New Zealand began their second innings before stumps","theme":"home"},
+  {"kicker":"AUSTRALIA BATTING","rows":[["Travis Head","151"],["Josh Inglis","99"],["Steve Smith","42"]],"small":"Head's 151 off 227 balls was his fifth straight Test century at Adelaide Oval and took him past 5,000 Test runs","theme":"home"},
+  {"kicker":"NZ BOWLING","rows":[["Nathan Smith","5-45"],["Michael Rae","4-64"]],"small":"Nathan Smith bowled Travis Head to end his 151 and finished with five wickets","theme":"away"},
+  {"kicker":"ONE RUN SHORT","big":["INGLIS","99"],"small":"Josh Inglis fell one short of a century off 170 balls after adding 63 with Scott Boland for the ninth wicket","theme":"home"},
+  {"kicker":"YOUR CALL","big":["WHO WINS","ADELAIDE?"],"small":"New Zealand took a 21-run first-innings lead with two days left. Can they set Australia a tough target? Tell us in the comments","theme":"brand"}
+ ]}
