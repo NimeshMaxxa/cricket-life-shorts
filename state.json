@@ -613,7 +613,8 @@
   "match": "India vs Sri Lanka, 3rd ODI, Ahmedabad, 19 Dec 2026",
   "made": [
    "pre",
-   "break"
+   "break",
+   "result"
   ],
   "fb_posts": [
    {
@@ -655,6 +656,11 @@
     "utc": "2026-12-19T15:3xZ",
     "post_id": "302830786742786_1203547825666512",
     "summary": "IN PLAY (chase): IND 260/1 (40.3 ov), need 52 off 57; Gill 145* (18x4 3x6), Kohli 84*, 219 stand since Rohit 25(16) c K Mendis b A Fernando at 41/1; Wellalage 10-0-62-0, Hasaranga 7.3-0-47-0, Liyanage 3-0-16-0. Ball counts omitted (page inconsistent: 135/131 Gill, 92/89 Kohli). Question: way back for SL or Gill finishes it. Source: cricketaddictor livescore."
+   },
+   {
+    "utc": "2026-12-19T16:2xZ",
+    "post_id": "302830786742786_1203594968995131",
+    "summary": "RESULT REEL: IND won by 9 wkts, 314/1 (47.2 ov) chasing 312, 16 balls to spare, series 2-1; Gill 172* (22x4 3x6; balls omitted - page inconsistent 157/148), Kohli 107* (111) 57th ODI ton, unbroken 273 stand; Rohit 25 c K Mendis b A Fernando at 41/1; SL 311/5, K Mendis 108(113), Shanaka 79*(61). POTM not verified - omitted. Note: question line said SL could not take a wicket 'after the 7th over of the chase' - over of Rohit's dismissal NOT verified this run (only that it was before 9 ov per earlier post). Sources: cricketaddictor livescore, deccanherald, newsbytes."
    }
   ],
   "pre": {
@@ -668,6 +674,19 @@
    "status": "public",
    "uploaded_via": "zapier-workflow",
    "video_id": "Oj5L7cg1zPE"
+  },
+  "result": {
+   "video": "videos/slind-odi3-result.mp4",
+   "spec": "specs/slind-odi3-result.json",
+   "title": "Gill 172* and Kohli 107* Seal Series 2-1 for India | 3rd ODI | IND vs SL",
+   "facebook_reel": {
+    "status": "published",
+    "video_id": "4747579402192863",
+    "post_id": "302830786742786_1203594968995131",
+    "via": "windsor create_reel"
+   },
+   "status": "upload_queued",
+   "uploaded_via": "zapier-workflow"
   }
  }
 }
