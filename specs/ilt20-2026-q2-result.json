@@ -1,0 +1,14 @@
+{
+ "id": "ilt20-2026-q2-result",
+ "home": "Gulf Giants",
+ "away": "Dubai Capitals",
+ "tag": "ILT20 · QUALIFIER 2 · RESULT",
+ "seed": "ilt20-2026-q2-result",
+ "scenes": [
+  {"kicker": "GIANTS INTO THE FINAL", "big": ["GG WIN BY", "50 RUNS"], "small": "Gulf Giants 164 all out beat Dubai Capitals 114 all out (18.2 overs) in Sharjah", "theme": "home"},
+  {"kicker": "PLAYER OF THE MATCH", "big": ["ALZARRI", "JOSEPH 4/31"], "small": "22 wickets this season, a new ILT20 single-season record, passing Fazalhaq Farooqi's 21", "theme": "home"},
+  {"kicker": "GIANTS TOP PERFORMERS", "rows": [["Azmatullah Omarzai", "50 (33)"], ["Akeal Hosein", "3/13"], ["Omarzai with the ball", "2/21"]], "small": "Omarzai's fifty held the innings together, then he took two wickets", "theme": "home"},
+  {"kicker": "TURNING POINT", "big": ["85/6"], "small": "Joseph struck twice in the 13th over and Dubai Capitals never recovered. All 20 wickets fell, a first in ILT20 history", "theme": "away"},
+  {"kicker": "THE FINAL · SUNDAY", "big": ["GG vs KR"], "small": "Gulf Giants meet Abu Dhabi Knight Riders at Dubai International Stadium. Who lifts the trophy? Tell us in the comments", "theme": "brand"}
+ ]
+}
