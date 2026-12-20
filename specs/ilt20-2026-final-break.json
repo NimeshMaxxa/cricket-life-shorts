@@ -1,0 +1,14 @@
+{
+ "id": "ilt20-2026-final-break",
+ "home": "Abu Dhabi Knight Riders",
+ "away": "Gulf Giants",
+ "tag": "ILT20 · FINAL · BREAK",
+ "seed": "ilt20-2026-final-break",
+ "scenes": [
+  {"kicker": "INNINGS BREAK", "big": ["GG 144/4"], "small": "Gulf Giants post 144 for 4 in 20 overs after choosing to bat in the ILT20 final", "theme": "away"},
+  {"kicker": "RUSSELL STRIKES", "big": ["2 FOR 27"], "small": "Andre Russell took two wickets in his four overs for Abu Dhabi Knight Riders", "theme": "home"},
+  {"kicker": "HOLDER'S SQUEEZE", "big": ["4-0-20-0"], "small": "Jason Holder gave away just 20 runs in his four overs", "theme": "home"},
+  {"kicker": "AT THE CREASE", "rows": [["David Miller", "23 (21)"], ["David Wiese", "4 (6)"]], "small": "Runs (balls). The Gulf Giants pair at the end of the 20th over", "theme": "away"},
+  {"kicker": "YOUR CALL", "big": ["145", "TO WIN"], "small": "Knight Riders need 145 in 120 balls for the title. Can they chase it? Tell us in the comments", "theme": "home"}
+ ]
+}
