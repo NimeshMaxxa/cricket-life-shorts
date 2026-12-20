@@ -1,0 +1,14 @@
+{
+ "id": "ilt20-2026-final-pre",
+ "home": "Abu Dhabi Knight Riders",
+ "away": "Gulf Giants",
+ "tag": "ILT20 · FINAL · TOSS",
+ "seed": "ilt20-2026-final-pre",
+ "scenes": [
+  {"kicker": "ILT20 FINAL · DUBAI", "big": ["KR vs GG"], "small": "Abu Dhabi Knight Riders face Gulf Giants at Dubai International Cricket Stadium for the title", "theme": "brand"},
+  {"kicker": "TOSS", "big": ["GIANTS", "BAT FIRST"], "small": "Gulf Giants won the toss and chose to bat", "theme": "away"},
+  {"kicker": "QUALIFIER 1 REMATCH", "big": ["KR WON BY", "38 RUNS"], "small": "Knight Riders made 220/6, the highest total of the season, and held Gulf Giants to 182/5 at Zayed Cricket Stadium", "theme": "home"},
+  {"kicker": "KR STARS IN QUALIFIER 1", "rows": [["Moeen Ali", "53 (19)"], ["Finn Allen", "51 (33)"], ["Jason Holder", "35* (10)"]], "small": "Skipper Holder and Moeen transformed the innings as Knight Riders reached their first ILT20 final", "theme": "home"},
+  {"kicker": "YOUR CALL", "big": ["WHO LIFTS", "THE TROPHY?"], "small": "Omarzai hit 84* off 48 for Giants in Qualifier 1. Knight Riders or Giants? Tell us in the comments", "theme": "away"}
+ ]
+}

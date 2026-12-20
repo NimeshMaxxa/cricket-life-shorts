@@ -377,7 +377,7 @@
   "auction": {
    "status": "upload_failed",
    "video": "videos/ipl-2027-pathirana-auction.mp4",
-   "title": "Matheesha Pathirana Sold to Mumbai Indians for ₹28 Crore | IPL 2027 Auction",
+   "title": "Matheesha Pathirana Sold to Mumbai Indians for \u20b928 Crore | IPL 2027 Auction",
    "uploaded_via": "zapier-workflow",
    "note": "Pushed 82455e3 07:08 UTC. Live run 01a27daf failed (YouTube 429). Zapier 'Proposed fix' draft run 01a27db5-d5b8-7508-aa67-fc462429df53 retried 12 times and was cancelled 08:17 UTC (upload_video throttled every time). Not on YouTube. Not retried automatically; needs user decision. Publish only after user approval in session. Facts: MI, Rs 28 cr from CREX headline + india.com; bidding from CREX; career and past prices from iplt20players/thecricpanda; Pant Rs 27 cr from Business Today."
   }
@@ -709,6 +709,20 @@
    "uploaded_via": "zapier-workflow",
    "note": "19 Dec 16:2x UTC run. Facebook Reel published (do not post result again). Zapier run 01a28f1d-5114-7d06-a203-94174f00a8e8 (commit 3b2a6ef) FAILED 16:26 UTC: YouTube upload_video 'throttled without retry'. Nothing on YouTube. Next run: retry once via the same queue (new 'upload: slind-odi3-result' commit), as done for slind-odi2-result. 19 Dec ~16:5x UTC: user replied 'publish' in session; upload retried once via queue. Retry succeeded 16:52 UTC (commit 3143c93); made public automatically, GET confirmed.",
    "video_id": "OGsmr-axYig"
+  }
+ },
+ "ilt20-2026-final": {
+  "match": "Abu Dhabi Knight Riders vs Gulf Giants, Final, Dubai International Cricket Stadium, 20 Dec 2026",
+  "made": [
+   "pre"
+  ],
+  "pre": {
+   "video": "videos/ilt20-2026-final-pre.mp4",
+   "spec": "specs/ilt20-2026-final-pre.json",
+   "title": "Gulf Giants Win the Toss and Bat First | ILT20 Final | KR vs GG | ILT20",
+   "status": "upload_queued",
+   "uploaded_via": "zapier-workflow",
+   "note": "20 Dec 15:0x UTC run. Toss ('Gulf Giants elected to bat') and venue from bdcrictime match 100320. Q1 facts (38-run win, 220-6 season-high, 182-5, Zayed, first-ever final, Holder 35* (10) skipper, Moeen 53 (19), Allen 51 (33), Omarzai 84* (48)) from nationnews.com. Start time omitted (bdcrictime timezone unclear). Playing XIs not listed - omitted. Q2 route and league table not re-read this run - omitted. aus-nz-t2-day4 YouTube GET still private/processed; approval already requested - not re-notified."
   }
  }
 }
