@@ -502,7 +502,8 @@
    "pre",
    "day1",
    "day2",
-   "day3"
+   "day3",
+   "day4"
   ],
   "pre": {
    "status": "public",
@@ -541,7 +542,8 @@
    "20 Dec 04:0x UTC run: all AUS v NZ Shorts already public; day 4 in play (no sign of an early finish) - stumps Short not due until after stumps (~07:30 UTC).",
    "20 Dec 05:0x UTC run: all AUS v NZ Shorts already public; day 4 in play (CREX: NZ 2nd inns 167/3, 52.1 ov) - stumps Short not due until after stumps (~07:30 UTC).",
    "20 Dec 06:0x UTC run: all AUS v NZ Shorts already public; day 4 in play (no result/early finish found) - stumps Short not due until after stumps (~07:30 UTC).",
-   "20 Dec 07:0x UTC run: all AUS v NZ Shorts already public; day 4 still in play (CREX: NZ 2nd inns 275/6, 83.3 ov) - stumps Short not due until after stumps (~07:30 UTC)."
+   "20 Dec 07:0x UTC run: all AUS v NZ Shorts already public; day 4 still in play (CREX: NZ 2nd inns 275/6, 83.3 ov) - stumps Short not due until after stumps (~07:30 UTC).",
+   "20 Dec 08:0x UTC run: all earlier AUS v NZ Shorts public; day 4 stumps Short made and uploaded private (Rn8DMd8jMYE), publish requested."
   ],
   "day3": {
    "status": "public",
@@ -550,6 +552,14 @@
    "video_id": "nOIsi7wxTnw",
    "uploaded_via": "zapier-workflow",
    "note": "19 Dec 2026 08:0x UTC run. Facts: AUS 363 all out, trail by 21, from 24newshd + SEN live + newsbytes + tob.news; NZ began 2nd innings before stumps from SEN live + tob.news; Head 151 (227) from tob + newsbytes + blasterpost, b N Smith from SEN + 24newshd + newsbytes, 5th straight Adelaide Test ton from SEN + 24newshd + newsbytes + AP, past 5,000 Test runs from AP + newsbytes; Inglis 99 (170) and 63-run 9th-wkt stand with Boland from newsbytes + tob; S Smith 42 from ABC + espn.com.au; N Smith 5-45 from tob + Cricinfo live title (24newshd also lists 5-38) ; Rae 4-64 from 24newshd + tob. NZ 2nd-innings stumps score left out: tob 8/0 (3.3 ov) single source and VAVEL title shows 22/0. Inglis' dismissal mode conflicted (SEN vs newsbytes) - left out. Head's six count conflicted - left out. Cricinfo/ESPNcricinfo refused, france24/chron robots-blocked. Uploaded private by Zapier workflow 08:05 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. 19 Dec 10:00 UTC run: YouTube GET still private/processed; still awaiting publish approval (not re-notified). Nothing else due (day 4 is 20 Dec). 19 Dec ~16:5x UTC: user replied 'publish' in session; made public via Zapier PUT, GET confirmed."
+  },
+  "day4": {
+   "status": "publish_requested",
+   "video": "videos/aus-nz-t2-day4.mp4",
+   "title": "Conway 86 as New Zealand Set Australia 351 to Win | Day 4 | 2nd Test | AUS vs NZ",
+   "video_id": "Rn8DMd8jMYE",
+   "uploaded_via": "zapier-workflow",
+   "note": "20 Dec 2026 08:0x UTC run. Facts: stumps AUS 0/9 (3 ov, Head 2*, Renshaw 6*), need 342 from SEN live stumps entry + VAVEL stumps headline (AUS 9/0); NZ 329/8 dec (90.5 ov), target 351 from SEN + sportnation.nz (AAP); declared 23 min before stumps, Neser 3-60, Boland 3-54, Green 1-49, Adelaide record chase 315-6 v England 1902 from sportnation (AAP), wicket counts consistent with VAVEL 07:21 figures; Conway 86 from crictoday + headtopics + SEN + AAP; Phillips 65 c Boland b Neser from SEN (65 also AAP, VAVEL); N Smith 38 from SEN + AAP; Carey left ring finger / Starc right hamstring scans / Inglis keeping from ABC + AP + SEN + AAP. Latham dismissal bowler conflicted (Neser vs Boland) - left out. ESPNcricinfo refused. Uploaded private by Zapier workflow 08:20 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification."
   }
  },
  "ilt20-2026-elim": {
