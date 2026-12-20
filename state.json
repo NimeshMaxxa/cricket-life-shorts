@@ -377,7 +377,7 @@
   "auction": {
    "status": "upload_failed",
    "video": "videos/ipl-2027-pathirana-auction.mp4",
-   "title": "Matheesha Pathirana Sold to Mumbai Indians for \u20b928 Crore | IPL 2027 Auction",
+   "title": "Matheesha Pathirana Sold to Mumbai Indians for ₹28 Crore | IPL 2027 Auction",
    "uploaded_via": "zapier-workflow",
    "note": "Pushed 82455e3 07:08 UTC. Live run 01a27daf failed (YouTube 429). Zapier 'Proposed fix' draft run 01a27db5-d5b8-7508-aa67-fc462429df53 retried 12 times and was cancelled 08:17 UTC (upload_video throttled every time). Not on YouTube. Not retried automatically; needs user decision. Publish only after user approval in session. Facts: MI, Rs 28 cr from CREX headline + india.com; bidding from CREX; career and past prices from iplt20players/thecricpanda; Pant Rs 27 cr from Business Today."
   }
@@ -722,7 +722,7 @@
    "title": "Gulf Giants Win the Toss and Bat First | ILT20 Final | KR vs GG | ILT20",
    "status": "publish_requested",
    "uploaded_via": "zapier-workflow",
-   "note": "20 Dec 15:0x UTC run. Toss ('Gulf Giants elected to bat') and venue from bdcrictime match 100320. Q1 facts (38-run win, 220-6 season-high, 182-5, Zayed, first-ever final, Holder 35* (10) skipper, Moeen 53 (19), Allen 51 (33), Omarzai 84* (48)) from nationnews.com. Start time omitted (bdcrictime timezone unclear). Playing XIs not listed - omitted. Q2 route and league table not re-read this run - omitted. aus-nz-t2-day4 YouTube GET still private/processed; approval already requested - not re-notified. Uploaded private by Zapier workflow 15:03 UTC (commit eae4c0b); YouTube GET confirmed private/processed. Publish approval requested in this run's notification.",
+   "note": "20 Dec 15:0x UTC run. Toss ('Gulf Giants elected to bat') and venue from bdcrictime match 100320. Q1 facts (38-run win, 220-6 season-high, 182-5, Zayed, first-ever final, Holder 35* (10) skipper, Moeen 53 (19), Allen 51 (33), Omarzai 84* (48)) from nationnews.com. Start time omitted (bdcrictime timezone unclear). Playing XIs not listed - omitted. Q2 route and league table not re-read this run - omitted. aus-nz-t2-day4 YouTube GET still private/processed; approval already requested - not re-notified. Uploaded private by Zapier workflow 15:03 UTC (commit eae4c0b); YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 20 Dec 16:0x UTC run: YouTube GET still private/processed (also aus-nz-t2-day4); approval already requested - not re-notified. Final in progress: Gulf Giants 83/2 (11.3 ov) per crictracker live page - first innings not complete, break not yet due.",
    "video_id": "Fwz6Fv4D0dg"
   }
  }
