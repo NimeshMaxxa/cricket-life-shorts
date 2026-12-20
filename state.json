@@ -714,7 +714,8 @@
  "ilt20-2026-final": {
   "match": "Abu Dhabi Knight Riders vs Gulf Giants, Final, Dubai International Cricket Stadium, 20 Dec 2026",
   "made": [
-   "pre"
+   "pre",
+   "break"
   ],
   "pre": {
    "video": "videos/ilt20-2026-final-pre.mp4",
@@ -722,8 +723,17 @@
    "title": "Gulf Giants Win the Toss and Bat First | ILT20 Final | KR vs GG | ILT20",
    "status": "publish_requested",
    "uploaded_via": "zapier-workflow",
-   "note": "20 Dec 15:0x UTC run. Toss ('Gulf Giants elected to bat') and venue from bdcrictime match 100320. Q1 facts (38-run win, 220-6 season-high, 182-5, Zayed, first-ever final, Holder 35* (10) skipper, Moeen 53 (19), Allen 51 (33), Omarzai 84* (48)) from nationnews.com. Start time omitted (bdcrictime timezone unclear). Playing XIs not listed - omitted. Q2 route and league table not re-read this run - omitted. aus-nz-t2-day4 YouTube GET still private/processed; approval already requested - not re-notified. Uploaded private by Zapier workflow 15:03 UTC (commit eae4c0b); YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 20 Dec 16:0x UTC run: YouTube GET still private/processed (also aus-nz-t2-day4); approval already requested - not re-notified. Final in progress: Gulf Giants 83/2 (11.3 ov) per crictracker live page - first innings not complete, break not yet due.",
+   "note": "20 Dec 15:0x UTC run. Toss ('Gulf Giants elected to bat') and venue from bdcrictime match 100320. Q1 facts (38-run win, 220-6 season-high, 182-5, Zayed, first-ever final, Holder 35* (10) skipper, Moeen 53 (19), Allen 51 (33), Omarzai 84* (48)) from nationnews.com. Start time omitted (bdcrictime timezone unclear). Playing XIs not listed - omitted. Q2 route and league table not re-read this run - omitted. aus-nz-t2-day4 YouTube GET still private/processed; approval already requested - not re-notified. Uploaded private by Zapier workflow 15:03 UTC (commit eae4c0b); YouTube GET confirmed private/processed. Publish approval requested in this run's notification. 20 Dec 16:0x UTC run: YouTube GET still private/processed (also aus-nz-t2-day4); approval already requested - not re-notified. Final in progress: Gulf Giants 83/2 (11.3 ov) per crictracker live page - first innings not complete, break not yet due. 20 Dec 17:0x UTC run: YouTube GET still private/processed (also aus-nz-t2-day4); not re-notified.",
    "video_id": "Fwz6Fv4D0dg"
+  },
+  "break": {
+   "video": "videos/ilt20-2026-final-break.mp4",
+   "spec": "specs/ilt20-2026-final-break.json",
+   "title": "Gulf Giants Post 144/4, Knight Riders Need 145 for the Title | ILT20 Final | ILT20",
+   "status": "publish_requested",
+   "uploaded_via": "zapier-workflow",
+   "video_id": "wvbPGvm7_nY",
+   "note": "20 Dec 17:0x UTC run. Facts from crictracker live page (innings break): header GG 144/4 (20 ov) and 'ADKR need 145 runs in 120 balls' (commentary 'Score After 20 Overs' said 143/4 - inconsistency; went with header+target); Russell 4-0-27-2, Holder 4-0-20-0; Miller 23(21), Wiese 4(6) at end of 20th over. Full scorecard not readable - top-2 batters scene omitted. Uploaded private by Zapier workflow 17:07 UTC (commit bd7263a); GET confirmed private/processed. Publish approval requested in this run's notification."
   }
  }
 }
