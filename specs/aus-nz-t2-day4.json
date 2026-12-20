@@ -1,0 +1,8 @@
+{"id":"aus-nz-t2-day4","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 2ND TEST · ADELAIDE","seed":"aus-nz-t2-day4",
+ "scenes":[
+  {"kicker":"DAY 4 STUMPS","big":["AUS","9/0"],"small":"Chasing 351 to win, Australia need 342 more on the final day with all 10 wickets in hand","theme":"home"},
+  {"kicker":"NZ BATTING","rows":[["Devon Conway","86"],["Glenn Phillips","65"],["Nathan Smith","38"]],"small":"New Zealand declared on 329/8 after 90.5 overs, 23 minutes before stumps","theme":"away"},
+  {"kicker":"AUS BOWLING","rows":[["Michael Neser","3-60"],["Scott Boland","3-54"],["Cameron Green","1-49"]],"small":"Neser had Glenn Phillips caught by Scott Boland for 65","theme":"home"},
+  {"kicker":"INJURY BLOWS","big":["CAREY","&","STARC"],"small":"Alex Carey hurt his left ring finger keeping and Mitchell Starc was sent for scans on his right hamstring. Josh Inglis took the gloves","theme":"home"},
+  {"kicker":"YOUR CALL","big":["CAN AUSTRALIA","CHASE 351?"],"small":"The highest successful Test chase at Adelaide Oval is 315/6, set against England in 1902. Tell us in the comments","theme":"brand"}
+ ]}
