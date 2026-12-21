@@ -1,0 +1,68 @@
+{
+ "id": "aus-nz-t2-result",
+ "home": "Australia",
+ "away": "New Zealand",
+ "tag": "AUS vs NZ · 2ND TEST · ADELAIDE",
+ "seed": "aus-nz-t2-result",
+ "scenes": [
+  {
+   "kicker": "RESULT",
+   "big": [
+    "NZ WIN BY",
+    "77 RUNS"
+   ],
+   "small": "New Zealand 384 & 329/8 dec, Australia 363 & 273. The last wicket fell with 29 balls left on day 5",
+   "theme": "away"
+  },
+  {
+   "kicker": "TOP PERFORMERS",
+   "rows": [
+    [
+     "Nathan Smith (NZ)",
+     "5-45"
+    ],
+    [
+     "Matthew Fisher (NZ)",
+     "4-48"
+    ],
+    [
+     "Devon Conway (NZ)",
+     "61 & 86"
+    ],
+    [
+     "Travis Head (AUS)",
+     "151 & 55"
+    ]
+   ],
+   "small": "Smith struck in Australia's first innings, Fisher in the chase of 351",
+   "theme": "away"
+  },
+  {
+   "kicker": "TURNING POINT",
+   "big": [
+    "THE 63RD",
+    "OVER"
+   ],
+   "small": "Australia were 222/3 after 62 overs. Then Glenn Phillips ran out Cameron Green for 40 and Michael Rae bowled Steve Smith for 61",
+   "theme": "home"
+  },
+  {
+   "kicker": "FINAL WICKET",
+   "big": [
+    "RAVINDRA",
+    "SEALS IT"
+   ],
+   "small": "Mitchell Swepson edged Rachin Ravindra to Tom Latham. It is New Zealand's first Test win over Australia since Hobart 15 years ago",
+   "theme": "away"
+  },
+  {
+   "kicker": "NZ LEAD 1-0",
+   "big": [
+    "NEXT:",
+    "THE MCG"
+   ],
+   "small": "The 3rd Test starts on Boxing Day. Can Australia hit back? Tell us in the comments",
+   "theme": "brand"
+  }
+ ]
+}
