@@ -503,7 +503,8 @@
       "day1",
       "day2",
       "day3",
-      "day4"
+      "day4",
+      "result"
     ],
     "pre": {
       "status": "public",
@@ -553,7 +554,8 @@
       "21 Dec 04:0x UTC run: all AUS v NZ Shorts already public; day 5 in play (AUS 126/2 after 38.3 ov chasing 351, per espn.com.au; ABC blog also shows play ongoing) - result Short not due yet.",
       "21 Dec 05:0x UTC run: all AUS v NZ Shorts already public; day 5 in play (AUS 180/3 after 53 ov chasing 351, per crex search listing) - result Short not due yet.",
       "21 Dec 06:0x UTC run: all AUS v NZ Shorts already public; day 5 in play (AUS 221/3 after 61.1 ov chasing 351, per crex search listing; tea 188/3 per VAVEL; close ~07:30 UTC) - result Short not due yet.",
-      "21 Dec 07:0x UTC run: all AUS v NZ Shorts already public; day 5 in final session (AUS 258/6 after 73.1 ov chasing 351, per crex search listing; about 20 overs left) - result Short not due yet."
+      "21 Dec 07:0x UTC run: all AUS v NZ Shorts already public; day 5 in final session (AUS 258/6 after 73.1 ov chasing 351, per crex search listing; about 20 overs left) - result Short not due yet.",
+      "21 Dec 08:0x UTC run: all earlier AUS v NZ Shorts already public; result Short made and uploaded private (n9IoS2umIXA), publish requested. Next: 3rd Test MCG 26 Dec."
     ],
     "day3": {
       "status": "public",
@@ -570,6 +572,14 @@
       "video_id": "Rn8DMd8jMYE",
       "uploaded_via": "zapier-workflow",
       "note": "20 Dec 2026 08:0x UTC run. Facts: stumps AUS 0/9 (3 ov, Head 2*, Renshaw 6*), need 342 from SEN live stumps entry + VAVEL stumps headline (AUS 9/0); NZ 329/8 dec (90.5 ov), target 351 from SEN + sportnation.nz (AAP); declared 23 min before stumps, Neser 3-60, Boland 3-54, Green 1-49, Adelaide record chase 315-6 v England 1902 from sportnation (AAP), wicket counts consistent with VAVEL 07:21 figures; Conway 86 from crictoday + headtopics + SEN + AAP; Phillips 65 c Boland b Neser from SEN (65 also AAP, VAVEL); N Smith 38 from SEN + AAP; Carey left ring finger / Starc right hamstring scans / Inglis keeping from ABC + AP + SEN + AAP. Latham dismissal bowler conflicted (Neser vs Boland) - left out. ESPNcricinfo refused. Uploaded private by Zapier workflow 08:20 UTC; YouTube GET confirmed private/uploaded. Publish approval requested in this run's notification. 20 Dec 10:0x UTC ILT20 run: YouTube GET still private; approval already requested - not re-notified. ILT20 final (ADKR vs Gulf Giants, Dubai) not yet started - nothing due. 20 Dec 11:0x UTC ILT20 run: YouTube GET still private; approval already requested - not re-notified. ILT20 final (ADKR vs Gulf Giants, Dubai) starts 14:30 UTC per Wisden - nothing due. 20 Dec 12:0x UTC ILT20 run: YouTube GET still private; approval already requested - not re-notified. ILT20 final (ADKR vs Gulf Giants, Dubai) starts 14:30 UTC, toss not yet - nothing due. 20 Dec 13:0x UTC ILT20 run: YouTube GET still private; approval already requested - not re-notified. ILT20 final (ADKR vs Gulf Giants, Dubai) starts 14:30 UTC, toss not yet - nothing due. 20 Dec 14:0x UTC ILT20 run: YouTube GET still private/processed; approval already requested - not re-notified. ILT20 final (ADKR vs Gulf Giants, Dubai) starts 14:30 UTC, toss not yet reported (bdcrictime 'Toss: Not Available') - nothing due. 20 Dec 15:0x UTC ILT20 run: YouTube GET still private/processed; approval already requested - not re-notified. User replied 'publish' in session 20 Dec 2026; made public via Zapier make_api_mutating_request; GET confirmed public. 20 Dec ~17:2x UTC: user replied 'publish' in session; made public via Zapier PUT, GET confirmed public."
+    },
+    "result": {
+      "status": "publish_requested",
+      "video": "videos/aus-nz-t2-result.mp4",
+      "title": "New Zealand Beat Australia by 77 Runs in Adelaide Thriller | 2nd Test | AUS vs NZ",
+      "video_id": "n9IoS2umIXA",
+      "uploaded_via": "zapier-workflow",
+      "note": "21 Dec 2026 08:0x-08:25 UTC run. Facts: NZ won by 77 runs, AUS 273 (88.1 ov) from VAVEL result page + CREX search titles; final wicket Swepson c Latham b Ravindra, 29 balls left, first win over AUS since Hobart 15 years ago, series 1-0, 63rd-over turning point from nzsportswire; Fisher 4-48 from VAVEL (18 ov) + thesportstak; first-innings/day-4 figures from espn.com.au scorecard; 222/3 after 62 ov from newsbeep. Player of the Match not found - left out. WTC top two single source - left out. Uploaded private by Zapier workflow 08:21 UTC. Publish approval requested in this run's notification."
     }
   },
   "ilt20-2026-elim": {
