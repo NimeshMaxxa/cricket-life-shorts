@@ -763,7 +763,8 @@
   "match": "India vs Sri Lanka, 1st T20I, Rajkot, 22 Dec 2026",
   "made": [
    "pre",
-   "break"
+   "break",
+   "result"
   ],
   "fb_posts": [
    {
@@ -775,6 +776,11 @@
     "utc": "2026-12-22T15:3xZ",
     "post_id": "302830786742786_1206604355360859",
     "summary": "BREAK REEL: SL 168/8 (20); Axar 4/26 (4 ov, opened bowling); Kamindu Mendis 58(26); Lahiru Udara 45(34); Chakravarthy 1/20; India need 169. Question: can India chase 169. Sources: CREX (innings break, 168-8, Axar 4/26), orissapost + deccanherald reports, india.com headline (need 169)."
+   },
+   {
+    "utc": "2026-12-22T17:3xZ",
+    "post_id": "302830786742786_1206704582017503",
+    "summary": "RESULT REEL: India 169/5 (16.3 ov) beat SL by 5 wkts, 21 balls to spare; Abhishek Sharma 48, Ishan Kishan 41; Ratnayake 2/36; India 1-0 up. PoM not named on pages read - omitted. Question: can SL level the series. Sources: deccanherald, varthabharati reports."
    }
   ],
   "pre": {
@@ -804,6 +810,18 @@
    "status": "public",
    "video_id": "9bY6nRF-U0I",
    "uploaded_via": "zapier-workflow"
+  },
+  "result": {
+   "video": "videos/slind-t20i1-result.mp4",
+   "spec": "specs/slind-t20i1-result.json",
+   "title": "India Win by 5 Wickets, Abhishek 48 | 1st T20I | IND vs SL",
+   "facebook_reel": {
+    "status": "published",
+    "video_id": "1031193342819189",
+    "post_id": "302830786742786_1206704582017503",
+    "via": "windsor create_reel"
+   },
+   "status": "upload_requested"
   }
  }
 }
