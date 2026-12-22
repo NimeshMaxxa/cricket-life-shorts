@@ -801,7 +801,9 @@
     "post_id": "302830786742786_1206604355360859",
     "via": "windsor create_reel"
    },
-   "status": "upload_queued"
+   "status": "public",
+   "video_id": "9bY6nRF-U0I",
+   "uploaded_via": "zapier-workflow"
   }
  }
 }
