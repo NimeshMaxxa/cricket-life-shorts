@@ -762,13 +762,19 @@
  "slind-t20i1": {
   "match": "India vs Sri Lanka, 1st T20I, Rajkot, 22 Dec 2026",
   "made": [
-   "pre"
+   "pre",
+   "break"
   ],
   "fb_posts": [
    {
     "utc": "2026-12-22T13:3xZ",
     "post_id": "302830786742786_1206495102038451",
     "summary": "PRE REEL: IND (Iyer) won toss, bowl first at Niranjan Shah Stadium Rajkot; SL captain Kusal Mendis; Iyer: assume wicket fantastic, anything over 200 great, two spinners. XIs not confirmed on pages read - omitted. Question: what will SL post / is 200 enough. Sources: india.com liveblog (toss 6:31 PM IST + quotes), thedailyjagran liveblog (toss 6:32 PM IST)."
+   },
+   {
+    "utc": "2026-12-22T15:3xZ",
+    "post_id": "302830786742786_1206604355360859",
+    "summary": "BREAK REEL: SL 168/8 (20); Axar 4/26 (4 ov, opened bowling); Kamindu Mendis 58(26); Lahiru Udara 45(34); Chakravarthy 1/20; India need 169. Question: can India chase 169. Sources: CREX (innings break, 168-8, Axar 4/26), orissapost + deccanherald reports, india.com headline (need 169)."
    }
   ],
   "pre": {
@@ -784,6 +790,18 @@
    "video_id": "TeIae7Noxew",
    "status": "public",
    "uploaded_via": "zapier-workflow"
+  },
+  "break": {
+   "video": "videos/slind-t20i1-break.mp4",
+   "spec": "specs/slind-t20i1-break.json",
+   "title": "Axar's 4 for 26, India Need 169 | 1st T20I | IND vs SL",
+   "facebook_reel": {
+    "status": "published",
+    "video_id": "29926671453636286",
+    "post_id": "302830786742786_1206604355360859",
+    "via": "windsor create_reel"
+   },
+   "status": "upload_queued"
   }
  }
 }
