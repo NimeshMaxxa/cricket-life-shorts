@@ -825,5 +825,19 @@
    "video_id": "6VhJkCvPIwA",
    "uploaded_via": "zapier-workflow"
   }
+ },
+ "kohli-files": {
+  "match": "Kohli Files series (Virat Kohli), started 22 Dec 2026 - see RUNBOOK_KOHLI.md",
+  "made": [
+   "ep01"
+  ],
+  "ep01": {
+   "video": "videos/kohli-ep01-50th-ton.mp4",
+   "spec": "specs/kohli-ep01-50th-ton.json",
+   "title": "Virat Kohli's 50th ODI Hundred: The Day He Passed Sachin | Kohli Files",
+   "video_id": "exNYMuLlmSY",
+   "status": "public",
+   "uploaded_via": "zapier-workflow"
+  }
  }
 }
