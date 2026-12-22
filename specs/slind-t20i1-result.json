@@ -1,0 +1,14 @@
+{
+ "id": "slind-t20i1-result",
+ "home": "India",
+ "away": "Sri Lanka",
+ "tag": "IND vs SL · 1ST T20I · RAJKOT",
+ "seed": "slind-t20i1-result",
+ "scenes": [
+  {"kicker": "INDIA WIN", "big": ["BY 5", "WICKETS"], "small": "169/5 in 16.3 overs chasing 169, with 21 balls to spare", "theme": "home"},
+  {"kicker": "ABHISHEK SHARMA", "big": ["48"], "small": "An explosive knock to drive the chase", "theme": "home"},
+  {"kicker": "ISHAN KISHAN", "big": ["41"], "small": "Another big contribution as India cruise home", "theme": "home"},
+  {"kicker": "FOR SRI LANKA", "big": ["RATNAYAKE", "2/36"], "small": "Tharindu Ratnayake takes two wickets", "theme": "away"},
+  {"kicker": "YOUR CALL", "big": ["CAN SL", "HIT BACK?"], "small": "India lead the series 1-0. Can Sri Lanka level it next game? Tell us in the comments", "theme": "brand"}
+ ]
+}
