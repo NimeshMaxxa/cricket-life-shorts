@@ -1,0 +1,9 @@
+{"id":"kohli-ep01-50th-ton","home":"India","away":"New Zealand","tag":"KOHLI FILES","seed":"kohli-ep01-50th-ton","scene_seconds":4.6,
+ "scenes":[
+  {"kicker":"KOHLI FILES · EP 1","big":["THE 50TH","HUNDRED"],"small":"15 Nov 2023 · World Cup semi-final vs New Zealand · Wankhede, Mumbai","theme":"home"},
+  {"kicker":"THE INNINGS","rows":[["Runs","117"],["Balls","113"],["Fours","9"],["Sixes","2"]],"small":"India posted 397/4, the highest total in a World Cup knockout","theme":"home"},
+  {"kicker":"NEW ODI RECORD","rows":[["Virat Kohli","50"],["Sachin Tendulkar","49"]],"small":"Kohli got there in his 279th innings. Tendulkar's 49th came in his 451st. Sachin was in the stands to applaud","theme":"brand"},
+  {"kicker":"WORLD CUP RECORD","big":["711 RUNS"],"small":"His 2023 tally after this knock. First batter to pass 700 at one ODI World Cup, beating Tendulkar's 673 from 2003","theme":"home"},
+  {"kicker":"THE RESULT","rows":[["India","397/4"],["New Zealand","327"]],"small":"India won by 70 runs to reach the final. Mohammed Shami took 7-57","theme":"away"},
+  {"kicker":"YOUR PICK","big":["KOHLI'S BEST","ODI KNOCK?"],"small":"Is this his greatest ODI innings, or is there a better one? Tell us in the comments","theme":"brand"}
+ ]}
