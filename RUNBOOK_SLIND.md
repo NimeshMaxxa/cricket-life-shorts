@@ -7,6 +7,20 @@ Match ids: `slind-odi1..3`, `slind-t20i1..3`. Colors from teams.json: home = Ind
 Setup, rendering, hosting and the Zapier upload queue are the same as RUNBOOK.md (steps 1-5).
 Always `git pull --rebase` before pushing (the ILT20 and Test tasks push to the same repo).
 
+## CHANGE FROM 22 DEC 2026 (user's choice, 22 Dec 2026) - read this first
+Hourly text update posts reached about 10 viewers each, video posts about 200. So from the 22 Dec T20I on:
+- Do NOT publish hourly text update posts any more. Step 2 below, and the hourly-post step in the scheduled task's own
+  prompt, no longer apply. Skip them.
+- Instead, each match gets exactly three Facebook Reels, one per moment, each only once the moment is verified:
+  `pre` (after the toss), `break` (innings break), `result` (as step 5).
+  For `pre` and `break`, do exactly what step 5 says for `result`: render the Short, push the mp4 to `main` with a normal
+  commit (NOT `upload:`), then Windsor `facebook_organic` account `302830786742786` execute_action `create_reel` with
+  `{"video_url":"https://raw.githubusercontent.com/NimeshMaxxa/cricket-life-shorts/main/videos/<match_id>-<moment>.mp4","description":<post>}`.
+  The description follows step 2's content rules (English + Sinhala, one genuine question in both, 3-5 hashtags incl.
+  #INDvSL #CricketLife, original wording, no engagement bait). No separate text post. Log each in `<match_id>.fb_posts`
+  and `<match_id>.<moment>.facebook_reel`. If a moment was missed (the next moment has already happened), skip it.
+- The same mp4s then go to YouTube via the Zapier queue as step 3 and step 4 say.
+
 ## Each hourly run (user's choices, 13 Dec 2026)
 1. Find today's India vs Sri Lanka match and its live state (CREX first, then other reputable sites, as in RUNBOOK.md).
    If no match today, or it hasn't reached the toss, or it finished and the result post + result Short are done: stop quietly.
