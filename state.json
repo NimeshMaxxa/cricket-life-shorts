@@ -839,5 +839,29 @@
    "status": "public",
    "uploaded_via": "zapier-workflow"
   }
+ },
+ "slind-t20i2": {
+  "match": "India vs Sri Lanka, 2nd T20I, Cuttack, 24 Dec 2026",
+  "made": [
+   "pre"
+  ],
+  "fb_posts": [
+   {
+    "utc": "2026-12-24T13:3xZ",
+    "post_id": "302830786742786_1208553411832620",
+    "summary": "PRE REEL: SL (Kusal Mendis) won toss, bowl first at Barabati Stadium Cuttack; Mendis: dew will play a role; Iyer: seam and variable bounce; India XI incl. Abhishek Sharma, Vaibhav Sooryavanshi. Question: what total do India need. Sources: crictoday (toss, quotes, XIs, 18:45 IST), outlookindia liveblog (toss 6:32 PM IST)."
+   }
+  ],
+  "pre": {
+   "video": "videos/slind-t20i2-pre.mp4",
+   "spec": "specs/slind-t20i2-pre.json",
+   "title": "Sri Lanka Bowl First, Dew a Factor | 2nd T20I | IND vs SL",
+   "facebook_reel": {
+    "status": "published",
+    "video_id": "2326213634896416",
+    "post_id": "302830786742786_1208553411832620",
+    "via": "windsor create_reel"
+   }
+  }
  }
 }
