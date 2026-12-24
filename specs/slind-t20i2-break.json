@@ -1,0 +1,8 @@
+{"id":"slind-t20i2-break","home":"India","away":"Sri Lanka","tag":"IND vs SL · 2ND T20I · CUTTACK","seed":"slind-t20i2-break",
+ "scenes":[
+  {"kicker":"INNINGS BREAK","big":["INDIA","191/8"],"small":"India post 191 for 8 in their 20 overs at the Barabati Stadium","theme":"home"},
+  {"kicker":"TOP SCORE","big":["KISHAN","82 (54)"],"small":"Ishan Kishan carries India's innings with 82 off 54 balls","theme":"home"},
+  {"kicker":"MALINGA'S SPELL","big":["1 FOR 32","IN 4 OVERS"],"small":"Eshan Malinga finishes with 1 for 32 from his four overs","theme":"away"},
+  {"kicker":"THE CHASE","big":["TARGET","192"],"small":"Sri Lanka need 192 from 20 overs to win in Cuttack","theme":"away"},
+  {"kicker":"YOUR CALL","big":["CAN SL","CHASE IT?"],"small":"Can Sri Lanka chase down 192 in Cuttack? Tell us in the comments","theme":"brand"}
+ ]}
