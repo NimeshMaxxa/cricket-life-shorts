@@ -1,0 +1,8 @@
+{"id":"aus-nz-t3-pre","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 3RD TEST · MCG","seed":"aus-nz-t3-pre",
+ "scenes":[
+  {"kicker":"TOSS · DAY 1","big":["NEW ZEALAND","WIN THE TOSS"],"small":"Tom Latham sends Australia in to bat on Boxing Day. New Zealand lead the series 1-0","theme":"away"},
+  {"kicker":"AUSTRALIA XI","rows":[["Head · Weatherald","Clayton"],["Smith · Green","Inglis"],["Carey (wk) · Cummins (c)","Murphy"],["Boland","Hazlewood"]],"small":"Four changes from the Adelaide defeat","theme":"home"},
+  {"kicker":"CAPTAIN RETURNS","big":["CUMMINS","IS BACK"],"small":"Pat Cummins returns to lead Australia. Josh Hazlewood, Jake Weatherald and Todd Murphy also come in","theme":"home"},
+  {"kicker":"LATHAM'S CALL","big":["BOWL FIRST","AT THE MCG"],"small":"\"With a few overheads today, hopefully we can make a few inroads in that first session\" - Tom Latham","theme":"away"},
+  {"kicker":"YOUR CALL","big":["CAN AUSTRALIA","LEVEL IT?"],"small":"Or will New Zealand go 2-0 up? Drop your prediction in the comments","theme":"brand"}
+ ]}
