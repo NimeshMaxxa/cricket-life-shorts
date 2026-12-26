@@ -1,0 +1,8 @@
+{"id":"aus-nz-t3-day1","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 3RD TEST · MCG","seed":"aus-nz-t3-day1",
+ "scenes":[
+  {"kicker":"DAY 1 STUMPS","big":["AUS","81/3"],"small":"Sent in by New Zealand, Australia reached 81/3 from just 29 overs before rain ended Boxing Day early","theme":"home"},
+  {"kicker":"HEAD'S COUNTER","big":["48","OFF 68"],"small":"Travis Head made 48 off 68 balls before edging Kyle Jamieson to Tom Latham in the slips","theme":"home"},
+  {"kicker":"JAMIESON 2-37","big":["100 TEST","WICKETS"],"small":"Kyle Jamieson reached 100 Test wickets, equalling Sir Richard Hadlee as the fastest New Zealander to the mark","theme":"away"},
+  {"kicker":"AUSTRALIA BATTING","rows":[["Steve Smith","14*"],["Cameron Green","4*"],["Travis Head","48"],["Jack Clayton","1"]],"small":"Matt Henry removed Jack Clayton for 1. Smith and Green resume on day two","theme":"home"},
+  {"kicker":"YOUR CALL","big":["WHO WINS","DAY 2?"],"small":"New Zealand lead the series 1-0. Can they run through Australia, or will Smith dig in? Tell us in the comments","theme":"brand"}
+ ]}
