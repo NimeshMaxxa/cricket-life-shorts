@@ -936,13 +936,13 @@
    "27 Dec 10:0x UTC run: day2 (OFWKSgi3tZQ) YouTube GET via Zapier: still private/processed - publish already requested, not re-notified. t3 pre/day1 still upload_failed, awaiting user decision. Day 3 starts 28 Dec; nothing due. No notification."
   ],
   "day2": {
-   "status": "publish_requested",
+   "status": "public",
    "video": "videos/aus-nz-t3-day2.mp4",
    "spec": "specs/aus-nz-t3-day2.json",
    "title": "Ravindra 4-14 as Australia Fold for 228, NZ 109/3 | Day 2 | 3rd Test | AUS vs NZ",
    "video_id": "OFWKSgi3tZQ",
    "uploaded_via": "zapier-workflow",
-   "note": "27 Dec 2026 08:00 UTC run. Facts: AUS 228 all out, NZ 109/3 at stumps (trail by 119), Ravindra 4-14, Jamieson 3-66, Cummins 58 at No. 8 from AP report (Medicine Hat News) + NewsBytes + ABC analysis (Cummins half-century); Phillips catch off Henry to dismiss Smith from ABC live blog + AP; Conway 47 c behind b Boland and Rae nightwatchman from AP (ABC analysis: Rae saw off Boland at stumps). Left out: Henry's figures (single source), who took Latham/Nicholls, Cummins-Inglis partnership (42 vs 48). Rendered with local overlay progress-bar patch (ffmpeg 6.1); render.py unchanged; music seed aus-nz-t3-day2-a (seed aus-nz-t3-day2 hit a music.py array-length bug). Pushed 'upload: aus-nz-t3-day2' (51fb7ed) 08:03 UTC; Zapier uploaded private 08:04:55 UTC; YouTube GET confirms private/processed. Publish requested in notification 27 Dec 08:1x UTC. 27 Dec 09:00 UTC run: YouTube GET still private/processed; already publish_requested, not re-notified. Nothing else due (day 3 stumps next)."
+   "note": "27 Dec 2026 08:00 UTC run. Facts: AUS 228 all out, NZ 109/3 at stumps (trail by 119), Ravindra 4-14, Jamieson 3-66, Cummins 58 at No. 8 from AP report (Medicine Hat News) + NewsBytes + ABC analysis (Cummins half-century); Phillips catch off Henry to dismiss Smith from ABC live blog + AP; Conway 47 c behind b Boland and Rae nightwatchman from AP (ABC analysis: Rae saw off Boland at stumps). Left out: Henry's figures (single source), who took Latham/Nicholls, Cummins-Inglis partnership (42 vs 48). Rendered with local overlay progress-bar patch (ffmpeg 6.1); render.py unchanged; music seed aus-nz-t3-day2-a (seed aus-nz-t3-day2 hit a music.py array-length bug). Pushed 'upload: aus-nz-t3-day2' (51fb7ed) 08:03 UTC; Zapier uploaded private 08:04:55 UTC; YouTube GET confirms private/processed. Publish requested in notification 27 Dec 08:1x UTC. 27 Dec 09:00 UTC run: YouTube GET still private/processed; already publish_requested, not re-notified. Nothing else due (day 3 stumps next). User replied 'publish' in session 27 Dec; made public via Zapier make_api_mutating_request; GET confirmed public."
   }
  },
  "slind-t20i3": {
