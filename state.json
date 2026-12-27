@@ -929,7 +929,8 @@
   "runs_log": [
    "27 Dec 04:0x UTC run: no uploads/done AUS v NZ Shorts awaiting status (t1/t2 all public; t3 pre/day1 never uploaded - still upload_failed, awaiting user decision, not retried). Day 2 in play (AUS 195/7 at lunch per Yahoo/AP search listing) - day2 stumps Short not due until after stumps (~07:00 UTC).",
    "27 Dec 05:0x UTC run: nothing awaiting status check (t1/t2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 2 still in play - day2 stumps Short not due until after stumps (~07:00 UTC). No notification.",
-   "27 Dec 06:0x UTC run: nothing awaiting status check (t1/t2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 2 still in play at 06:00 UTC (scheduled stumps ~07:30 UTC) - day2 stumps Short not yet due. No notification."
+   "27 Dec 06:0x UTC run: nothing awaiting status check (t1/t2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 2 still in play at 06:00 UTC (scheduled stumps ~07:30 UTC) - day2 stumps Short not yet due. No notification.",
+   "27 Dec 07:0x UTC run: nothing awaiting status check (t1/t2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 2: Australia 228 all out (Ravindra 4-14 per crickettimes), NZ 28/0 at tea; stumps not yet confirmed by a reputable source (only aggregator sites claim rain ended play early) - day2 Short deferred to next run. No notification."
   ]
  }
 }
