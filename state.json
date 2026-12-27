@@ -377,7 +377,7 @@
   "auction": {
    "status": "upload_failed",
    "video": "videos/ipl-2027-pathirana-auction.mp4",
-   "title": "Matheesha Pathirana Sold to Mumbai Indians for ₹28 Crore | IPL 2027 Auction",
+   "title": "Matheesha Pathirana Sold to Mumbai Indians for \u20b928 Crore | IPL 2027 Auction",
    "uploaded_via": "zapier-workflow",
    "note": "Pushed 82455e3 07:08 UTC. Live run 01a27daf failed (YouTube 429). Zapier 'Proposed fix' draft run 01a27db5-d5b8-7508-aa67-fc462429df53 retried 12 times and was cancelled 08:17 UTC (upload_video throttled every time). Not on YouTube. Not retried automatically; needs user decision. Publish only after user approval in session. Facts: MI, Rs 28 cr from CREX headline + india.com; bidding from CREX; career and past prices from iplt20players/thecricpanda; Pant Rs 27 cr from Business Today."
   }
@@ -911,7 +911,8 @@
   "match": "Australia vs New Zealand, 3rd Test, MCG, 26-30 Dec 2026",
   "made": [
    "pre",
-   "day1"
+   "day1",
+   "day2"
   ],
   "pre": {
    "status": "upload_failed",
@@ -930,7 +931,17 @@
    "27 Dec 04:0x UTC run: no uploads/done AUS v NZ Shorts awaiting status (t1/t2 all public; t3 pre/day1 never uploaded - still upload_failed, awaiting user decision, not retried). Day 2 in play (AUS 195/7 at lunch per Yahoo/AP search listing) - day2 stumps Short not due until after stumps (~07:00 UTC).",
    "27 Dec 05:0x UTC run: nothing awaiting status check (t1/t2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 2 still in play - day2 stumps Short not due until after stumps (~07:00 UTC). No notification.",
    "27 Dec 06:0x UTC run: nothing awaiting status check (t1/t2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 2 still in play at 06:00 UTC (scheduled stumps ~07:30 UTC) - day2 stumps Short not yet due. No notification.",
-   "27 Dec 07:0x UTC run: nothing awaiting status check (t1/t2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 2: Australia 228 all out (Ravindra 4-14 per crickettimes), NZ 28/0 at tea; stumps not yet confirmed by a reputable source (only aggregator sites claim rain ended play early) - day2 Short deferred to next run. No notification."
-  ]
+   "27 Dec 07:0x UTC run: nothing awaiting status check (t1/t2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 2: Australia 228 all out (Ravindra 4-14 per crickettimes), NZ 28/0 at tea; stumps not yet confirmed by a reputable source (only aggregator sites claim rain ended play early) - day2 Short deferred to next run. No notification.",
+   "27 Dec 08:0x UTC run: day2 Short made and uploaded private (OFWKSgi3tZQ), publish requested. t1/t2 all public; t3 pre/day1 still upload_failed, awaiting user decision, not retried."
+  ],
+  "day2": {
+   "status": "publish_requested",
+   "video": "videos/aus-nz-t3-day2.mp4",
+   "spec": "specs/aus-nz-t3-day2.json",
+   "title": "Ravindra 4-14 as Australia Fold for 228, NZ 109/3 | Day 2 | 3rd Test | AUS vs NZ",
+   "video_id": "OFWKSgi3tZQ",
+   "uploaded_via": "zapier-workflow",
+   "note": "27 Dec 2026 08:00 UTC run. Facts: AUS 228 all out, NZ 109/3 at stumps (trail by 119), Ravindra 4-14, Jamieson 3-66, Cummins 58 at No. 8 from AP report (Medicine Hat News) + NewsBytes + ABC analysis (Cummins half-century); Phillips catch off Henry to dismiss Smith from ABC live blog + AP; Conway 47 c behind b Boland and Rae nightwatchman from AP (ABC analysis: Rae saw off Boland at stumps). Left out: Henry's figures (single source), who took Latham/Nicholls, Cummins-Inglis partnership (42 vs 48). Rendered with local overlay progress-bar patch (ffmpeg 6.1); render.py unchanged; music seed aus-nz-t3-day2-a (seed aus-nz-t3-day2 hit a music.py array-length bug). Pushed 'upload: aus-nz-t3-day2' (51fb7ed) 08:03 UTC; Zapier uploaded private 08:04:55 UTC; YouTube GET confirms private/processed. Publish requested in notification 27 Dec 08:1x UTC."
+  }
  }
 }
