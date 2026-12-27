@@ -24,7 +24,7 @@ def shaker(n,rng):
     t=np.arange(n)/SR; return sg.lfilter(*sg.butter(2,6000/(SR/2),'high'),rng.standard_normal(n))*np.exp(-t*40)
 CH={"maj7":[0,4,7,11],"m7":[0,3,7,10],"add9":[0,4,7,14],"m9":[0,3,7,14]}
 def make(bpm,root,prog,lead,drums,seed,out):
-    rng=np.random.default_rng(seed); b=int(60/bpm*SR); bar=4*b; mix=np.zeros(N+4*SR)
+    rng=np.random.default_rng(seed); b=int(60/bpm*SR); bar=4*b; mix=np.zeros(N+8*bar+4*SR)
     for j in range(N//bar+1):
         deg,q=prog[j%len(prog)]; s=j*bar; notes=[root+deg+i for i in CH[q]]
         for m in notes: mix[s:s+bar+SR]+=0.05*pad(nf(m),bar+SR)

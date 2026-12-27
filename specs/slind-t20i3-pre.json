@@ -1,0 +1,54 @@
+{
+ "id": "slind-t20i3-pre",
+ "home": "India",
+ "away": "Sri Lanka",
+ "tag": "IND vs SL · 3RD T20I · PUNE",
+ "seed": "slind-t20i3-pre",
+ "scenes": [
+  {
+   "kicker": "TOSS · 3RD T20I",
+   "big": [
+    "INDIA",
+    "BAT FIRST"
+   ],
+   "small": "Shreyas Iyer wins the toss at the MCA Stadium, Pune",
+   "theme": "home"
+  },
+  {
+   "kicker": "SERIES SO FAR",
+   "big": [
+    "INDIA",
+    "LEAD 2-0"
+   ],
+   "small": "Won the 1st T20I by 5 wickets and the 2nd by 30 runs",
+   "theme": "home"
+  },
+  {
+   "kicker": "TWO CHANGES",
+   "big": [
+    "BRAR &",
+    "SIRAJ IN"
+   ],
+   "small": "Gurnoor Brar and Mohammed Siraj come into India's XI",
+   "theme": "home"
+  },
+  {
+   "kicker": "SRI LANKA XI",
+   "big": [
+    "NISSANKA",
+    "PLAYS"
+   ],
+   "small": "Pathum Nissanka, Sineth Jayawardena and captain Kusal Mendis in Sri Lanka's XI",
+   "theme": "away"
+  },
+  {
+   "kicker": "YOUR CALL",
+   "big": [
+    "SWEEP OR",
+    "SPOIL?"
+   ],
+   "small": "India go for 3-0 in Pune. Can Sri Lanka spoil the party? Tell us in the comments",
+   "theme": "brand"
+  }
+ ]
+}

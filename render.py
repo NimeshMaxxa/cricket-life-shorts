@@ -50,8 +50,8 @@ def main(specf,outf):
     spec=json.load(open(specf)); d=tempfile.mkdtemp(); bgs=asyncio.run(frames(spec,d))
     D=spec.get("scene_seconds",4.6); n=len(spec["scenes"]); tot=n*D; lst=[]
     for i,c in enumerate(bgs):
-        vf=f"format=yuv420p,loop=-1:1,trim=duration={D},setpts=N/30/TB,zoompan=z='1+0.00025*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,fade=in:st=0:d=0.3:color={c.replace('#','0x')},drawbox=x=0:y=1904:w='iw*({i*D}+t)/{tot}':h=16:color=0xFFFFFF@0.85:t=fill"
-        subprocess.run(["ffmpeg","-y","-loglevel","error","-framerate","30","-i",f"{d}/{i}.png","-vf",vf,"-c:v","libx264","-crf","22","-preset","veryfast","-pix_fmt","yuv420p","-r","30",f"{d}/v{i}.mp4"],check=True); lst.append(f"file {d}/v{i}.mp4")
+        vf=f"format=yuv420p,loop=-1:1,trim=duration={D},setpts=N/30/TB,zoompan=z='1+0.00025*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,fade=in:st=0:d=0.3:color={c.replace('#','0x')}[b];color=c=white@0.85:s=1080x16:r=30,format=yuva420p[bar];[b][bar]overlay=x='-w+W*({i*D}+t)/{tot}':y=1904:shortest=1,format=yuv420p"
+        subprocess.run(["ffmpeg","-y","-loglevel","error","-framerate","30","-i",f"{d}/{i}.png","-filter_complex",vf,"-c:v","libx264","-crf","22","-preset","veryfast","-pix_fmt","yuv420p","-r","30",f"{d}/v{i}.mp4"],check=True); lst.append(f"file {d}/v{i}.mp4")
     open(f"{d}/l.txt","w").write("\n".join(lst))
     subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",f"{d}/l.txt","-c","copy",f"{d}/v.mp4"],check=True)
     sys.path.insert(0,H); import music; music.DUR=tot; music.N=int(tot*music.SR)
