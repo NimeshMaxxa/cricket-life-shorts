@@ -949,7 +949,8 @@
   "match": "India vs Sri Lanka, 3rd T20I, Pune, 27 Dec 2026",
   "made": [
    "pre",
-   "break"
+   "break",
+   "result"
   ],
   "fb_posts": [
    {
@@ -961,6 +962,11 @@
     "utc": "2026-12-27T15:3xZ",
     "post_id": "302830786742786_1211818314839463",
     "summary": "BREAK REEL: India 259/6 (20); Sooryavanshi 66(25, 7 sixes), Tilak 54(31), Iyer 51(26); Malinga 2/55, Ratnayake 2/51; SL need 260 (RR 13). Question: can SL chase / 3-0 sealed. Sources: adaderana 253971 (total, figures), freepressjournal (sixes), crex match-details (innings break, need 260)."
+   },
+   {
+    "utc": "2026-12-27T17:2xZ",
+    "post_id": "302830786742786_1211913398163288",
+    "summary": "RESULT REEL: India 259/6 beat SL 242 all out (19.4) by 17 runs, 3-0 sweep; Sooryavanshi 66(25), Tilak 54(31), Iyer 51(26); Shanaka 76(29), Wickramasinghe 48(18), Jayawardena 41(24); Axar 2/52, Dube 2/56. Question: India's best player of series (EN) / SL's best player (SI). Sources: adaderana 253977, freepressjournal result, crex scorecard. No PotM named."
    }
   ],
   "pre": {
@@ -990,6 +996,17 @@
    "video_id": "-syWWU5pmvg",
    "status": "public",
    "uploaded_via": "zapier-workflow"
+  },
+  "result": {
+   "video": "videos/slind-t20i3-result.mp4",
+   "spec": "specs/slind-t20i3-result.json",
+   "title": "India Beat Sri Lanka by 17 Runs, Sweep Series 3-0 | 3rd T20I | IND vs SL",
+   "facebook_reel": {
+    "status": "published",
+    "video_id": "2208224576449187",
+    "post_id": "302830786742786_1211913398163288",
+    "via": "windsor create_reel"
+   }
   }
  }
 }
