@@ -948,13 +948,19 @@
  "slind-t20i3": {
   "match": "India vs Sri Lanka, 3rd T20I, Pune, 27 Dec 2026",
   "made": [
-   "pre"
+   "pre",
+   "break"
   ],
   "fb_posts": [
    {
     "utc": "2026-12-27T13:4xZ",
     "post_id": "302830786742786_1211702804851014",
     "summary": "PRE REEL: Iyer won toss, India bat first at MCA Stadium Pune; India lead 2-0 (won by 5 wkts, 30 runs); Brar and Siraj in; SL XI incl. Nissanka, Jayawardena, Kusal Mendis (c). Question: can SL stop 3-0. Sources: freepressjournal (toss, XIs, 6:39 PM IST), cricketaddictor (earlier T20I results)."
+   },
+   {
+    "utc": "2026-12-27T15:3xZ",
+    "post_id": "302830786742786_1211818314839463",
+    "summary": "BREAK REEL: India 259/6 (20); Sooryavanshi 66(25, 7 sixes), Tilak 54(31), Iyer 51(26); Malinga 2/55, Ratnayake 2/51; SL need 260 (RR 13). Question: can SL chase / 3-0 sealed. Sources: adaderana 253971 (total, figures), freepressjournal (sixes), crex match-details (innings break, need 260)."
    }
   ],
   "pre": {
@@ -970,6 +976,17 @@
    "video_id": "PlY6b18NNB8",
    "status": "public",
    "uploaded_via": "zapier-workflow"
+  },
+  "break": {
+   "video": "videos/slind-t20i3-break.mp4",
+   "spec": "specs/slind-t20i3-break.json",
+   "title": "India Smash 259/6, Sooryavanshi 66 off 25 | 3rd T20I | IND vs SL",
+   "facebook_reel": {
+    "status": "published",
+    "video_id": "2594529784376960",
+    "post_id": "302830786742786_1211818314839463",
+    "via": "windsor create_reel"
+   }
   }
  }
 }
