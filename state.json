@@ -934,7 +934,8 @@
    "27 Dec 07:0x UTC run: nothing awaiting status check (t1/t2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 2: Australia 228 all out (Ravindra 4-14 per crickettimes), NZ 28/0 at tea; stumps not yet confirmed by a reputable source (only aggregator sites claim rain ended play early) - day2 Short deferred to next run. No notification.",
    "27 Dec 08:0x UTC run: day2 Short made and uploaded private (OFWKSgi3tZQ), publish requested. t1/t2 all public; t3 pre/day1 still upload_failed, awaiting user decision, not retried.",
    "27 Dec 10:0x UTC run: day2 (OFWKSgi3tZQ) YouTube GET via Zapier: still private/processed - publish already requested, not re-notified. t3 pre/day1 still upload_failed, awaiting user decision. Day 3 starts 28 Dec; nothing due. No notification.",
-   "27 Dec 23:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 3 starts 23:30 UTC; day3 stumps Short due after ~07:00 UTC 28 Dec. No notification."
+   "27 Dec 23:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 3 starts 23:30 UTC; day3 stumps Short due after ~07:00 UTC 28 Dec. No notification.",
+   "28 Dec 00:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 3 in play (started 23:30 UTC); day3 stumps Short due after ~07:00 UTC. No notification."
   ],
   "day2": {
    "status": "public",
