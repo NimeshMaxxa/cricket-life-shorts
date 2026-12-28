@@ -946,7 +946,8 @@
    "28 Dec 07:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 3: NZ 259/5 at tea, lead 31 (AFP via SuperSport); VAVEL headline later showed NZ 327/7; no stumps report from a reputable source yet - day3 Short deferred to next run. No notification.",
    "28 Dec 08:0x UTC run: day3 Short made; Zapier upload failed (throttled), not retried. User notified. pre/day1 still upload_failed, awaiting user decision.",
    "28 Dec 09:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1/day3 upload_failed, awaiting user decision, not retried). Day 3 Short already handled; day 4 starts 23:30 UTC, day4 stumps Short due after ~07:00 UTC 29 Dec. No notification.",
-   "28 Dec 10:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1/day3 upload_failed, no done files, awaiting user decision, not retried). Day 4 starts 23:30 UTC; day4 stumps Short due after ~07:00 UTC 29 Dec. No notification."
+   "28 Dec 10:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1/day3 upload_failed, no done files, awaiting user decision, not retried). Day 4 starts 23:30 UTC; day4 stumps Short due after ~07:00 UTC 29 Dec. No notification.",
+   "28 Dec 23:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1/day3 upload_failed, no done files, awaiting user decision, not retried). Day 4 starts 23:30 UTC; day4 stumps Short due after ~07:00 UTC 29 Dec. No notification."
   ],
   "day2": {
    "status": "public",
