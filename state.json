@@ -912,7 +912,8 @@
   "made": [
    "pre",
    "day1",
-   "day2"
+   "day2",
+   "day3"
   ],
   "pre": {
    "status": "upload_failed",
@@ -942,7 +943,8 @@
    "28 Dec 04:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 3 in play; day3 stumps Short due after ~07:00 UTC. No notification.",
    "28 Dec 05:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 3 in play; day3 stumps Short due after ~07:00 UTC. No notification.",
    "28 Dec 06:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 3 in play; day3 stumps Short due after ~07:00 UTC. No notification.",
-   "28 Dec 07:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 3: NZ 259/5 at tea, lead 31 (AFP via SuperSport); VAVEL headline later showed NZ 327/7; no stumps report from a reputable source yet - day3 Short deferred to next run. No notification."
+   "28 Dec 07:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 still upload_failed, awaiting user decision, not retried). Day 3: NZ 259/5 at tea, lead 31 (AFP via SuperSport); VAVEL headline later showed NZ 327/7; no stumps report from a reputable source yet - day3 Short deferred to next run. No notification.",
+   "28 Dec 08:0x UTC run: day3 Short made; Zapier upload failed (throttled), not retried. User notified. pre/day1 still upload_failed, awaiting user decision."
   ],
   "day2": {
    "status": "public",
@@ -952,6 +954,13 @@
    "video_id": "OFWKSgi3tZQ",
    "uploaded_via": "zapier-workflow",
    "note": "27 Dec 2026 08:00 UTC run. Facts: AUS 228 all out, NZ 109/3 at stumps (trail by 119), Ravindra 4-14, Jamieson 3-66, Cummins 58 at No. 8 from AP report (Medicine Hat News) + NewsBytes + ABC analysis (Cummins half-century); Phillips catch off Henry to dismiss Smith from ABC live blog + AP; Conway 47 c behind b Boland and Rae nightwatchman from AP (ABC analysis: Rae saw off Boland at stumps). Left out: Henry's figures (single source), who took Latham/Nicholls, Cummins-Inglis partnership (42 vs 48). Rendered with local overlay progress-bar patch (ffmpeg 6.1); render.py unchanged; music seed aus-nz-t3-day2-a (seed aus-nz-t3-day2 hit a music.py array-length bug). Pushed 'upload: aus-nz-t3-day2' (51fb7ed) 08:03 UTC; Zapier uploaded private 08:04:55 UTC; YouTube GET confirms private/processed. Publish requested in notification 27 Dec 08:1x UTC. 27 Dec 09:00 UTC run: YouTube GET still private/processed; already publish_requested, not re-notified. Nothing else due (day 3 stumps next). User replied 'publish' in session 27 Dec; made public via Zapier make_api_mutating_request; GET confirmed public."
+  },
+  "day3": {
+   "status": "upload_failed",
+   "video": "videos/aus-nz-t3-day3.mp4",
+   "spec": "specs/aus-nz-t3-day3.json",
+   "title": "Blundell 111* as New Zealand Lead by 118 | Day 3 | 3rd Test | AUS vs NZ",
+   "note": "28 Dec 2026 08:00 UTC run. Facts: stumps NZ 346/7, lead 118, Blundell 111* (195), dropped on 75 and 87, Mitchell 64 out to Hazlewood, Blundell-Mitchell stand 126, Nathan Smith 32*, Rae run out, Ravindra c Carey b Murphy, Phillips c Green b Cummins from cricket.com.au match report + devdiscourse (Reuters) + NewsBytes + Telangana Today; eighth Test ton from Reuters + NewsBytes + Telangana Today. Left out: day-3 bowling figures (not published in sources read), which wicket the 126 stand was (sources conflict), Phillips' score (single source). Pushed 'upload: aus-nz-t3-day3' (1119616) 08:02 UTC. Zapier live run 01a2bbad-f490-73bd-87e8-f3dab14ccfc0 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry', 08:07 UTC. Not on YouTube. Not retried; needs user decision."
   }
  },
  "slind-t20i3": {
