@@ -1,0 +1,8 @@
+{"id":"aus-nz-t3-day3","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 3RD TEST · MCG","seed":"aus-nz-t3-day3",
+ "scenes":[
+  {"kicker":"DAY 3 STUMPS","big":["NZ 346/7","LEAD BY 118"],"small":"New Zealand reached 346/7 at stumps on day three at the MCG, 118 ahead of Australia's 228","theme":"away"},
+  {"kicker":"BLUNDELL TON","big":["111*","195 BALLS"],"small":"Tom Blundell is unbeaten on 111, his eighth Test century, with Nathan Smith 32 not out alongside him","theme":"away"},
+  {"kicker":"KEY STAND","big":["126","WITH MITCHELL"],"small":"Blundell and Daryl Mitchell added 126 before Josh Hazlewood removed Mitchell for 64","theme":"away"},
+  {"kicker":"COSTLY DROPS","big":["DROPPED","ON 75 & 87"],"small":"Australia dropped Blundell twice. Todd Murphy had Rachin Ravindra caught behind and Pat Cummins removed Glenn Phillips","theme":"home"},
+  {"kicker":"YOUR CALL","big":["CAN AUSTRALIA","SAVE IT?"],"small":"New Zealand lead the series 1-0. Will they push for a series-clinching win? Tell us in the comments","theme":"brand"}
+ ]}
