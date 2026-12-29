@@ -1,0 +1,8 @@
+{"id":"aus-nz-t3-day4","home":"Australia","away":"New Zealand","tag":"AUS vs NZ · 3RD TEST · MCG","seed":"aus-nz-t3-day4",
+ "scenes":[
+  {"kicker":"DAY 4 STUMPS","big":["AUS 233/4","LEAD BY 87"],"small":"Australia reached 233/4 in their second innings at stumps on day four, 87 ahead of New Zealand","theme":"home"},
+  {"kicker":"SMITH FIGHTS","big":["64*","SMITH"],"small":"Steve Smith is unbeaten on 64 with Josh Inglis 30 not out, setting up a tense final day at the MCG","theme":"home"},
+  {"kicker":"BLUNDELL 112","big":["NZ 374","LEAD 146"],"small":"Tom Blundell made 112 off 200 balls before Cameron Green had him caught by Alex Carey. Green finished with 2-41","theme":"away"},
+  {"kicker":"KIWI STRIKES","big":["JAMIESON 2","N. SMITH 2"],"small":"Kyle Jamieson bowled Travis Head for 44 and Jake Weatherald for 25. Nathan Smith removed Jack Clayton for 34 and Cameron Green","theme":"away"},
+  {"kicker":"YOUR CALL","big":["WHO WINS","DAY 5?"],"small":"New Zealand lead the series 1-0. Can Australia set a target, or will the Black Caps chase it down? Tell us in the comments","theme":"brand"}
+ ]}
