@@ -949,7 +949,8 @@
    "28 Dec 10:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1/day3 upload_failed, no done files, awaiting user decision, not retried). Day 4 starts 23:30 UTC; day4 stumps Short due after ~07:00 UTC 29 Dec. No notification.",
    "28 Dec 23:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1/day3 upload_failed, no done files, awaiting user decision, not retried). Day 4 starts 23:30 UTC; day4 stumps Short due after ~07:00 UTC 29 Dec. No notification.",
    "29 Dec 00:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1/day3 upload_failed, no done files, awaiting user decision, not retried). Day 4 in play (started 23:30 UTC); day4 stumps Short due after ~07:00 UTC. No notification.",
-   "29 Dec 01:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1/day3 upload_failed, no done files, awaiting user decision, not retried). Day 4 in play (started 23:30 UTC); day4 stumps Short due after ~07:00 UTC. No notification."
+   "29 Dec 01:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1/day3 upload_failed, no done files, awaiting user decision, not retried). Day 4 in play (started 23:30 UTC); day4 stumps Short due after ~07:00 UTC. No notification.",
+   "29 Dec 02:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1/day3 upload_failed, no done files, awaiting user decision, not retried). Day 4 in play (started 23:30 UTC); day4 stumps Short due after ~07:00 UTC. No notification."
   ],
   "day2": {
    "status": "public",
