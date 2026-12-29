@@ -377,7 +377,7 @@
   "auction": {
    "status": "upload_failed",
    "video": "videos/ipl-2027-pathirana-auction.mp4",
-   "title": "Matheesha Pathirana Sold to Mumbai Indians for ₹28 Crore | IPL 2027 Auction",
+   "title": "Matheesha Pathirana Sold to Mumbai Indians for \u20b928 Crore | IPL 2027 Auction",
    "uploaded_via": "zapier-workflow",
    "note": "Pushed 82455e3 07:08 UTC. Live run 01a27daf failed (YouTube 429). Zapier 'Proposed fix' draft run 01a27db5-d5b8-7508-aa67-fc462429df53 retried 12 times and was cancelled 08:17 UTC (upload_video throttled every time). Not on YouTube. Not retried automatically; needs user decision. Publish only after user approval in session. Facts: MI, Rs 28 cr from CREX headline + india.com; bidding from CREX; career and past prices from iplt20players/thecricpanda; Pant Rs 27 cr from Business Today."
   }
@@ -913,7 +913,8 @@
    "pre",
    "day1",
    "day2",
-   "day3"
+   "day3",
+   "day4"
   ],
   "pre": {
    "status": "skipped",
@@ -955,7 +956,8 @@
    "29 Dec 04:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 skipped per user; day3 upload_failed after retry, not retried again). Day 4 in play; day4 stumps Short due after ~07:00 UTC. No notification.",
    "29 Dec 05:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 skipped per user; day3 upload_failed after retry, not retried again). Day 4 in play, no result reported; day4 stumps Short due after ~07:00 UTC. No notification.",
    "29 Dec 06:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 skipped per user; day3 upload_failed after retry, not retried again). Day 4 in play (AUS 205/4 2nd inns per VAVEL live), no result; day4 stumps Short due after ~07:00 UTC. No notification.",
-   "29 Dec 07:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 skipped per user; day3 upload_failed after retry, not retried again). Day 4: NZ 374 all out (lead 146) and AUS 2nd inns 205/4 at 64.1 ov (VAVEL live, 05:59 UTC copy); no stumps report from a reputable source yet (ESPN, ABC, inkl, VAVEL pages served stale mid-day copies; RNZ and cricinfo live refused) - day4 Short deferred to next run. No notification."
+   "29 Dec 07:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 skipped per user; day3 upload_failed after retry, not retried again). Day 4: NZ 374 all out (lead 146) and AUS 2nd inns 205/4 at 64.1 ov (VAVEL live, 05:59 UTC copy); no stumps report from a reputable source yet (ESPN, ABC, inkl, VAVEL pages served stale mid-day copies; RNZ and cricinfo live refused) - day4 Short deferred to next run. No notification.",
+   "29 Dec 08:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public). Day4 Short made; Zapier upload failed (throttled), not retried. User notified."
   ],
   "day2": {
    "status": "public",
@@ -972,6 +974,13 @@
    "spec": "specs/aus-nz-t3-day3.json",
    "title": "Blundell 111* as New Zealand Lead by 118 | Day 3 | 3rd Test | AUS vs NZ",
    "note": "28 Dec 2026 08:00 UTC run. Facts: stumps NZ 346/7, lead 118, Blundell 111* (195), dropped on 75 and 87, Mitchell 64 out to Hazlewood, Blundell-Mitchell stand 126, Nathan Smith 32*, Rae run out, Ravindra c Carey b Murphy, Phillips c Green b Cummins from cricket.com.au match report + devdiscourse (Reuters) + NewsBytes + Telangana Today; eighth Test ton from Reuters + NewsBytes + Telangana Today. Left out: day-3 bowling figures (not published in sources read), which wicket the 126 stand was (sources conflict), Phillips' score (single source). Pushed 'upload: aus-nz-t3-day3' (1119616) 08:02 UTC. Zapier live run 01a2bbad-f490-73bd-87e8-f3dab14ccfc0 failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry', 08:07 UTC. Not on YouTube. Not retried; needs user decision. 29 Dec 02:1x UTC: user replied 'publish' in session; asked which unuploaded Short to retry, user chose 'Retry Day 3 only' (pre/day1 to be dropped as stale). Re-ran Zapier workflow on commit 1119616 (run 01a2bf9f-2f4a-78c7-ad4e-18154d2d4ee2, 02:26 UTC) - failed again at upload-private-youtube-video: YouTube 429 Too Many Requests, retries exhausted 02:30 UTC. No done file. Not on YouTube; nothing published. No further automatic retries."
+  },
+  "day4": {
+   "status": "upload_failed",
+   "video": "videos/aus-nz-t3-day4.mp4",
+   "spec": "specs/aus-nz-t3-day4.json",
+   "title": "Smith 64* as Australia Lead by 87 | Day 4 | 3rd Test | AUS vs NZ",
+   "note": "29 Dec 2026 08:00 UTC run. Facts: stumps AUS 233/4, lead 87, Smith 64*, Inglis 30* from devdiscourse (Reuters) + NewsBytes + Tribune + cricket.com.au (Smith 64*, 87 lead); NZ 374 all out, lead 146, Blundell 112 (200) c Carey b Green, Green 2-41 from ABC live blog + ESPN + Reuters; Head 44 b Jamieson, Weatherald 25 b Jamieson (chop-on), Clayton 34 out to Nathan Smith, Green c Phillips b N Smith from cricket.com.au + Reuters + ESPN tea report. Left out: NZ day-4 bowling figures (not published in sources read), Inglis balls (single source), Clayton dismissal mode (bowled vs caught conflict), Carey 6-dismissal record (single source). Rendered with render.py unchanged (no patch needed). Pushed 'upload: aus-nz-t3-day4' (b4f9036) 08:03 UTC. Zapier live run 01a2c0d3-7230-7117-895c-055fb3ff6e6c failed at upload-private-youtube-video: YouTube upload_video 'throttled without retry', 08:06 UTC. No done file. Not on YouTube. Not retried; needs user decision."
   }
  },
  "slind-t20i3": {
