@@ -957,7 +957,8 @@
    "29 Dec 05:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 skipped per user; day3 upload_failed after retry, not retried again). Day 4 in play, no result reported; day4 stumps Short due after ~07:00 UTC. No notification.",
    "29 Dec 06:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 skipped per user; day3 upload_failed after retry, not retried again). Day 4 in play (AUS 205/4 2nd inns per VAVEL live), no result; day4 stumps Short due after ~07:00 UTC. No notification.",
    "29 Dec 07:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public; t3 pre/day1 skipped per user; day3 upload_failed after retry, not retried again). Day 4: NZ 374 all out (lead 146) and AUS 2nd inns 205/4 at 64.1 ov (VAVEL live, 05:59 UTC copy); no stumps report from a reputable source yet (ESPN, ABC, inkl, VAVEL pages served stale mid-day copies; RNZ and cricinfo live refused) - day4 Short deferred to next run. No notification.",
-   "29 Dec 08:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public). Day4 Short made; Zapier upload failed (throttled), not retried. User notified."
+   "29 Dec 08:0x UTC run: nothing awaiting status check (t1/t2 and t3 day2 public). Day4 Short made; Zapier upload failed (throttled), not retried. User notified.",
+   "29 Dec 10:0x UTC run: nothing awaiting status check (all AUS v NZ uploads/done Shorts public). t3 day3/day4 upload_failed, not retried automatically. Day 5 starts 23:30 UTC; nothing due. No notification."
   ],
   "day2": {
    "status": "public",
