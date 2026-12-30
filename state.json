@@ -962,7 +962,8 @@
    "29 Dec 23:0x UTC run: nothing awaiting status check (all uploads/done Shorts public). t3 day3/day4 upload_failed, not retried automatically. Day 5 starts 23:30 UTC; result Short (or day5) due after play ends. No notification.",
    "30 Dec 00:0x UTC run: nothing awaiting status check (all uploads/done Shorts public). t3 day3/day4 upload_failed, not retried automatically. Day 5 in play (started 23:30 UTC); result Short due after play ends. No notification.",
    "30 Dec 01:0x UTC run: nothing awaiting status check (all uploads/done Shorts public). t3 day3/day4 upload_failed, not retried automatically. Day 5 in play (AUS 2nd inns 298/6 per VAVEL live); result Short due after play ends. No notification.",
-   "30 Dec 02:0x UTC run: nothing awaiting status check (all uploads/done Shorts public). t3 day3/day4 upload_failed, not retried automatically. Day 5 in play (AUS 2nd inns 323/7 per VAVEL live); result Short due after play ends. No notification."
+   "30 Dec 02:0x UTC run: nothing awaiting status check (all uploads/done Shorts public). t3 day3/day4 upload_failed, not retried automatically. Day 5 in play (AUS 2nd inns 323/7 per VAVEL live); result Short due after play ends. No notification.",
+   "30 Dec 03:0x UTC run: nothing awaiting status check (all uploads/done Shorts public). t3 day3/day4 upload_failed, not retried automatically. Day 5 in play at 03:00 UTC (14:00 AEDT; no result found in sources read); result Short due after play ends. No notification."
   ],
   "day2": {
    "status": "public",
