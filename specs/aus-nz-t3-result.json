@@ -1,0 +1,70 @@
+{
+ "id": "aus-nz-t3-result",
+ "home": "Australia",
+ "away": "New Zealand",
+ "tag": "AUS vs NZ · 3RD TEST · MCG",
+ "seed": "aus-nz-t3-result",
+ "scenes": [
+  {
+   "kicker": "RESULT",
+   "big": [
+    "MATCH",
+    "DRAWN"
+   ],
+   "small": "Rain ended the Boxing Day Test with New Zealand 27/1, chasing 201 to win. Only two balls were bowled after tea on day 5",
+   "theme": "brand"
+  },
+  {
+   "kicker": "SCORES",
+   "rows": [
+    [
+     "Australia",
+     "228 & 346"
+    ],
+    [
+     "New Zealand",
+     "374 & 27/1"
+    ]
+   ],
+   "small": "New Zealand were 174 runs short when play was called off",
+   "theme": "brand"
+  },
+  {
+   "kicker": "TOP PERFORMERS",
+   "rows": [
+    [
+     "Nathan Smith (NZ)",
+     "6-77"
+    ],
+    [
+     "Tom Blundell (NZ)",
+     "112"
+    ],
+    [
+     "Steve Smith (AUS)",
+     "84"
+    ]
+   ],
+   "small": "Nathan Smith's six-for bowled Australia out for 346. Steve Smith made 84 off 199 balls",
+   "theme": "away"
+  },
+  {
+   "kicker": "TURNING POINT",
+   "big": [
+    "THE",
+    "RAIN"
+   ],
+   "small": "A 55-minute rain break cost six overs on day 5. Devon Conway was run out for 19 just before tea, then the rain returned",
+   "theme": "home"
+  },
+  {
+   "kicker": "NZ LEAD 1-0",
+   "big": [
+    "NEXT:",
+    "THE SCG"
+   ],
+   "small": "The 4th Test starts in Sydney on 4 January. Can Australia level the series? Tell us in the comments",
+   "theme": "brand"
+  }
+ ]
+}
