@@ -971,7 +971,8 @@
       "30 Dec 07:0x UTC run: nothing awaiting status check (all other uploads/done Shorts public). MCG Test drawn; result Short made and uploaded private (x18oFjlet4U), publish requested. t3 day3/day4 still upload_failed, not retried. Next: 4th Test SCG from 4 Jan (pre after toss ~23:00 UTC 3 Jan).",
       "30 Dec 08:0x UTC run: nothing awaiting status check (all uploads/done AUS v NZ Shorts public, incl. t3 result x18oFjlet4U). 3rd Test complete; no Test in progress. Next: 4th Test SCG from 4 Jan (pre after toss ~23:00 UTC 3 Jan). No notification.",
       "30 Dec 09:0x UTC run: nothing awaiting status check (all uploads/done AUS v NZ Shorts public). No Test in progress; nothing due until 4th Test SCG (4 Jan). No notification.",
-      "30 Dec 10:0x UTC run: nothing awaiting status check (all uploads/done Shorts public). No Test in progress; nothing due until 4th Test SCG (4 Jan). No notification."
+      "30 Dec 10:0x UTC run: nothing awaiting status check (all uploads/done Shorts public). No Test in progress; nothing due until 4th Test SCG (4 Jan). No notification.",
+      "30 Dec 23:0x UTC run: nothing awaiting status check (all uploads/done AUS v NZ Shorts public). No Test in progress; nothing due until 4th Test SCG (4 Jan). No notification."
     ],
     "day2": {
       "status": "public",
